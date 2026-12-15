@@ -1,0 +1,134 @@
+{
+  "heightCm": 169,
+  "weightKg": 55,
+  "nameIdea": "서은채",
+  "job": "학의 무녀",
+  "stage": "",
+  "description": "여행자가 안전하게 돌아오면 창가의 종이학을 하나씩 날린다. 하루에 두 번 돌아오는 학이 한 마리 있다. 다른 쪽 날개에는 매번 다른 날짜가 적혀 있다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "2d5a5a73f0eb",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/2d5a5a73f0eb-v1.png",
+      "version": 1,
+      "family": "7703e4a1612f",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:03",
+      "artKey": "new17_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/은비 · 학의 무녀, 은백색 쪽머리와 붉은 비녀, 백적색 무복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "ee79921a118f",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/ee79921a118f-v1.png",
+      "version": 1,
+      "family": "dfa1ecb090c5",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:03",
+      "artKey": "new17_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/은비 · 학의 무녀, 은백색 쪽머리와 붉은 비녀, 백적색 무복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "9d0739d0df52",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/9d0739d0df52-v1.png",
+      "version": 1,
+      "family": "65c0a214922a",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "artKey": "b56",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "f87e181fc4ff",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/9d0739d0df52-v1.png",
+      "version": 1,
+      "family": "ec331c56f651",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b56"
+    },
+    {
+      "id": "59991285cb87",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/9d0739d0df52-v1.png",
+      "version": 1,
+      "family": "7b9591863a91",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b56"
+    },
+    {
+      "id": "5ed2386c1853",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/9d0739d0df52-v1.png",
+      "version": 1,
+      "family": "73544cdb9136",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b56"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "종이학"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "775c94625cc1",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "귀소",
+      "스킬 설명": "종이학이 길을 잃은 아군을 안전지대로 이끈다",
+      "스킬 콘셉트": "학의 무녀 · 종이학"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n17",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: woman, 은비 · 학의 무녀. 은백색 쪽머리와 붉은 비녀, 백적색 무복. Unique signature accessory or familiar: 종이학. Personality and mood: 여행자가 안전하게 돌아오면 창가의 종이학을 하나씩 날린다. Subtle local magic accent only. Pose: looking to the side, one foot forward. Keep silhouette readable.",
+  "reference": "보관함\\마법사\\에다\\01.png"
+}

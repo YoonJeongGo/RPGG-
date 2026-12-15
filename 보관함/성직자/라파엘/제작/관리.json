@@ -1,0 +1,134 @@
+{
+  "heightCm": 181,
+  "weightKg": 74,
+  "nameIdea": "엘리오",
+  "job": "수도원 의관",
+  "stage": "",
+  "description": "손이 떨리는 날에도 환자의 이름은 직접 쓴다. 퇴원한 환자들이 고향에 무사히 닿았는지 편지를 보낸다. 답장이 오면 그제야 침상 옆 이름표를 뗀다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "53efe003f9d5",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/53efe003f9d5-v1.png",
+      "version": 1,
+      "family": "1041f15bd4c7",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:03",
+      "artKey": "new14_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/라파엘 · 수도원 의관, 갈색 웨이브와 녹색 눈, 아이보리 외투와 녹색 숄. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "ed422e530ac9",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/ed422e530ac9-v1.png",
+      "version": 1,
+      "family": "aa1288642836",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:03",
+      "artKey": "new14_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/라파엘 · 수도원 의관, 갈색 웨이브와 녹색 눈, 아이보리 외투와 녹색 숄. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "9c6cfe360b00",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/9c6cfe360b00-v1.png",
+      "version": 1,
+      "family": "d23faf6ec30d",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:40:38",
+      "artKey": "b53",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "eee9ed5776e3",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/9c6cfe360b00-v1.png",
+      "version": 1,
+      "family": "5cee4837ee9b",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:40:38",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b53"
+    },
+    {
+      "id": "5a4e00b4dbb7",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/9c6cfe360b00-v1.png",
+      "version": 1,
+      "family": "6d1e5e67862e",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:40:38",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b53"
+    },
+    {
+      "id": "bc65c2235c54",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/9c6cfe360b00-v1.png",
+      "version": 1,
+      "family": "00854c438a19",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:40:38",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b53"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "약초 가방"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "dd96bf636932",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "회복의 잎",
+      "스킬 설명": "녹색 잎맥이 주변에 번지며 상처 입은 아군을 보살핀다",
+      "스킬 콘셉트": "수도원 의관 · 약초 가방"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n14",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: man, 라파엘 · 수도원 의관. 갈색 웨이브와 녹색 눈, 아이보리 외투와 녹색 숄. Unique signature accessory or familiar: 약초 가방. Personality and mood: 손이 떨리는 날에도 환자의 이름은 직접 쓴다. Subtle local magic accent only. Pose: leaning into a graceful ready stance. Keep silhouette readable.",
+  "reference": "보관함\\원거리딜러\\키안\\01.png"
+}

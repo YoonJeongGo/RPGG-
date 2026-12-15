@@ -1,0 +1,134 @@
+{
+  "heightCm": 162,
+  "weightKg": 53,
+  "nameIdea": "리리안",
+  "job": "거리 가수",
+  "stage": "",
+  "description": "길모퉁이마다 관객이 남긴 가사를 이어 부른다. 라엘이 건넨 짧은 후렴은 옥상 연습장의 문을 여는 신호가 됐다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "44a92375c064",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/44a92375c064-v1.png",
+      "version": 1,
+      "family": "8902cd4f682d",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:05",
+      "artKey": "new93_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 음유시인/하모니 · 거리 가수, 짧은 라벤더 머리와 오버사이즈 검은 후드, 흰 스니커즈. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "6727c618800f",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/6727c618800f-v1.png",
+      "version": 1,
+      "family": "81f209e6d356",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:05",
+      "artKey": "new93_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 음유시인/하모니 · 거리 가수, 짧은 라벤더 머리와 오버사이즈 검은 후드, 흰 스니커즈. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "742decd01412",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/742decd01412-v1.png",
+      "version": 1,
+      "family": "258a07ef615c",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:09:26",
+      "artKey": "b132",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "fa38feec48e8",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/742decd01412-v1.png",
+      "version": 1,
+      "family": "8f9b0ad784ab",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:09:26",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b132"
+    },
+    {
+      "id": "91996124af94",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/742decd01412-v1.png",
+      "version": 1,
+      "family": "2cbd8caddc2c",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:09:26",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b132"
+    },
+    {
+      "id": "3f460226577a",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/742decd01412-v1.png",
+      "version": 1,
+      "family": "872f9b8d7594",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:09:26",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b132"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "무선 마이크"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "bc22f32037a7",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "함께 부르는 밤",
+      "스킬 설명": "동료의 움직임에 맞춰 보랏빛 박자가 퍼진다",
+      "스킬 콘셉트": "거리 가수 · 무선 마이크"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n93",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: woman, 하모니 · 거리 가수. 짧은 라벤더 머리와 오버사이즈 검은 후드, 흰 스니커즈. Unique signature accessory or familiar: 무선 마이크. Personality and mood: 길모퉁이마다 관객이 남긴 가사를 이어 부른다. Subtle local magic accent only. Pose: composed, upright, slightly asymmetric. Keep silhouette readable.",
+  "reference": "보관함\\마법사\\에다\\01.png"
+}

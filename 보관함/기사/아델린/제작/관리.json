@@ -1,0 +1,134 @@
+{
+  "heightCm": 175,
+  "weightKg": 66,
+  "nameIdea": "일레나",
+  "job": "백탑 근위기사",
+  "stage": "",
+  "description": "백탑의 마지막 계단에서 동료들이 내려올 때까지 자리를 지켰다. 마지막으로 내려온 사람은 명부에 없는 아이였다. 아이가 쥐여 준 유리 단추를 하일에게 맡겼다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "6fee4d727627",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/6fee4d727627-v1.png",
+      "version": 1,
+      "family": "fb930e464ee6",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:02",
+      "artKey": "new0_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/아델린 · 백탑 근위기사, 백금발 높은 땋은 머리, 흰 판금과 군청 망토. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "25abe27a9b4c",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/25abe27a9b4c-v1.png",
+      "version": 1,
+      "family": "d837daa60a03",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:02",
+      "artKey": "new0_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/아델린 · 백탑 근위기사, 백금발 높은 땋은 머리, 흰 판금과 군청 망토. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "c2afcdc50e7f",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/c2afcdc50e7f-v1.png",
+      "version": 1,
+      "family": "71c651808ece",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:09:25",
+      "artKey": "b39",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "28fa17892eec",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/c2afcdc50e7f-v1.png",
+      "version": 1,
+      "family": "ba58d60e1b42",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:09:25",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b39"
+    },
+    {
+      "id": "fdc2a8a5ae50",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/c2afcdc50e7f-v1.png",
+      "version": 1,
+      "family": "60d8757e4d81",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:09:25",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b39"
+    },
+    {
+      "id": "c537664e0be6",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/c2afcdc50e7f-v1.png",
+      "version": 1,
+      "family": "69549d720105",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:09:25",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b39"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "백합 문장 방패"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "6509906e1775",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "백합의 약속",
+      "스킬 설명": "방패 문양이 번지며 뒤따르는 아군에게 빛의 통로를 연다",
+      "스킬 콘셉트": "백탑 근위기사 · 백합 문장 방패"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n0",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: woman, 아델린 · 백탑 근위기사. 백금발 높은 땋은 머리, 흰 판금과 군청 망토. Unique signature accessory or familiar: 백합 문장 방패. Personality and mood: 백탑의 마지막 계단에서 동료들이 내려올 때까지 자리를 지켰다. Subtle local magic accent only. Pose: confident three-quarter stance. Keep silhouette readable.",
+  "reference": "보관함\\마법사\\에다\\01.png"
+}

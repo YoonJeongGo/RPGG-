@@ -1,0 +1,134 @@
+{
+  "heightCm": 189,
+  "weightKg": 92,
+  "nameIdea": "강무현",
+  "job": "설산 수문장",
+  "stage": "",
+  "description": "눈사태로 고립된 산성에 홀로 남아 피난민을 기다린다. 피난민에게 줄 뜨거운 물이 식을 때마다 하늬의 관측 일지에 적힌 예상 시각을 다시 읽는다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "13a04805b228",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/13a04805b228-v1.png",
+      "version": 1,
+      "family": "5f6c87d9b0a7",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:02",
+      "artKey": "new4_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/가온 · 설산 수문장, 검은 상투, 백색 털깃과 짙은 남색 찰갑. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "943e7929ebc8",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/943e7929ebc8-v1.png",
+      "version": 1,
+      "family": "a31b914b7f73",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:02",
+      "artKey": "new4_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/가온 · 설산 수문장, 검은 상투, 백색 털깃과 짙은 남색 찰갑. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "27e90de20833",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/27e90de20833-v1.png",
+      "version": 1,
+      "family": "8818033b78c8",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:40:37",
+      "artKey": "b43",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "f81a055cc6ac",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/27e90de20833-v1.png",
+      "version": 1,
+      "family": "3f7350095c28",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:40:37",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b43"
+    },
+    {
+      "id": "00f0215c24cb",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/27e90de20833-v1.png",
+      "version": 1,
+      "family": "4c274b95be51",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:40:37",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b43"
+    },
+    {
+      "id": "12040f6ddba4",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/27e90de20833-v1.png",
+      "version": 1,
+      "family": "f9202a7ba0b5",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:40:37",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b43"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "호랑이 견갑"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "a0a3c06275e6",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "설벽",
+      "스킬 설명": "발밑의 눈을 일으켜 낙하하는 파편을 막는다",
+      "스킬 콘셉트": "설산 수문장 · 호랑이 견갑"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n4",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: man, 가온 · 설산 수문장. 검은 상투, 백색 털깃과 짙은 남색 찰갑. Unique signature accessory or familiar: 호랑이 견갑. Personality and mood: 눈사태로 고립된 산성에 홀로 남아 피난민을 기다린다. Subtle local magic accent only. Pose: leaning into a graceful ready stance. Keep silhouette readable.",
+  "reference": "보관함\\원거리딜러\\키안\\01.png"
+}

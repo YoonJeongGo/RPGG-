@@ -56,3 +56,4 @@ Thumbs.db
 /Webtoon/test/gridcheck.png
 /Webtoon/test/*-reviews.json
 /Webtoon/test/journey-browser-*/
+!/Webtoon/release/막차서재-카톡용.zip

@@ -4,6 +4,20 @@
 
 [메인 스토리](세계관%20설정집/메인%20스토리.md) · [세계지도](세계관%20설정집/세계지도.png) · [인물 목록](세계관%20설정집/인물%20목록.md) · [웹툰 사용법](Webtoon/읽어보기.md)
 
+## 휴대폰에 설치하기
+
+**[막차서재 1.0 설치 ZIP 다운로드](https://github.com/YoonJeongGo/RPGG-/raw/refs/heads/main/Webtoon/release/막차서재-카톡용.zip)** · Android 9 이상 · 약 128MB
+
+휴대폰에서 ZIP을 풀고 안에 있는 `막차서재.apk`를 설치하면 두 편을 오프라인으로 읽을 수 있습니다. Git으로 복제한 폴더에서 ZIP을 사용하려면 Git LFS를 설치한 뒤 `git lfs pull`을 실행하세요.
+
+<details>
+<summary>설치 파일 SHA-256 확인</summary>
+
+- ZIP `7c6fa56a9ba27a5e78314cb4175d5fe29be929436d9f52573c327061dfe310c8`
+- APK `78c468fcff9d3e479321bffe344192c1936e20710eac0ecf0b21c764fb882bc5`
+
+</details>
+
 ## PC에서 도감 열기
 
 Windows에서 저장소를 내려받고 프로젝트 루트에서 실행합니다. Python 3.10 이상과 Pillow가 필요합니다.

@@ -1,0 +1,42 @@
+[
+  {
+    "key": "attackmp4",
+    "group": "attack",
+    "slot": "참고 MP4",
+    "path": "보관함/마법사/에다/제작/attack/04299079a707-v1.mp4",
+    "character": "마법사/에다",
+    "note": "주요 자세 순서 검토용. 재생 간격은 연출 예시이며 실제 판정·속도는 미정입니다.",
+    "label": "키포즈 시퀀스",
+    "prompt": "별도 제작한 자세 원화 순차 재생 · FFmpeg"
+  },
+  {
+    "key": "attackgif",
+    "group": "attack",
+    "slot": "참고 GIF",
+    "path": "보관함/마법사/에다/제작/attack/af6afacfbe57-v1.gif",
+    "character": "마법사/에다",
+    "note": "주요 자세 순서 검토용. 재생 간격은 연출 예시이며 실제 판정·속도는 미정입니다.",
+    "label": "키포즈 시퀀스",
+    "prompt": "별도 제작한 자세 원화 순차 재생 · FFmpeg"
+  },
+  {
+    "key": "gravitymp4",
+    "group": "skill-gravity",
+    "slot": "참고 MP4",
+    "path": "보관함/마법사/에다/제작/skill-gravity/ff5eef33dbc0-v1.mp4",
+    "character": "마법사/에다",
+    "note": "주요 자세 순서 검토용. 재생 간격은 연출 예시이며 실제 판정·속도는 미정입니다.",
+    "label": "키포즈 시퀀스",
+    "prompt": "별도 제작한 자세 원화 순차 재생 · FFmpeg"
+  },
+  {
+    "key": "gravitygif",
+    "group": "skill-gravity",
+    "slot": "참고 GIF",
+    "path": "보관함/마법사/에다/제작/skill-gravity/35f0f43772f6-v1.gif",
+    "character": "마법사/에다",
+    "note": "주요 자세 순서 검토용. 재생 간격은 연출 예시이며 실제 판정·속도는 미정입니다.",
+    "label": "키포즈 시퀀스",
+    "prompt": "별도 제작한 자세 원화 순차 재생 · FFmpeg"
+  }
+]

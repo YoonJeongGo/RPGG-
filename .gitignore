@@ -1,0 +1,58 @@
+# 공개 프로젝트 파일만 추적한다.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/app/
+!/Webtoon/
+!/보관함/
+!/개별 원화/
+!/세계관 설정집/
+!/보관함 사용법.txt
+!/보관함 열기.bat
+!/작업 진행 기록.md
+!/제작현황.json
+!/캐릭터 설정표 - 148명.txt
+!/.build/
+/.build/*
+!/.build/RPGStudio.spec
+
+# 사용자와 장치별 개인 데이터
+/.lasttrain-signing/
+/자동백업/
+/휴지통/
+/.thumbs/
+/보관함/_입고/
+/보관함/_세계관/*
+!/보관함/_세계관/records.json
+**/feedback.json
+**/.env
+**/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.log
+*.bak
+*.tmp
+*.py[cod]
+__pycache__/
+.venv/
+.idea/
+.gradle/
+.vscode/
+node_modules/
+Thumbs.db
+.DS_Store
+
+# 빌드 출력 및 테스트 중간 파일
+/Webtoon/android/out/
+/Webtoon/release/*
+!/Webtoon/release/manifest.json
+!/Webtoon/release/verification.md
+/Webtoon/test/*-failed.png
+/Webtoon/test/gridcheck.png
+/Webtoon/test/*-reviews.json
+/Webtoon/test/journey-browser-*/

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "epsionthumb",
+    "path": "Webtoon/www/series/ep01/thumb.png",
+    "refs": [
+      36
+    ],
+    "prompt": "A bold square 1:1 close-up cover illustration for one episode of a webtoon. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist.  Shallow focus in dramatic blue and apricot rim light as Sion crouches on the staircase at midnight looking past the viewer, one long black bootlace taut over his gloved finger, an amber rail and row of houses suspended upside-down in the void behind him. His enigmatic gray eyes and his luminous white hair dominate the cover. Single silhouette. Good clarity at tiny thumbnail sizes, very large face centered in frame, no lettering."
+  },
+  {
+    "id": "epkirthumb",
+    "path": "Webtoon/www/series/ep02/thumb.png",
+    "refs": [
+      133
+    ],
+    "prompt": "A square 1:1 episode cover in the rain, vibrant and joyous, bold simple silhouette with Kir's face filling 75 percent of the frame. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water.  Dynamic low angle from beside the taut drum head, droplets suspended in a shower of golden spray. Kir inclines his head as if hearing a music no one else can hear, eyes half closed, beginning to smile, prominent gold earring, raised drum mallet arcs through far foreground. Strong teal shadow and warm burnt orange skin highlights, soft-focus plum lanterns. NO TEXT."
+  },
+  {
+    "id": "bg1",
+    "path": "Webtoon/source/locations/north.png",
+    "refs": [],
+    "prompt": "Wide immersive landscape format, ultra high resolution environment design keyframe for a Korean fantasy RPG, detailed ink and handpainted cel rendering, high readability, detailed lived-in architecture. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist.  Empty architecture plate with no people or characters. Foreground looking up a staircase connecting many rooftop crossings with yellow iron handrails, street lamp, white chalk tin and red dumpling shop paper lantern at foot, branching traffic on stepped ramps, rail viaduct in majestic ring of glass behind it, dark twilight cobalt summer sky and sea of mist, plenty of specific useful architectural detail for a 3D level designer, color harmony of indigo, dark merlot and vivid tangerine light. Single unified painted scene, no diagrams or labels or panels or letters."
+  },
+  {
+    "id": "bg2",
+    "path": "Webtoon/source/locations/bridge.png",
+    "refs": [],
+    "prompt": "Wide immersive landscape environment concept art for a Korean fantasy RPG in polished full color manhwa style. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water.  Early night blue hour, drifting rain, sweeping perspective from the west bank tea market under one awning, elegant cream bridge curves from foreground right to distant left. Theatrical square at other side with old jade balconies, red lanterns mirrored in jade river, guard post and street vendor wagons in foreground with wicker baskets. No people, stunning single architectural illustration for artists to build a 3D environment. Crisp layered ink detail, luminous atmospheric lighting, confident warm coral and cool jade colors. No letters, labels, panels, watermarks or callouts."
+  },
+  {
+    "id": "postermobile",
+    "path": "Webtoon/www/art/cover.png",
+    "prompt": "A premium original full bleed Korean fantasy webtoon OFFICIAL FRONT COVER illustration, square 1:1 format, no lettering whatsoever. Re-stage these exact three adult characters from new angles in a single connected scene. Main focal point: large beautiful, sharply lit upper body of Sion from the first reference in foreground right, striding past and turning his head to look back over his left shoulder, his silver white tousled bangs, two dark hair clips at one temple, graphic black markings under one gray eye, multiple earrings, black oversized techwear layered high collared jacket and silver chain, the white cross, one shadow of a scabbard on his back. Wind pushes hair and black coat along a diagonal. In the middle distance on left walking toward the same destination is Kir from reference 2, unmistakably dark brown skin, black dreadlocks tied high, sleeveless burnt red and brass attire and small drum at his waist. Further back a small glimpse of the third man in navy with white fur collar on the amber-lit landing. The giant glass vault of an enchanted Korean hill-city railway station spans the sky above countless moonlit slate roofs and tall stone stairways. A luminous old last train curls across an arched viaduct in a sea of indigo-blue fog. A rain of glowing amber paper ticket stubs links the three figures and the train in a graceful sweeping curve, one reflected in Sion's eye. Graphic large silhouettes, exceptional cel-shaded painted light, high-detail luminous eyes, stylish manhwa line art, fine water droplets, emotive rim light. Focus on Sion FACE center at 63% across image, 35% down. Keep dramatic atmosphere behind him, navy/teal and molten honey light, indigo shadows. Bottom fifth reserved for later title overlay with mostly deep dark coat and violet-blue smoke. Not a lineup, no character sheet, no text, no collage, no panel divisions, no border or writing.",
+    "refs": [
+      36,
+      133,
+      43
+    ]
+  }
+]

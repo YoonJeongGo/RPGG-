@@ -1,0 +1,34 @@
+[
+  {
+    "no": 36,
+    "id": "731c03e16e2c",
+    "name": "시온",
+    "file": "731c03e16e2c.png",
+    "gameFile": "보관함/전사/시온/01.png",
+    "sha256": "d532e72313c9e030ec8422829ca10b705c9442f0d781c3a216273d2b3804bfad"
+  },
+  {
+    "no": 133,
+    "id": "5ab2c62640d6",
+    "name": "키르",
+    "file": "5ab2c62640d6.png",
+    "gameFile": "보관함/음유시인/키르/01.png",
+    "sha256": "6b245af7ba889c1315fe80a96267ca950ef0bb2a3b60727f010428d11d255ebe"
+  },
+  {
+    "no": 45,
+    "id": "eb2c8575cf97",
+    "name": "오스윈",
+    "file": "eb2c8575cf97.png",
+    "gameFile": "보관함/기사/오스윈/01.png",
+    "sha256": "9ee59c6c5bd4be690a554884e6f6984a784960296f29b3cc117dc51af173224e"
+  },
+  {
+    "no": 43,
+    "id": "72e19128c393",
+    "name": "가온",
+    "file": "72e19128c393.png",
+    "gameFile": "보관함/기사/가온/01.png",
+    "sha256": "fe01214908520ec0684c0f362c51bc813496d08ba6fade76ebfcb3ea642befa4"
+  }
+]

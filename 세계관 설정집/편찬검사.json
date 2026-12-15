@@ -1,0 +1,33 @@
+{
+  "time": "2026-12-15T03:07:39.768",
+  "counts": {
+    "world": 18,
+    "region": 7,
+    "org": 8,
+    "main": 11,
+    "event": 65,
+    "villain": 9,
+    "clue": 19,
+    "sub": 15,
+    "quest": 369,
+    "profile": 261,
+    "personal": 261,
+    "promotion": 261,
+    "voice": 261,
+    "relation": 341
+  },
+  "connected": 1,
+  "ids": 261,
+  "errors": [],
+  "relationships": {
+    "라이벌": 61,
+    "적대": 25,
+    "계약": 62,
+    "동경": 22,
+    "사제": 29,
+    "동료": 125,
+    "애정": 4,
+    "가족": 7,
+    "배신": 6
+  }
+}

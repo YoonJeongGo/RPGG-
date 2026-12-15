@@ -1,0 +1,515 @@
+{
+  "format": "rpg-publish-v1",
+  "run": {
+    "at": "2026-12-14T19:29:37+00:00",
+    "actions": {
+      "ep01": "유지",
+      "ep02": "유지"
+    },
+    "errors": [],
+    "skipped": [],
+    "catalog": "유지"
+  },
+  "totals": {
+    "episodes": 2,
+    "panels": 100,
+    "images": 38,
+    "zipBytes": 120033177,
+    "failed": 0,
+    "skipped": 0
+  },
+  "episodes": [
+    {
+      "id": "ep01",
+      "no": 1,
+      "title": "세 번째 매듭",
+      "hero": "731c03e16e2c",
+      "contentSha256": "951b3c23864bf63d2983803dbb5086aff5aa02aac94a38b5f8caa3b50f511042",
+      "panelCount": 50,
+      "thumbHash": "03fdc12f94a743f669759e7efaaf94abe698aa9dcb5b36ea6df79eed368951d1",
+      "images": {
+        "s01.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "9e0a6360f28a6e42ce38dc277f5189cbead60bb8eff5207e258f3b29a2c32e3e",
+          "bytes": 2699004,
+          "pixels": 1573538,
+          "covered": 1569103,
+          "unused": 4435,
+          "overlap": 0
+        },
+        "s02.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "22ff2cbecb446b2e0746b3aa86af0ba16948d7d4c614d6e2ed163def77c8d4ed",
+          "bytes": 3304475,
+          "pixels": 1573538,
+          "covered": 1565555,
+          "unused": 7983,
+          "overlap": 0
+        },
+        "s03.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "661529ef2d4574ee657fcb008d7719187a3f2b33de8fe1f69677e4ff6409f57b",
+          "bytes": 2911953,
+          "pixels": 1573538,
+          "covered": 1568216,
+          "unused": 5322,
+          "overlap": 0
+        },
+        "s04.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "8e3d31d209525533855d691d7bf4b7359a48727b70ce4fcfe5016c668a8f4a2a",
+          "bytes": 3066627,
+          "pixels": 1573538,
+          "covered": 1566442,
+          "unused": 7096,
+          "overlap": 0
+        },
+        "s05.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "70fd361684726fc40e6fa4724b657c89f1c56a5a18ea2dcd1e19574588fbf480",
+          "bytes": 3078917,
+          "pixels": 1573538,
+          "covered": 1564668,
+          "unused": 8870,
+          "overlap": 0
+        },
+        "s06.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "40aecb16f9591cc15ae1e5b4c5d2b456d6ba168012e17af5d03a635232102367",
+          "bytes": 3188079,
+          "pixels": 1573538,
+          "covered": 1566442,
+          "unused": 7096,
+          "overlap": 0
+        },
+        "s07.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "fb6f453e4cbe61bcb01040ba1f992f1c03423c4e7edad36fd6f2ffa5aa1486ac",
+          "bytes": 2991408,
+          "pixels": 1573538,
+          "covered": 1562894,
+          "unused": 10644,
+          "overlap": 0
+        },
+        "s08.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "c3fc4ff835388b85fb21e3150bdc1282dc6859b69cadf845293da5cab986ae74",
+          "bytes": 3408347,
+          "pixels": 1573538,
+          "covered": 1567329,
+          "unused": 6209,
+          "overlap": 0
+        },
+        "s09.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "47ebbf77b481e463991af945f8d26faa2db98733b921a1954ff02f9c1ca2c857",
+          "bytes": 3009067,
+          "pixels": 1573538,
+          "covered": 1567329,
+          "unused": 6209,
+          "overlap": 0
+        },
+        "s10.png": {
+          "w": 941,
+          "h": 1672,
+          "sha256": "e8d46e8c434d965f0a43160abe68aa703fd27a79f798d1a944d9b0e8f2ac8522",
+          "bytes": 3023013,
+          "pixels": 1573352,
+          "covered": 1573352,
+          "unused": 0,
+          "overlap": 0
+        },
+        "s11.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "25112dd0696fee205bbfd0b2af61377e39b910878662d3b55d4fdebe0b2e7d29",
+          "bytes": 3115626,
+          "pixels": 1573538,
+          "covered": 1566442,
+          "unused": 7096,
+          "overlap": 0
+        },
+        "s12.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "6f7a8eef1f6f50fecdce0e56494c448af40b4c31b28cf7d6b16aca46c4a1f523",
+          "bytes": 2946341,
+          "pixels": 1573538,
+          "covered": 1569990,
+          "unused": 3548,
+          "overlap": 0
+        },
+        "s13.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "945eb10b9162c6fb3ff8091265a65809ffed98dd2125dbe7fd109a95352146ce",
+          "bytes": 2769838,
+          "pixels": 1573538,
+          "covered": 1566442,
+          "unused": 7096,
+          "overlap": 0
+        },
+        "s14.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "5177d79dfa7f6ef31490087a43450787d674a91fd00aecc3ad87527e5af0dc6d",
+          "bytes": 2976160,
+          "pixels": 1573538,
+          "covered": 1566442,
+          "unused": 7096,
+          "overlap": 0
+        },
+        "s15.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "7792ba4e404877685e2afdc59b0d3ce57994c3ba97c147bc21d950b6aa38bd30",
+          "bytes": 3026807,
+          "pixels": 1573538,
+          "covered": 1569990,
+          "unused": 3548,
+          "overlap": 0
+        },
+        "s16.png": {
+          "w": 941,
+          "h": 1672,
+          "sha256": "7ed240891670272ecff03fbf9b80695774d94637d1c78ca782f316b0756abedf",
+          "bytes": 2847217,
+          "pixels": 1573352,
+          "covered": 1573352,
+          "unused": 0,
+          "overlap": 0
+        },
+        "s17.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "6dd4de71d0ced26c11b75fafc3e19d1b432acbb857643923a71bf0f26678469e",
+          "bytes": 3088547,
+          "pixels": 1573538,
+          "covered": 1566442,
+          "unused": 7096,
+          "overlap": 0
+        },
+        "s18.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "12c5e6cf0ee4589e058aea2aaedbc47a9280255b90e8844b312ec08e561aecd6",
+          "bytes": 3122711,
+          "pixels": 1573538,
+          "covered": 1568216,
+          "unused": 5322,
+          "overlap": 0
+        },
+        "thumb.png": {
+          "w": 1254,
+          "h": 1254,
+          "sha256": "5037ebefbcfa6b82045a9bf37c0c1a93689c0d8eb91b10c24ae69a6e78e86565",
+          "bytes": 3073915
+        }
+      },
+      "production": {
+        "targetPanels": 50,
+        "remaining": 0,
+        "status": "개인 감상판 발행 · 사용자 최종 승인 전",
+        "recordMatches": true,
+        "stages": {
+          "스토리 작성": "완료",
+          "등장인물 선정": "완료",
+          "기존 세계관 설정 검토": "완료",
+          "콘티 작성": "완료",
+          "컷별 대사 작성": "완료",
+          "캐릭터 참조 이미지 연결": "완료",
+          "배경 디자인": "완료",
+          "실제 컷 이미지 제작": "완료",
+          "기술 연출 제작": "평타 시각화 완료 · 게임 스킬 확정 보류",
+          "말풍선 및 효과음 적용": "완료",
+          "작화 일관성 검수": "장면과 얼굴, 동작, 복식 대조 완료. 세부 무늬와 장신구는 사용자 확인 대기",
+          "스토리 개연성 검수": "완료",
+          "썸네일 제작": "완료",
+          "모바일 감상 테스트": "Android 14 가상 기기 및 Edge 모바일·태블릿 터치 통과. 갤럭시 실기기 미확인",
+          "앱 등록": "완료",
+          "사용자 평가": "사용자 검토 대기",
+          "수정 및 최종 확정": "확정 대기"
+        }
+      },
+      "warnings": [
+        "s01.png • 미사용 4,435 px, 중복 면적 0 px",
+        "s02.png • 미사용 7,983 px, 중복 면적 0 px",
+        "s03.png • 미사용 5,322 px, 중복 면적 0 px",
+        "s04.png • 미사용 7,096 px, 중복 면적 0 px",
+        "s05.png • 미사용 8,870 px, 중복 면적 0 px",
+        "s06.png • 미사용 7,096 px, 중복 면적 0 px",
+        "s07.png • 미사용 10,644 px, 중복 면적 0 px",
+        "s08.png • 미사용 6,209 px, 중복 면적 0 px",
+        "s09.png • 미사용 6,209 px, 중복 면적 0 px",
+        "s11.png • 미사용 7,096 px, 중복 면적 0 px",
+        "s12.png • 미사용 3,548 px, 중복 면적 0 px",
+        "s13.png • 미사용 7,096 px, 중복 면적 0 px",
+        "s14.png • 미사용 7,096 px, 중복 면적 0 px",
+        "s15.png • 미사용 3,548 px, 중복 면적 0 px",
+        "s17.png • 미사용 7,096 px, 중복 면적 0 px",
+        "s18.png • 미사용 5,322 px, 중복 면적 0 px"
+      ],
+      "version": 1,
+      "zip": "ep01.zip",
+      "zipSha256": "7c7a1d5b0493642f41a9f7fe2c27a6c3ddd7ddfd6fd5b41926efa7600e716dba",
+      "zipBytes": 57665286,
+      "checkedAt": "2026-12-14T19:29:37+00:00",
+      "untracked": {}
+    },
+    {
+      "id": "ep02",
+      "no": 2,
+      "title": "맨 뒤의 첫 박자",
+      "hero": "5ab2c62640d6",
+      "contentSha256": "f277ba8924f9dfcf639383449102b7cfd4618c2435805786f1426478c0e5f5cf",
+      "panelCount": 50,
+      "thumbHash": "4a9da5bef91eccd09410d1b12231072f2cf7afe607e39b4ddddd55b630742a6d",
+      "images": {
+        "s01.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "be6592e8c164b815d4f840abcebc81bf0f9a435476fdd644347db6320e20b2b2",
+          "bytes": 3204707,
+          "pixels": 1573538,
+          "covered": 1569103,
+          "unused": 4435,
+          "overlap": 0
+        },
+        "s02v2.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "ccb68c35df3c888ae338e0f277b4f6817ccb769b18d7e596e86975b2c4e07b78",
+          "bytes": 3286143,
+          "pixels": 1573538,
+          "covered": 1566442,
+          "unused": 7096,
+          "overlap": 0
+        },
+        "s03v2.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "11ebe12cabb817721fdf15bb1627952f62709f89e605c4a533b6d90bae989677",
+          "bytes": 3323067,
+          "pixels": 1573538,
+          "covered": 1566442,
+          "unused": 7096,
+          "overlap": 0
+        },
+        "s04.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "32485a26544dc154845bd19c4584e4e91a0852de71e90e4ac3737bcc288557af",
+          "bytes": 3272305,
+          "pixels": 1573538,
+          "covered": 1564668,
+          "unused": 8870,
+          "overlap": 0
+        },
+        "s05.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "ce28e93364260b70bfd1bdc815e4a9bccf32d8f4d890eb568dbdf734ea09d71d",
+          "bytes": 3348454,
+          "pixels": 1573538,
+          "covered": 1569990,
+          "unused": 3548,
+          "overlap": 0
+        },
+        "s06v2.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "e0f897eafe2d25dcb9e073e08f829ccd287ec6f120fe894f2f85375f37fb648b",
+          "bytes": 3090337,
+          "pixels": 1573538,
+          "covered": 1568216,
+          "unused": 5322,
+          "overlap": 0
+        },
+        "s07.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "99f47884ca00c36b3a2c12020a798c668dfbde8152aee6e58452d6781d66457f",
+          "bytes": 3463857,
+          "pixels": 1573538,
+          "covered": 1569103,
+          "unused": 4435,
+          "overlap": 0
+        },
+        "s08.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "c7f90f30a1243335fccc108f78df22e457e04c6b7d2218370d0d4fa0ae994696",
+          "bytes": 3292576,
+          "pixels": 1573538,
+          "covered": 1568216,
+          "unused": 5322,
+          "overlap": 0
+        },
+        "s09v2.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "e61836eb225cc5637abf13f8ddd5866fd6ab7e40959109e41fcc18fa2637dc27",
+          "bytes": 2926052,
+          "pixels": 1573538,
+          "covered": 1565555,
+          "unused": 7983,
+          "overlap": 0
+        },
+        "s10.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "dc7717d91f48706ab8ee427fa64e1fc3333452c043bfd09c9aa4905df037815d",
+          "bytes": 3323875,
+          "pixels": 1573538,
+          "covered": 1569990,
+          "unused": 3548,
+          "overlap": 0
+        },
+        "s11.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "d276982170e6a636bc43e4f6d1b4fe88eb3bdee9db779cefe24da8d1f4bafe88",
+          "bytes": 3032637,
+          "pixels": 1573538,
+          "covered": 1568216,
+          "unused": 5322,
+          "overlap": 0
+        },
+        "s12.png": {
+          "w": 941,
+          "h": 1672,
+          "sha256": "8b0a20a49eea486b6ff951ece4401abf6bd866c1556ae62ba8ad2c5c8af3cc76",
+          "bytes": 3488198,
+          "pixels": 1573352,
+          "covered": 1573352,
+          "unused": 0,
+          "overlap": 0
+        },
+        "s13.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "63974ba01d97beb30cb489deac8a3528341793bad76ea8d77471204e5f03ab55",
+          "bytes": 3106432,
+          "pixels": 1573538,
+          "covered": 1566442,
+          "unused": 7096,
+          "overlap": 0
+        },
+        "s14.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "bcf47f1a370ff16702978213d7d6e8836ce4b7ffc6dd01aa17eb3047f131a342",
+          "bytes": 3288646,
+          "pixels": 1573538,
+          "covered": 1564668,
+          "unused": 8870,
+          "overlap": 0
+        },
+        "s15.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "84f1aca5f76073d8947d4451026f545095cb0194ef3b858141415dd740807d66",
+          "bytes": 3224559,
+          "pixels": 1573538,
+          "covered": 1569103,
+          "unused": 4435,
+          "overlap": 0
+        },
+        "s16.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "913b81def5d626d9159fc32acdbf0aeb542986415547cfd77ec4f957b8dac940",
+          "bytes": 3209541,
+          "pixels": 1573538,
+          "covered": 1568216,
+          "unused": 5322,
+          "overlap": 0
+        },
+        "s17.png": {
+          "w": 941,
+          "h": 1672,
+          "sha256": "94a658fa00e157eaad7742d74f4f01c9db6349235a32090cec98acd5186e0f2c",
+          "bytes": 3908825,
+          "pixels": 1573352,
+          "covered": 1573352,
+          "unused": 0,
+          "overlap": 0
+        },
+        "s18.png": {
+          "w": 887,
+          "h": 1774,
+          "sha256": "9a7aa7f0e9ca5410f3e9f2eb8dfc5cb2b01e699415793f90b596486cb4aed98c",
+          "bytes": 3469309,
+          "pixels": 1573538,
+          "covered": 1567329,
+          "unused": 6209,
+          "overlap": 0
+        },
+        "thumb.png": {
+          "w": 1254,
+          "h": 1254,
+          "sha256": "46d535db17611d7af1a8d9a599031859b83f7b2330106b43daeb821c896c6f5f",
+          "bytes": 3090883
+        }
+      },
+      "production": {
+        "targetPanels": 50,
+        "remaining": 0,
+        "status": "개인 감상판 발행 · 사용자 최종 승인 전",
+        "recordMatches": true,
+        "stages": {
+          "스토리 작성": "완료",
+          "등장인물 선정": "완료",
+          "기존 세계관 설정 검토": "완료",
+          "콘티 작성": "완료",
+          "컷별 대사 작성": "완료",
+          "캐릭터 참조 이미지 연결": "완료",
+          "배경 디자인": "완료",
+          "실제 컷 이미지 제작": "완료",
+          "기술 연출 제작": "평타 시각화 완료 · 게임 스킬 확정 보류",
+          "말풍선 및 효과음 적용": "완료",
+          "작화 일관성 검수": "장면과 얼굴, 동작, 복식 대조 완료. 세부 무늬와 장신구는 사용자 확인 대기",
+          "스토리 개연성 검수": "완료",
+          "썸네일 제작": "완료",
+          "모바일 감상 테스트": "Android 14 가상 기기 및 Edge 모바일·태블릿 터치 통과. 갤럭시 실기기 미확인",
+          "앱 등록": "완료",
+          "사용자 평가": "사용자 검토 대기",
+          "수정 및 최종 확정": "확정 대기"
+        }
+      },
+      "warnings": [
+        "s01.png • 미사용 4,435 px, 중복 면적 0 px",
+        "s02v2.png • 미사용 7,096 px, 중복 면적 0 px",
+        "s03v2.png • 미사용 7,096 px, 중복 면적 0 px",
+        "s04.png • 미사용 8,870 px, 중복 면적 0 px",
+        "s05.png • 미사용 3,548 px, 중복 면적 0 px",
+        "s06v2.png • 미사용 5,322 px, 중복 면적 0 px",
+        "s07.png • 미사용 4,435 px, 중복 면적 0 px",
+        "s08.png • 미사용 5,322 px, 중복 면적 0 px",
+        "s09v2.png • 미사용 7,983 px, 중복 면적 0 px",
+        "s10.png • 미사용 3,548 px, 중복 면적 0 px",
+        "s11.png • 미사용 5,322 px, 중복 면적 0 px",
+        "s13.png • 미사용 7,096 px, 중복 면적 0 px",
+        "s14.png • 미사용 8,870 px, 중복 면적 0 px",
+        "s15.png • 미사용 4,435 px, 중복 면적 0 px",
+        "s16.png • 미사용 5,322 px, 중복 면적 0 px",
+        "s18.png • 미사용 6,209 px, 중복 면적 0 px"
+      ],
+      "version": 1,
+      "zip": "ep02.zip",
+      "zipSha256": "80c8aa20c493622ac54f33d6f9a5bc79505986821a02f914710e0a1b2d682da8",
+      "zipBytes": 62367891,
+      "checkedAt": "2026-12-14T19:29:37+00:00",
+      "untracked": {}
+    }
+  ]
+}

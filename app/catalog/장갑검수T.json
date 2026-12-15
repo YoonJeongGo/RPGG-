@@ -1,0 +1,41 @@
+[
+  {
+    "key": "correctold22_0",
+    "character": "원거리딜러/레나",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/원거리딜러/레나/제작/model/aa8c4bfdda26-v1.png",
+    "prompt": "Edit the FIRST image, keep EXACTLY the same character, T pose, expression, clothes, color, proportions, position, orientation and crop. The SECOND reference is only for her original wardrobe detail. Restore the missing GLOVES. Both hands wear matching fitted black leather full finger gloves from cuff through all fingertips. Palm side of both black gloves visible, no skin showing on hands. All five fingers separated on each side. Keep both thumbs highest, little fingers lowest, as before. Front view showing palms. Keep background pure white. No held items or text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+    "orig": "app/catalog/이전시안/659c2d40259a3164c07a.png"
+  },
+  {
+    "key": "correctold29_0",
+    "character": "원거리딜러/하젤",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/원거리딜러/하젤/제작/model/bf409e0a1611-v1.png",
+    "prompt": "Edit the FIRST image, keep EXACTLY the same character, T pose, expression, clothes, color, proportions, position, orientation and crop. The SECOND reference is only for her original wardrobe detail. Correct the hands and forearms. She wears ONLY ONE fingerless black glove on HER RIGHT hand (image left), showing bare fingertips. She also wears a long dark bracer with thin gold trim on HER LEFT forearm (image right) and that hand is bare. All five fingers separated on each side. Keep both thumbs highest, little fingers lowest, as before. Front view showing palms. Keep background pure white. No held items or text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+    "orig": "app/catalog/이전시안/b5cb459e247df4ff1818.png"
+  },
+  {
+    "key": "correctold29_1",
+    "character": "원거리딜러/하젤",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/원거리딜러/하젤/제작/model/b16d83fd4e4d-v1.png",
+    "prompt": "Edit the FIRST image, keep EXACTLY the same character, T pose, expression, clothes, color, proportions, position, orientation and crop. The SECOND reference is only for her original wardrobe detail. Correct the hands and forearms. She wears ONLY ONE fingerless black glove on HER RIGHT hand (image right), showing bare fingertips. She also wears a long dark bracer with thin gold trim on HER LEFT forearm (image left) and that hand is bare. All five fingers separated on each side. Keep both thumbs highest, little fingers lowest, as before. Rear view showing the backs of the hands. Keep background pure white. No held items or text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+    "orig": "app/catalog/이전시안/8cfe227e26a1d7d4d4f0.png"
+  },
+  {
+    "key": "old22_1",
+    "character": "원거리딜러/레나",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/원거리딜러/레나/제작/model/8f419f10d0c6-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 원거리딜러/레나 · 마도총사. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  }
+]

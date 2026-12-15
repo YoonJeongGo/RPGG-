@@ -1,0 +1,1038 @@
+[
+  {
+    "character": "격투가/루에드",
+    "heightCm": 182,
+    "weightKg": 76,
+    "nameIdea": "라우렌",
+    "id": "213fbf03f8e6"
+  },
+  {
+    "character": "격투가/류하",
+    "heightCm": 166,
+    "weightKg": 56,
+    "nameIdea": "강유빈",
+    "id": "7d4e59969031"
+  },
+  {
+    "character": "격투가/서린",
+    "heightCm": 171,
+    "weightKg": 62,
+    "nameIdea": "정채은",
+    "id": "6213ad71929f"
+  },
+  {
+    "character": "격투가/유건",
+    "heightCm": 184,
+    "weightKg": 79,
+    "nameIdea": "서이안",
+    "id": "6bf4bcabf82b"
+  },
+  {
+    "character": "격투가/제하",
+    "heightCm": 178,
+    "weightKg": 70,
+    "nameIdea": "백하준",
+    "id": "10cc44e3b9df"
+  },
+  {
+    "character": "기술자/세나",
+    "heightCm": 165,
+    "weightKg": 54,
+    "nameIdea": "이다온",
+    "id": "b8af39e9e16e"
+  },
+  {
+    "character": "마법사/라희",
+    "heightCm": 169,
+    "weightKg": 55,
+    "nameIdea": "윤단비",
+    "id": "4996a38114e0"
+  },
+  {
+    "character": "마법사/로엔",
+    "heightCm": 183,
+    "weightKg": 70,
+    "nameIdea": "에르반",
+    "id": "45cb08218b41"
+  },
+  {
+    "character": "마법사/루네",
+    "heightCm": 156,
+    "weightKg": 46,
+    "nameIdea": "로젤린",
+    "id": "621ed1bf4891"
+  },
+  {
+    "character": "마법사/루미에르",
+    "heightCm": 172,
+    "weightKg": 56,
+    "nameIdea": "에스텔",
+    "id": "a433af65457e"
+  },
+  {
+    "character": "마법사/리엔",
+    "heightCm": 164,
+    "weightKg": 52,
+    "nameIdea": "한여울",
+    "id": "ba54d922d61f"
+  },
+  {
+    "character": "마법사/미레아",
+    "heightCm": 170,
+    "weightKg": 55,
+    "nameIdea": "세레나",
+    "id": "89e276490c8e"
+  },
+  {
+    "character": "마법사/베라",
+    "heightCm": 174,
+    "weightKg": 58,
+    "nameIdea": "베르디아",
+    "id": "90de22373a2e"
+  },
+  {
+    "character": "마법사/서하",
+    "heightCm": 163,
+    "weightKg": 51,
+    "nameIdea": "윤예서",
+    "id": "e229664947ed"
+  },
+  {
+    "character": "마법사/아셀라",
+    "heightCm": 168,
+    "weightKg": 53,
+    "nameIdea": "루시엘",
+    "id": "a0250e59d24a"
+  },
+  {
+    "character": "마법사/에다",
+    "heightCm": 171,
+    "weightKg": 56,
+    "nameIdea": "에델린",
+    "id": "afb75903fa16"
+  },
+  {
+    "character": "소환사/세르안",
+    "heightCm": 181,
+    "weightKg": 73,
+    "nameIdea": "칼리온",
+    "id": "db323352627a"
+  },
+  {
+    "character": "암살자/레나",
+    "heightCm": 162,
+    "weightKg": 51,
+    "nameIdea": "니시아",
+    "id": "d7224cbb7756"
+  },
+  {
+    "character": "암살자/에른",
+    "heightCm": 179,
+    "weightKg": 72,
+    "nameIdea": "라센",
+    "id": "61ebb1e903a6"
+  },
+  {
+    "character": "암살자/이브",
+    "heightCm": 167,
+    "weightKg": 54,
+    "nameIdea": "에블린",
+    "id": "7cefe2472b97"
+  },
+  {
+    "character": "암살자/이슬레인",
+    "heightCm": 173,
+    "weightKg": 57,
+    "nameIdea": "루실",
+    "id": "95fb051de297"
+  },
+  {
+    "character": "원거리딜러/노엘",
+    "heightCm": 180,
+    "weightKg": 71,
+    "nameIdea": "페리온",
+    "id": "bcec50f8fa8f"
+  },
+  {
+    "character": "원거리딜러/레나",
+    "heightCm": 169,
+    "weightKg": 57,
+    "nameIdea": "벨카",
+    "id": "ad102e5011d5"
+  },
+  {
+    "character": "원거리딜러/레이븐",
+    "heightCm": 166,
+    "weightKg": 55,
+    "nameIdea": "레비아",
+    "id": "feac6ce763e6"
+  },
+  {
+    "character": "원거리딜러/로제나",
+    "heightCm": 170,
+    "weightKg": 56,
+    "nameIdea": "아젤라",
+    "id": "fe25813eb510"
+  },
+  {
+    "character": "원거리딜러/베르니카",
+    "heightCm": 172,
+    "weightKg": 58,
+    "nameIdea": "카밀라",
+    "id": "52d439593c0c"
+  },
+  {
+    "character": "원거리딜러/세린",
+    "heightCm": 166,
+    "weightKg": 53,
+    "nameIdea": "강이솔",
+    "id": "a0978a2b875a"
+  },
+  {
+    "character": "원거리딜러/이네스",
+    "heightCm": 171,
+    "weightKg": 58,
+    "nameIdea": "비비안",
+    "id": "67265d10cdaf"
+  },
+  {
+    "character": "원거리딜러/키안",
+    "heightCm": 180,
+    "weightKg": 69,
+    "nameIdea": "루시안",
+    "id": "73820176787d"
+  },
+  {
+    "character": "원거리딜러/하젤",
+    "heightCm": 168,
+    "weightKg": 56,
+    "nameIdea": "모니카",
+    "id": "67c67fcb2bf4"
+  },
+  {
+    "character": "전사/나율",
+    "heightCm": 167,
+    "weightKg": 56,
+    "nameIdea": "민소현",
+    "id": "c4fbbdcf2293"
+  },
+  {
+    "character": "전사/렌카이",
+    "heightCm": 184,
+    "weightKg": 79,
+    "nameIdea": "시라쿠",
+    "id": "e29587012193"
+  },
+  {
+    "character": "전사/로웬",
+    "heightCm": 188,
+    "weightKg": 89,
+    "nameIdea": "에드릭",
+    "id": "5fced652493e"
+  },
+  {
+    "character": "전사/무진",
+    "heightCm": 187,
+    "weightKg": 80,
+    "nameIdea": "한도겸",
+    "id": "8d8f311866f2"
+  },
+  {
+    "character": "전사/미유",
+    "heightCm": 164,
+    "weightKg": 52,
+    "nameIdea": "유키나",
+    "id": "8ecaf18a3146"
+  },
+  {
+    "character": "전사/시온",
+    "heightCm": 179,
+    "weightKg": 71,
+    "nameIdea": "아스텔",
+    "id": "731c03e16e2c"
+  },
+  {
+    "character": "전사/이겸",
+    "heightCm": 185,
+    "weightKg": 82,
+    "nameIdea": "차태겸",
+    "id": "7a250b83f7fa"
+  },
+  {
+    "character": "전사/카야",
+    "heightCm": 176,
+    "weightKg": 70,
+    "nameIdea": "브리나",
+    "id": "43120fa16226"
+  },
+  {
+    "character": "기사/아델린",
+    "heightCm": 175,
+    "weightKg": 66,
+    "nameIdea": "일레나",
+    "id": "ef231e1193d9"
+  },
+  {
+    "character": "기사/델런",
+    "heightCm": 187,
+    "weightKg": 86,
+    "nameIdea": "알드릭",
+    "id": "44209b768100"
+  },
+  {
+    "character": "기사/하일",
+    "heightCm": 180,
+    "weightKg": 71,
+    "nameIdea": "세디온",
+    "id": "af0cda3be94a"
+  },
+  {
+    "character": "기사/벨리사",
+    "heightCm": 174,
+    "weightKg": 64,
+    "nameIdea": "로잘리아",
+    "id": "8deba2d90d34"
+  },
+  {
+    "character": "기사/가온",
+    "heightCm": 189,
+    "weightKg": 92,
+    "nameIdea": "강무현",
+    "id": "72e19128c393"
+  },
+  {
+    "character": "기사/시엘라",
+    "heightCm": 165,
+    "weightKg": 55,
+    "nameIdea": "프리엘",
+    "id": "7c181ee9c064"
+  },
+  {
+    "character": "기사/오스윈",
+    "heightCm": 195,
+    "weightKg": 111,
+    "nameIdea": "발테르",
+    "id": "eb2c8575cf97"
+  },
+  {
+    "character": "기사/유란",
+    "heightCm": 170,
+    "weightKg": 59,
+    "nameIdea": "진여경",
+    "id": "321cb8d28e05"
+  },
+  {
+    "character": "기사/테오",
+    "heightCm": 177,
+    "weightKg": 72,
+    "nameIdea": "펠릭스",
+    "id": "303792d7de56"
+  },
+  {
+    "character": "기사/나린",
+    "heightCm": 171,
+    "weightKg": 61,
+    "nameIdea": "마리엘",
+    "id": "30de61170d34"
+  },
+  {
+    "character": "성직자/엘로아",
+    "heightCm": 162,
+    "weightKg": 51,
+    "nameIdea": "리비아",
+    "id": "1d08c4ed9f5e"
+  },
+  {
+    "character": "성직자/윤슬",
+    "heightCm": 166,
+    "weightKg": 53,
+    "nameIdea": "정하온",
+    "id": "805445426adc"
+  },
+  {
+    "character": "성직자/도미닉",
+    "heightCm": 184,
+    "weightKg": 76,
+    "nameIdea": "마르셀",
+    "id": "c25b64038233"
+  },
+  {
+    "character": "성직자/소담",
+    "heightCm": 158,
+    "weightKg": 48,
+    "nameIdea": "백소은",
+    "id": "43ebdb92f7ef"
+  },
+  {
+    "character": "성직자/라파엘",
+    "heightCm": 181,
+    "weightKg": 74,
+    "nameIdea": "엘리오",
+    "id": "d444ef086126"
+  },
+  {
+    "character": "성직자/이솔",
+    "heightCm": 167,
+    "weightKg": 54,
+    "nameIdea": "한가을",
+    "id": "ef9904c548f8"
+  },
+  {
+    "character": "성직자/마티아",
+    "heightCm": 175,
+    "weightKg": 65,
+    "nameIdea": "루벤",
+    "id": "c35d45ef5909"
+  },
+  {
+    "character": "성직자/은비",
+    "heightCm": 169,
+    "weightKg": 55,
+    "nameIdea": "서은채",
+    "id": "7175b70cbf94"
+  },
+  {
+    "character": "성직자/카르멘",
+    "heightCm": 173,
+    "weightKg": 64,
+    "nameIdea": "솔레나",
+    "id": "2a77a1285251"
+  },
+  {
+    "character": "성직자/베넬",
+    "heightCm": 183,
+    "weightKg": 73,
+    "nameIdea": "에드윈",
+    "id": "a9d40d24c67e"
+  },
+  {
+    "character": "소환사/이오",
+    "heightCm": 159,
+    "weightKg": 50,
+    "nameIdea": "미엘",
+    "id": "13592c4e465a"
+  },
+  {
+    "character": "소환사/현우",
+    "heightCm": 181,
+    "weightKg": 73,
+    "nameIdea": "서지후",
+    "id": "61da5283365b"
+  },
+  {
+    "character": "소환사/메이린",
+    "heightCm": 166,
+    "weightKg": 52,
+    "nameIdea": "화린",
+    "id": "a6effdc9fdd8"
+  },
+  {
+    "character": "소환사/리오넬",
+    "heightCm": 189,
+    "weightKg": 91,
+    "nameIdea": "아스란",
+    "id": "5b3463d5b552"
+  },
+  {
+    "character": "소환사/아라",
+    "heightCm": 162,
+    "weightKg": 54,
+    "nameIdea": "연보라",
+    "id": "43ea6f92cde1"
+  },
+  {
+    "character": "소환사/니콜",
+    "heightCm": 174,
+    "weightKg": 67,
+    "nameIdea": "비센트",
+    "id": "333af68ff5db"
+  },
+  {
+    "character": "소환사/초연",
+    "heightCm": 165,
+    "weightKg": 53,
+    "nameIdea": "남예진",
+    "id": "4282ce9dd56e"
+  },
+  {
+    "character": "소환사/제드",
+    "heightCm": 183,
+    "weightKg": 85,
+    "nameIdea": "카르도",
+    "id": "021cd4798668"
+  },
+  {
+    "character": "소환사/로아",
+    "heightCm": 157,
+    "weightKg": 47,
+    "nameIdea": "리네트",
+    "id": "513bc7944b8c"
+  },
+  {
+    "character": "소환사/이한",
+    "heightCm": 184,
+    "weightKg": 75,
+    "nameIdea": "류현진",
+    "id": "d3046875ffaa"
+  },
+  {
+    "character": "기술자/해준",
+    "heightCm": 178,
+    "weightKg": 75,
+    "nameIdea": "이준혁",
+    "id": "1abd4b4db775"
+  },
+  {
+    "character": "기술자/비올라",
+    "heightCm": 168,
+    "weightKg": 55,
+    "nameIdea": "셀리나",
+    "id": "e02f950a0aca"
+  },
+  {
+    "character": "기술자/태오",
+    "heightCm": 193,
+    "weightKg": 112,
+    "nameIdea": "마도진",
+    "id": "32d2fb6a33be"
+  },
+  {
+    "character": "기술자/루카",
+    "heightCm": 161,
+    "weightKg": 52,
+    "nameIdea": "페니",
+    "id": "ae80f966e503"
+  },
+  {
+    "character": "기술자/여운",
+    "heightCm": 179,
+    "weightKg": 67,
+    "nameIdea": "문시우",
+    "id": "4922a1a53c44"
+  },
+  {
+    "character": "기술자/가넷",
+    "heightCm": 163,
+    "weightKg": 54,
+    "nameIdea": "아델라",
+    "id": "a2a073421a7b"
+  },
+  {
+    "character": "기술자/에녹",
+    "heightCm": 185,
+    "weightKg": 76,
+    "nameIdea": "레오니드",
+    "id": "c072669e30c0"
+  },
+  {
+    "character": "기술자/유라",
+    "heightCm": 169,
+    "weightKg": 56,
+    "nameIdea": "강하진",
+    "id": "297c8f961b96"
+  },
+  {
+    "character": "기술자/신우",
+    "heightCm": 183,
+    "weightKg": 83,
+    "nameIdea": "권지호",
+    "id": "fa22d3d3ab55"
+  },
+  {
+    "character": "기술자/하늬",
+    "heightCm": 166,
+    "weightKg": 58,
+    "nameIdea": "나해원",
+    "id": "2287b9c9ef24"
+  },
+  {
+    "character": "격투가/태건",
+    "heightCm": 188,
+    "weightKg": 98,
+    "nameIdea": "진강우",
+    "id": "a5da101975a5"
+  },
+  {
+    "character": "격투가/연지",
+    "heightCm": 164,
+    "weightKg": 55,
+    "nameIdea": "표지아",
+    "id": "4e3ad3c9177f"
+  },
+  {
+    "character": "격투가/단우",
+    "heightCm": 182,
+    "weightKg": 80,
+    "nameIdea": "서도윤",
+    "id": "4a297fb5a7e9"
+  },
+  {
+    "character": "격투가/리사",
+    "heightCm": 170,
+    "weightKg": 65,
+    "nameIdea": "마리사",
+    "id": "03462113f1ab"
+  },
+  {
+    "character": "격투가/적운",
+    "heightCm": 186,
+    "weightKg": 90,
+    "nameIdea": "무겸",
+    "id": "77042d526c28"
+  },
+  {
+    "character": "격투가/샤린",
+    "heightCm": 162,
+    "weightKg": 53,
+    "nameIdea": "타니아",
+    "id": "3dd37624e3bf"
+  },
+  {
+    "character": "격투가/반",
+    "heightCm": 199,
+    "weightKg": 119,
+    "nameIdea": "바론",
+    "id": "0e22b5f3867e"
+  },
+  {
+    "character": "격투가/나래",
+    "heightCm": 167,
+    "weightKg": 57,
+    "nameIdea": "은하람",
+    "id": "1e8313a0c4e4"
+  },
+  {
+    "character": "격투가/찬결",
+    "heightCm": 183,
+    "weightKg": 76,
+    "nameIdea": "차은결",
+    "id": "79d609ea9eeb"
+  },
+  {
+    "character": "격투가/수아",
+    "heightCm": 169,
+    "weightKg": 60,
+    "nameIdea": "유다인",
+    "id": "1d239d64f399"
+  },
+  {
+    "character": "마법사/하림",
+    "heightCm": 165,
+    "weightKg": 53,
+    "nameIdea": "서우림",
+    "id": "535259d847e0"
+  },
+  {
+    "character": "마법사/모렌",
+    "heightCm": 175,
+    "weightKg": 65,
+    "nameIdea": "가브리엘",
+    "id": "974d7e43f473"
+  },
+  {
+    "character": "마법사/릴리안",
+    "heightCm": 168,
+    "weightKg": 54,
+    "nameIdea": "라일라",
+    "id": "fcdec2c08548"
+  },
+  {
+    "character": "마법사/단테",
+    "heightCm": 186,
+    "weightKg": 78,
+    "nameIdea": "알레온",
+    "id": "1a08d04d0452"
+  },
+  {
+    "character": "마법사/은설",
+    "heightCm": 166,
+    "weightKg": 52,
+    "nameIdea": "백유화",
+    "id": "93ee2e9cb5a7"
+  },
+  {
+    "character": "마법사/리스",
+    "heightCm": 178,
+    "weightKg": 66,
+    "nameIdea": "엘빈",
+    "id": "b7a91990ebc6"
+  },
+  {
+    "character": "마법사/제니아",
+    "heightCm": 170,
+    "weightKg": 57,
+    "nameIdea": "루비아",
+    "id": "b176927a21e5"
+  },
+  {
+    "character": "마법사/도윤",
+    "heightCm": 182,
+    "weightKg": 74,
+    "nameIdea": "윤재하",
+    "id": "cc6e4e0af43b"
+  },
+  {
+    "character": "마법사/모아",
+    "heightCm": 158,
+    "weightKg": 48,
+    "nameIdea": "미모사",
+    "id": "ed57047b8c1d"
+  },
+  {
+    "character": "마법사/칼릭",
+    "heightCm": 185,
+    "weightKg": 77,
+    "nameIdea": "제라드",
+    "id": "8cf9dfb1a43c"
+  },
+  {
+    "character": "전사/카일",
+    "heightCm": 185,
+    "weightKg": 83,
+    "nameIdea": "알릭",
+    "id": "5b000f07f9a5"
+  },
+  {
+    "character": "전사/초아",
+    "heightCm": 167,
+    "weightKg": 55,
+    "nameIdea": "강채화",
+    "id": "2be008b9f402"
+  },
+  {
+    "character": "전사/하칸",
+    "heightCm": 192,
+    "weightKg": 95,
+    "nameIdea": "라칸",
+    "id": "9e16a2c09f35"
+  },
+  {
+    "character": "전사/유설",
+    "heightCm": 171,
+    "weightKg": 61,
+    "nameIdea": "진설희",
+    "id": "33e49f1626cc"
+  },
+  {
+    "character": "전사/해온",
+    "heightCm": 187,
+    "weightKg": 89,
+    "nameIdea": "한태오",
+    "id": "2f24bbd2d7f8"
+  },
+  {
+    "character": "전사/로빈",
+    "heightCm": 168,
+    "weightKg": 59,
+    "nameIdea": "엘로디",
+    "id": "b4745a630059"
+  },
+  {
+    "character": "전사/시안",
+    "heightCm": 182,
+    "weightKg": 78,
+    "nameIdea": "이청현",
+    "id": "59770c8aea67"
+  },
+  {
+    "character": "전사/예림",
+    "heightCm": 170,
+    "weightKg": 62,
+    "nameIdea": "강윤재",
+    "id": "d90547199bf7"
+  },
+  {
+    "character": "전사/오르반",
+    "heightCm": 190,
+    "weightKg": 98,
+    "nameIdea": "베르너",
+    "id": "ea61a156b135"
+  },
+  {
+    "character": "전사/레아",
+    "heightCm": 169,
+    "weightKg": 60,
+    "nameIdea": "카리나",
+    "id": "37be2e508578"
+  },
+  {
+    "character": "암살자/설아",
+    "heightCm": 165,
+    "weightKg": 53,
+    "nameIdea": "연수빈",
+    "id": "d825a8ab4135"
+  },
+  {
+    "character": "암살자/레온",
+    "heightCm": 182,
+    "weightKg": 72,
+    "nameIdea": "세드릭",
+    "id": "4f4c28cc8496"
+  },
+  {
+    "character": "암살자/비연",
+    "heightCm": 168,
+    "weightKg": 54,
+    "nameIdea": "문채린",
+    "id": "a20af49af9eb"
+  },
+  {
+    "character": "암살자/카인",
+    "heightCm": 184,
+    "weightKg": 79,
+    "nameIdea": "라울",
+    "id": "dc2108fa5189"
+  },
+  {
+    "character": "암살자/하나",
+    "heightCm": 166,
+    "weightKg": 52,
+    "nameIdea": "서현아",
+    "id": "0066448e637c"
+  },
+  {
+    "character": "암살자/리온",
+    "heightCm": 177,
+    "weightKg": 69,
+    "nameIdea": "자일",
+    "id": "7a36b1a061b0"
+  },
+  {
+    "character": "암살자/이나",
+    "heightCm": 173,
+    "weightKg": 58,
+    "nameIdea": "홍이령",
+    "id": "587a34bb55e5"
+  },
+  {
+    "character": "암살자/율",
+    "heightCm": 180,
+    "weightKg": 70,
+    "nameIdea": "류건",
+    "id": "95cb7768e1bc"
+  },
+  {
+    "character": "암살자/세아",
+    "heightCm": 171,
+    "weightKg": 59,
+    "nameIdea": "나일라",
+    "id": "ff4a4e5a0b64"
+  },
+  {
+    "character": "암살자/그레이",
+    "heightCm": 181,
+    "weightKg": 77,
+    "nameIdea": "코르빈",
+    "id": "9b8256663cc6"
+  },
+  {
+    "character": "원거리딜러/수린",
+    "heightCm": 164,
+    "weightKg": 51,
+    "nameIdea": "백아린",
+    "id": "c7f873f0d676"
+  },
+  {
+    "character": "원거리딜러/오웬",
+    "heightCm": 184,
+    "weightKg": 83,
+    "nameIdea": "다리온",
+    "id": "a4207b4afd52"
+  },
+  {
+    "character": "원거리딜러/라니",
+    "heightCm": 167,
+    "weightKg": 54,
+    "nameIdea": "아이리스",
+    "id": "f34335516a57"
+  },
+  {
+    "character": "원거리딜러/성현",
+    "heightCm": 182,
+    "weightKg": 76,
+    "nameIdea": "정한별",
+    "id": "6efe5996e0b8"
+  },
+  {
+    "character": "원거리딜러/나나",
+    "heightCm": 155,
+    "weightKg": 46,
+    "nameIdea": "포피",
+    "id": "64ae9cd71373"
+  },
+  {
+    "character": "원거리딜러/프란",
+    "heightCm": 175,
+    "weightKg": 69,
+    "nameIdea": "테리온",
+    "id": "46de719a8c77"
+  },
+  {
+    "character": "원거리딜러/체리",
+    "heightCm": 160,
+    "weightKg": 50,
+    "nameIdea": "로지",
+    "id": "6f36eea291d1"
+  },
+  {
+    "character": "원거리딜러/루크",
+    "heightCm": 186,
+    "weightKg": 81,
+    "nameIdea": "루시우스",
+    "id": "bb32fff381f5"
+  },
+  {
+    "character": "원거리딜러/선우",
+    "heightCm": 179,
+    "weightKg": 73,
+    "nameIdea": "임지운",
+    "id": "59fc5abb23bc"
+  },
+  {
+    "character": "원거리딜러/이레",
+    "heightCm": 168,
+    "weightKg": 55,
+    "nameIdea": "한서율",
+    "id": "eea5ff101fb0"
+  },
+  {
+    "character": "음유시인/미르",
+    "heightCm": 177,
+    "weightKg": 69,
+    "nameIdea": "엘리안",
+    "id": "a6cb817027d9"
+  },
+  {
+    "character": "음유시인/아리아",
+    "heightCm": 174,
+    "weightKg": 62,
+    "nameIdea": "로잔느",
+    "id": "303052e6b30a"
+  },
+  {
+    "character": "음유시인/휘",
+    "heightCm": 180,
+    "weightKg": 70,
+    "nameIdea": "한해진",
+    "id": "69621db78666"
+  },
+  {
+    "character": "음유시인/하모니",
+    "heightCm": 162,
+    "weightKg": 53,
+    "nameIdea": "리리안",
+    "id": "9433f946fa27"
+  },
+  {
+    "character": "음유시인/키르",
+    "heightCm": 186,
+    "weightKg": 87,
+    "nameIdea": "진바",
+    "id": "5ab2c62640d6"
+  },
+  {
+    "character": "음유시인/연화",
+    "heightCm": 169,
+    "weightKg": 56,
+    "nameIdea": "심채연",
+    "id": "9ac33d8123df"
+  },
+  {
+    "character": "음유시인/리델",
+    "heightCm": 183,
+    "weightKg": 76,
+    "nameIdea": "오스카",
+    "id": "48d5e0ea8080"
+  },
+  {
+    "character": "음유시인/루나",
+    "heightCm": 171,
+    "weightKg": 56,
+    "nameIdea": "이셀라",
+    "id": "5e3edae33c5f"
+  },
+  {
+    "character": "음유시인/제온",
+    "heightCm": 185,
+    "weightKg": 81,
+    "nameIdea": "빈센트",
+    "id": "f2f930ef5dfb"
+  },
+  {
+    "character": "음유시인/소율",
+    "heightCm": 161,
+    "weightKg": 50,
+    "nameIdea": "유은별",
+    "id": "aa8c68179e77"
+  },
+  {
+    "character": "전사/묵연",
+    "heightCm": 170,
+    "weightKg": 57,
+    "nameIdea": "연화린",
+    "id": "d8f4572bef80"
+  },
+  {
+    "character": "격투가/라엘",
+    "heightCm": 172,
+    "weightKg": 63,
+    "nameIdea": "라비엔",
+    "id": "f370ff0a6fc7"
+  },
+  {
+    "character": "격투가/태산",
+    "heightCm": 191,
+    "weightKg": 99,
+    "nameIdea": "도강",
+    "id": "56fffd054a6d"
+  },
+  {
+    "character": "전사/유신",
+    "heightCm": 186,
+    "weightKg": 80,
+    "nameIdea": "류시헌",
+    "id": "85bc85bbf7d4"
+  },
+  {
+    "character": "전사/채령",
+    "heightCm": 173,
+    "weightKg": 64,
+    "nameIdea": "홍서란",
+    "id": "f2d7f57f6dcf"
+  },
+  {
+    "character": "전사/브람",
+    "heightCm": 198,
+    "weightKg": 117,
+    "nameIdea": "토르벤",
+    "id": "35624fa9c7c3"
+  },
+  {
+    "character": "전사/프레이",
+    "heightCm": 179,
+    "weightKg": 76,
+    "nameIdea": "아스트리드",
+    "id": "f76252ed474a"
+  },
+  {
+    "character": "전사/로크",
+    "heightCm": 196,
+    "weightKg": 115,
+    "nameIdea": "가렌트",
+    "id": "c5446c0d5127"
+  },
+  {
+    "character": "전사/시화",
+    "heightCm": 171,
+    "weightKg": 58,
+    "nameIdea": "백월영",
+    "id": "43f098096e51"
+  },
+  {
+    "character": "전사/현도",
+    "heightCm": 188,
+    "weightKg": 91,
+    "nameIdea": "서문혁",
+    "id": "4fdf3f15d376"
+  }
+]

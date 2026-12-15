@@ -1,0 +1,307 @@
+/* Keep the studio's classes and native dialog styles independent of the book. */
+#loreLaunch, #loreBook {
+  --paper:#eee6d9; --muted:#b6acbc; --amber:#efcf90; --brass:#d8ae66;
+  --edge:#3c3540; --gilt:#6a553b; --ink:#141219; --sheet:#1e1b22; --raised:#28242e;
+  --serif:"Batang","바탕","Noto Serif KR",serif;
+}
+#loreLaunch, #loreBook .lb-btn {
+  display:inline-flex; align-items:center; justify-content:center; gap:7px; padding:8px 13px;
+  border:1px solid var(--edge); border-radius:8px; color:var(--paper); background:var(--raised);
+  font-size:13px; font-weight:500; line-height:1.5; text-decoration:none; white-space:nowrap;
+  transition:color .15s,background-color .15s,border-color .15s;
+}
+#loreLaunch {
+  width:100%; margin:16px 0 0; padding:10px; background:linear-gradient(100deg,#382c23,#282124);
+  border-color:var(--gilt); color:var(--amber); font-weight:600;
+}
+#loreLaunch .lb-icon:last-child { margin-left:auto; width:16px }
+#loreLaunch:hover,#loreBook .lb-btn:hover { border-color:var(--brass); color:var(--amber); background-color:#322c35 }
+#loreBook .lb-icon,#loreLaunch .lb-icon {
+  display:inline-block; width:18px; height:18px; flex:none; fill:none; stroke:currentColor;
+  stroke-linecap:round; stroke-linejoin:round; stroke-width:1.6; vertical-align:middle;
+}
+#loreBook {
+  position:fixed; inset:0; margin:0; padding:0; border:none; border-radius:0;
+  width:100%; max-width:none; height:100vh; height:100dvh; max-height:none; overflow:hidden;
+  color:var(--paper); color-scheme:dark; background:var(--ink); font-size:14px; line-height:1.6;
+  word-break:keep-all; overflow-wrap:anywhere; --pad:clamp(22px,3vw,54px);
+}
+#loreBook[open] { display:grid; grid-template-columns:224px minmax(0,1fr); grid-template-rows:minmax(0,1fr) }
+#loreBook::backdrop { background:var(--ink) }
+#loreBook :where(h2,h3,p,dl,dd) { margin:0 }
+#loreBook :where(button,a,input,textarea,select,summary):focus-visible,#loreLaunch:focus-visible {
+  outline:2px solid var(--brass); outline-offset:2px;
+}
+#loreBook .lb-btn.lb-square { width:36px; height:36px; padding:0; flex:none; background:transparent }
+#loreBook .lb-btn.lb-gold { background:var(--brass); border-color:var(--brass); color:#211918; font-weight:700 }
+#loreBook .lb-btn.lb-gold:hover { background:var(--amber); color:#241317 }
+#loreBook .lb-brass, #loreBook .lb-ghost { color:var(--amber); background:#362b25; border-color:var(--gilt) }
+#loreBook .lb-ghost { background:#17151b8c }
+#loreBook .lb-quiet { padding:6px 8px; border-color:transparent; color:var(--muted); background:transparent }
+#loreBook .lb-btn.lb-more { display:flex; margin:24px auto; min-width:136px }
+#loreBook .lb-menu,#loreBook .lb-shade { display:none }
+#loreBook .lb-nav {
+  min-width:0; overflow:auto; overscroll-behavior:contain; padding:0 12px 16px;
+  border-right:1px solid var(--edge); background:linear-gradient(170deg,#201c23,#18161d 66%);
+}
+#loreBook .lb-title { padding:26px 10px 19px; border-bottom:1px solid var(--edge); margin-bottom:12px }
+#loreBook .lb-title span,#loreBook .lb-kicker { font-size:12px; font-weight:600; color:var(--brass); letter-spacing:.08em }
+#loreBook .lb-title strong { display:block; font:700 19px/1.5 var(--serif); color:var(--amber); margin-top:5px }
+#loreBook .lb-group { font-size:11px; color:#a398a9; font-weight:700; letter-spacing:.12em; margin:20px 11px 6px }
+#loreBook .lb-nav .lb-btn {
+  justify-content:flex-start; width:100%; padding:9px 11px; gap:11px; font-size:14px;
+  background:transparent; border-color:transparent; color:#d0c8d5; margin-bottom:2px;
+}
+#loreBook .lb-nav .lb-icon { color:#af9d98 }
+#loreBook .lb-nav .lb-return { border-color:var(--edge); color:var(--amber) }
+#loreBook .lb-nav .lb-btn:hover { background:#2c2731; color:var(--paper) }
+#loreBook .lb-nav .lb-btn[aria-current] {
+  color:var(--amber); background:linear-gradient(95deg,#443326,#292327);
+  box-shadow:inset 3px 0 var(--brass); font-weight:700;
+}
+#loreBook .lb-nav .lb-btn[aria-current] svg { color:var(--amber) }
+#loreBook .lb-stamp { font-size:12px; color:#aa9da9; border-top:1px solid var(--edge); padding:15px 12px 0; margin-top:20px }
+#loreBook .lb-shell { min-width:0; min-height:0; display:flex; flex-direction:column }
+#loreBook .lb-top {
+  display:flex; align-items:center; flex-wrap:wrap; gap:10px; padding:13px var(--pad);
+  border-bottom:1px solid var(--edge); background:#1b181f;
+}
+#loreBook .lb-crumb { font-weight:700; font-size:15px; margin-right:auto }
+#loreBook .lb-find { min-width:145px; width:clamp(190px,27vw,440px); position:relative }
+#loreBook .lb-find input { padding:9px 12px 9px 38px; font-size:13px; background:#121016; line-height:1.5 }
+#loreBook .lb-find svg { position:absolute; inset:50% auto auto 12px; transform:translateY(-50%); color:var(--muted) }
+#loreBook :is(.lb-mode,.lb-tools select,.lb-bar select) { width:auto; min-height:36px; font-size:13px; color:var(--paper); padding:7px 9px; max-width:100% }
+#loreBook .lb-mode { color:var(--amber); background:#261f23; border-color:var(--gilt) }
+#loreBook .lb-secret-toggle,#loreBook .lb-check { display:flex; align-items:center; gap:7px; font-size:13px }
+#loreBook :is(.lb-check,.lb-secret-toggle) input { width:16px; height:16px; accent-color:var(--brass); margin:0; flex:none }
+#loreBook .lb-scroll {
+  min-height:0; flex:1; overflow:auto; outline:none; overscroll-behavior:contain;
+  background:radial-gradient(ellipse at 85% 0%,#26202b75,transparent 55%),var(--ink);
+}
+#loreBook .lb-wrap { max-width:1620px; padding:26px var(--pad) 72px; margin:auto }
+#loreBook .lb-reading,#loreBook .lb-writing { max-width:1040px }
+#loreBook .lb-row,#loreBook .lb-bar,#loreBook .lb-heading,#loreBook .lb-tools,#loreBook .lb-character {
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px; min-width:0;
+}
+#loreBook .lb-heading { justify-content:space-between; margin:0 0 20px }
+#loreBook .lb-heading h2,#loreBook .lb-character h2 { font:700 clamp(23px,2.4vw,32px)/1.45 var(--serif) }
+#loreBook .lb-heading>div { min-width:0 }
+#loreBook .lb-note { color:var(--muted); font-size:13px; margin:5px 0; line-height:1.7; overflow-wrap:anywhere }
+#loreBook .lb-push { margin-left:auto }
+#loreBook .lb-extra { float:right; margin:0 0 7px 9px }
+#loreBook .lb-extra:empty { display:none }
+#loreBook .lb-none {
+  display:flex; flex-direction:column; align-items:center; text-align:center;
+  padding:60px 14px; gap:18px; color:var(--muted); font-size:14px;
+}
+#loreBook .lb-none svg { width:34px; height:34px; color:var(--brass); opacity:.8 }
+#loreBook .lb-toast {
+  z-index:9; position:absolute; left:50%; bottom:24px; transform:translateX(-50%); width:max-content; max-width:90%;
+  padding:12px 20px; background:#332e38; border:1px solid var(--gilt); box-shadow:0 8px 24px #07060a80; border-radius:12px;
+}
+#loreBook .lb-hero {
+  position:relative; isolation:isolate; overflow:hidden; border-radius:14px; border:1px solid #64523c;
+  padding:clamp(24px,3.5vw,52px); background:radial-gradient(ellipse at 86% 34%,#62463340,transparent 50%),linear-gradient(110deg,#29222a,#201d23 55%,#322928);
+  box-shadow:inset 0 0 0 5px #211d2399,inset 0 0 0 6px #ca9d571e;
+}
+#loreBook .lb-hero h2 { font:700 clamp(30px,3.8vw,56px)/1.4 var(--serif); color:#f4daaa; margin:9px 0 }
+#loreBook .lb-hero p { max-width:65%; font-size:15px; color:#dbd1d1; margin:0 0 24px; line-height:1.85 }
+#loreBook .lb-rail { position:absolute; z-index:-1; width:min(50%,570px); height:auto; top:50%; right:1%; transform:translateY(-50%); color:#d8b16d; opacity:.64; pointer-events:none }
+#loreBook .lb-stats { display:flex; justify-content:center; gap:12px; padding:12px 0 }
+#loreBook .lb-stats .lb-btn { font-variant-numeric:tabular-nums; color:#d1c0ac }
+#loreBook .lb-tools,#loreBook .lb-character { padding:18px 20px; border:1px solid var(--edge); background:var(--sheet); border-radius:12px; gap:14px }
+#loreBook .lb-tools>div:first-child,#loreBook .lb-character>div:first-of-type { margin-right:auto }
+#loreBook .lb-tools select { max-width:min(100%,285px) }
+#loreBook :is(.lb-tools,.lb-bar) h3 { font-size:16px; font-weight:600 }
+#loreBook .lb-bar { margin:20px 0 14px; min-height:36px }
+#loreBook .lb-bar h3 { margin-right:auto }
+#loreBook .lb-bar h3 small { color:var(--brass); margin-left:6px }
+#loreBook .lb-bar select { max-width:min(100%,208px) }
+#loreBook .lb-list { clear:both; display:grid; gap:14px; grid-template-columns:repeat(auto-fill,minmax(min(100%,295px),1fr)) }
+#loreBook .lb-card {
+  position:relative; display:flex; align-items:flex-start; flex-direction:column; gap:9px; padding:19px;
+  text-align:left; background:linear-gradient(145deg,#242029,#1d1a21); color:var(--paper); min-width:0;
+  border:1px solid var(--edge); border-radius:12px; line-height:1.6; transition:border-color .15s,background-color .15s;
+}
+#loreBook .lb-card:hover { background:#2a252c; border-color:#a78a55 }
+#loreBook .lb-card span,#loreBook .lb-card strong { max-width:100% }
+#loreBook .lb-cardline,#loreBook .lb-by { display:flex; flex-wrap:wrap; align-items:center; gap:7px; font-size:12px; color:var(--brass); width:100% }
+#loreBook .lb-card strong { font-size:17px; font-weight:600; line-height:1.55 }
+#loreBook .lb-summary { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; color:#c1b9c6; font-size:13px; line-height:1.8 }
+#loreBook .lb-by { margin-top:auto; padding-top:7px; color:#d8cfd9 }
+#loreBook .lb-by small { color:var(--muted); margin-left:auto; font-size:11px }
+#loreBook .lb-status { margin-left:auto; border:1px solid var(--edge); background:#15131980; color:#cfc2d3; font-size:11px; padding:1px 7px; border-radius:12px }
+#loreBook .lb-status[data-status="확정"] { color:#8bd2aa }
+#loreBook .lb-status[data-status="폐기"],#loreBook .lb-status[data-status="수정 필요"] { color:#ffa597 }
+#loreBook .lb-marker { background:#382f29; border-radius:5px; padding:2px 9px; font-size:12px; color:var(--amber) }
+#loreBook .lb-list:is(.lb-time,.lb-chapters) { display:flex; flex-direction:column; position:relative; margin-left:115px }
+#loreBook .lb-list:is(.lb-time,.lb-chapters)::before { content:""; position:absolute; background:var(--gilt); width:1px; left:-16px; top:25px; bottom:0 }
+#loreBook :is(.lb-time,.lb-chapters) .lb-card::before {
+  content:""; position:absolute; width:9px; height:9px; border:1px solid var(--brass); top:25px; left:-22px; transform:rotate(45deg); background:#302525;
+}
+#loreBook :is(.lb-time,.lb-chapters) .lb-marker { position:absolute; top:20px; left:-116px; background:none; font-size:13px; padding:0; width:84px; text-align:right; font-weight:700 }
+#loreBook .lb-compact .lb-card { gap:6px; padding:14px 16px }
+#loreBook .lb-compact .lb-summary { -webkit-line-clamp:1 }
+#loreBook .lb-face {
+  display:inline-grid; place-items:center; width:32px; height:36px; flex:none; border:1px solid #655342;
+  background:#322931; color:var(--amber); font-size:14px; border-radius:6px; object-fit:cover; object-position:center 15%;
+}
+#loreBook img.lb-face { background:#ece5d9 }
+#loreBook .lb-by .lb-face { width:25px; height:29px }
+#loreBook .lb-character .lb-face { width:66px; height:84px; border-radius:9px; font-size:26px }
+#loreBook .lb-character small { color:var(--muted); font-size:12px }
+#loreBook .lb-tabs { display:flex; gap:8px; overflow:auto; padding:11px 1px; margin-bottom:12px }
+#loreBook .lb-tabs .lb-btn { border-color:transparent; background:transparent; border-radius:6px; color:var(--muted) }
+#loreBook .lb-tabs .lb-btn:is(:hover,.lb-current) { color:var(--amber); border-color:var(--gilt); background:#342b26 }
+
+/* Reading and revision history */
+#loreBook .lb-article {
+  margin:18px 0; padding:clamp(24px,4.2vw,64px); background:linear-gradient(170deg,#242028,#1c1a21 30%);
+  border:1px solid var(--edge); border-top-color:var(--gilt); border-radius:12px;
+}
+#loreBook .lb-article h2 { font:700 clamp(24px,3vw,37px)/1.48 var(--serif); margin:10px 0 14px; color:#f4dba9 }
+#loreBook .lb-article h3 { font-size:19px; color:var(--amber); margin:12px 0 }
+#loreBook .lb-prose,#loreBook .lb-info dd { white-space:pre-wrap; overflow-wrap:anywhere; line-height:2 }
+#loreBook .lb-prose { margin:24px 0; color:#e8e1dc; font-size:16px; line-height:2.08 }
+#loreBook .lb-inline { padding:0; display:inline; background:transparent; font:inherit; color:var(--amber); border:0; border-radius:0; border-bottom:1px dotted #bda074; white-space:normal }
+#loreBook .lb-inline:hover { background:transparent; color:#fff2cf; border-bottom-style:solid }
+#loreBook .lb-people { margin:20px 0; gap:9px }
+#loreBook .lb-person { text-align:left; padding:5px 10px 5px 5px; background:#18161c }
+#loreBook .lb-person small { display:block; font-size:11px; color:var(--muted) }
+#loreBook .lb-info { display:grid; grid-template-columns:minmax(88px,23%) minmax(0,1fr); margin:24px 0; border-top:1px solid var(--edge) }
+#loreBook .lb-info>* { border-bottom:1px solid var(--edge); padding:12px 8px; min-width:0 }
+#loreBook .lb-info dt { color:var(--brass); line-height:2; font-size:13px; font-weight:600 }
+#loreBook .lb-link { background:transparent; border-color:var(--gilt); color:var(--amber); padding:4px 9px; white-space:normal; text-align:left }
+#loreBook .lb-jumps { border-block:1px solid var(--edge); padding:10px 0 }
+#loreBook .lb-jumps .lb-btn { white-space:normal; text-align:left }
+#loreBook .lb-scene { padding:30px 0 1px; scroll-margin-top:12px }
+#loreBook .lb-scene h3 { font:700 23px/1.6 var(--serif); color:var(--paper) }
+#loreBook .lb-scene + .lb-scene { border-top:1px solid var(--edge) }
+#loreBook .lb-secret { border:1px solid #69505f; background:#37273266; padding:18px 22px; margin:22px 0; border-radius:10px }
+#loreBook .lb-secret h3 { font-size:14px; color:#edb8cb; margin:0 }
+#loreBook .lb-secret .lb-prose { margin:12px 0 0; font-size:14px }
+#loreBook .lb-pagers { display:flex; gap:14px; border-top:1px solid var(--edge); margin-top:28px; padding-top:20px }
+#loreBook .lb-page-link { flex:1; flex-direction:column; white-space:normal; font-size:12px; color:var(--muted) }
+#loreBook .lb-page-link b { color:var(--amber); font-size:14px }
+#loreBook .lb-version { background:var(--sheet); margin-bottom:12px; border-radius:10px; border:1px solid var(--edge); padding:16px }
+#loreBook :is(.lb-version,#lb-conflict) pre { white-space:pre-wrap; overflow-wrap:anywhere; font:13px/1.8 "Malgun Gothic",sans-serif; background:var(--ink); border-radius:8px; padding:16px; max-height:46vh; overflow:auto }
+
+/* The editing toolbar remains reachable even in a long story. */
+#loreBook .lb-writing { padding-top:0 }
+#loreBook .lb-editbar { position:sticky; z-index:2; top:0; display:flex; flex-wrap:wrap; gap:8px; align-items:center; background:var(--ink); border-bottom:1px solid var(--edge); padding:14px 0; margin-bottom:18px }
+#loreBook #lb-save-state { flex:1; text-align:right; color:#9ecdae; font-size:13px; min-width:122px; padding:0 6px }
+#loreBook #lb-save-state.lb-warning { color:#ffb7a2 }
+#loreBook #lb-conflict { border:1px solid #ad695a; border-radius:12px; padding:16px; margin-bottom:16px; background:#352326 }
+#loreBook .lb-form,#loreBook .lb-grid { display:grid; gap:16px; grid-template-columns:minmax(0,1fr) }
+#loreBook .lb-grid { grid-template-columns:repeat(3,minmax(0,1fr)); align-items:end }
+#loreBook .lb-grid,#loreBook .lb-form section { border-radius:12px; border:1px solid var(--edge); padding:20px; background:var(--sheet) }
+#loreBook .lb-form h3 { margin:0 0 10px; font-size:16px; color:var(--amber) }
+#loreBook .lb-wide { grid-column:1/-1 }
+#loreBook .lb-form label { font-size:13px; color:#cfc3d0; min-width:0 }
+#loreBook .lb-form label:not(.lb-check) { display:block }
+#loreBook .lb-form .lb-check { min-height:42px }
+#loreBook .lb-form :is(input:not([type=checkbox]),textarea,select) { display:block; margin-top:6px; font-size:14px; color:var(--paper); line-height:1.65; background:#151319; border:1px solid #463d4b; scroll-margin-block:110px 18px }
+#loreBook .lb-form :is(input,textarea,select):focus { border-color:var(--brass) }
+#loreBook .lb-form [disabled] { color:var(--muted); opacity:.8 }
+#loreBook .lb-form textarea { min-height:65px; resize:vertical; padding:12px 14px; line-height:1.8 }
+#loreBook .lb-form textarea[data-key="body"] { font-size:15px }
+#loreBook .lb-add-person { align-items:flex-end; margin:10px 0 6px }
+#loreBook .lb-add-person input { flex:1 1 160px; min-width:0 }
+#loreBook .lb-add-person select { flex:2 1 215px; min-width:0 }
+#loreBook .lb-add-person .lb-btn { min-height:42px }
+#loreBook .lb-member { display:flex; flex-wrap:wrap; align-items:center; gap:9px; border-top:1px solid var(--edge); padding:10px 0; margin-top:8px }
+#loreBook .lb-member>span:not(.lb-face) { flex:1 1 165px; font-size:13px }
+#loreBook .lb-move { gap:5px; margin-left:auto }
+#loreBook .lb-move .lb-btn { width:32px; height:32px }
+#loreBook .lb-detail { display:grid; align-items:start; grid-template-columns:minmax(110px,1fr) minmax(0,3fr) auto; gap:10px; margin-block:12px }
+#loreBook .lb-detail .lb-wide { grid-column:auto }
+#loreBook .lb-detail .lb-move { margin-top:30px }
+#loreBook .lb-scene-edit { display:grid; grid-template-columns:minmax(0,1fr); gap:12px; padding:16px; border:1px solid var(--edge); border-radius:10px; background:#29252d; margin-block:14px }
+#loreBook .lb-scene-edit .lb-row>label { flex:1 1 195px }
+#loreBook .lb-form details { padding:10px 0 }
+#loreBook .lb-form summary { font-size:13px; margin-bottom:6px }
+@media (max-height:850px) {
+  #loreBook .lb-nav .lb-btn { padding-block:7px }
+  #loreBook .lb-group { margin-top:12px }
+  #loreBook .lb-title { padding-block:18px 12px }
+}
+@media (max-width:1100px) {
+  #loreLaunch { font-size:12px; padding:8px 3px; gap:5px }
+  #loreLaunch .lb-icon:last-child { display:none }
+  #loreBook[open] { grid-template-columns:196px minmax(0,1fr) }
+  #loreBook .lb-nav { padding-inline:8px }
+  #loreBook .lb-title strong { font-size:17px }
+  #loreBook .lb-nav .lb-btn { font-size:13px; gap:9px }
+  #loreBook .lb-top { gap:7px }
+  #loreBook .lb-crumb { font-size:14px }
+  #loreBook .lb-find { width:clamp(145px,20vw,260px) }
+  #loreBook .lb-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  #loreBook .lb-rail { opacity:.37 }
+}
+@media (max-width:940px) {
+  #loreBook[open] { display:flex; --pad:18px }
+  #loreBook .lb-shell { flex:1 }
+  #loreBook .lb-nav { position:absolute; width:min(275px,80vw); inset:0 auto 0 0; z-index:7; display:none; padding:0 14px 24px }
+  #loreBook .lb-menu { display:inline-flex }
+  #loreBook.lb-menu-open .lb-nav { display:block; box-shadow:10px 0 30px #09080b7a }
+  #loreBook.lb-menu-open .lb-shade { display:block; position:absolute; inset:0; width:100%; background:#08060bc4; z-index:6; border:0 }
+  #loreBook .lb-find { width:26vw }
+  #loreBook .lb-wrap:not(.lb-writing) { padding-top:18px }
+}
+@media (max-width:710px) {
+  #loreBook .lb-top { padding-block:10px }
+  #loreBook .lb-find { order:2; flex:1 0 100% }
+  #loreBook.lb-editing .lb-find { display:none }
+  #loreBook .lb-crumb { font-size:13px; max-width:28vw; overflow:hidden; white-space:nowrap; text-overflow:ellipsis }
+  #loreBook .lb-editbar { padding-block:10px }
+  #loreBook .lb-editbar strong { margin-right:auto }
+  #loreBook #lb-save-state { order:2; flex:1 0 100%; text-align:left }
+  #loreBook .lb-detail { grid-template-columns:minmax(0,1fr) auto; gap:6px }
+  #loreBook .lb-detail .lb-wide { grid-column:1/-1; grid-row:2 }
+  #loreBook .lb-detail .lb-move { margin-top:32px }
+  #loreBook .lb-hero p { max-width:100% }
+  #loreBook .lb-rail { opacity:.17; width:75% }
+  #loreBook .lb-tools { padding:14px }
+  #loreBook .lb-tools select { max-width:100%; width:100% }
+  #loreBook .lb-bar { margin-block:14px }
+  #loreBook .lb-list { gap:10px }
+  #loreBook .lb-list:is(.lb-time,.lb-chapters) { margin-left:16px }
+  #loreBook :is(.lb-time,.lb-chapters) .lb-marker { position:static; width:auto; padding:2px 9px; background:#362c27; font-size:12px }
+  #loreBook .lb-grid,#loreBook .lb-form section { padding:14px; gap:10px }
+}
+@media (max-width:520px) {
+  #loreLaunch .lb-icon { display:none }
+  #loreBook[open] { --pad:12px }
+  #loreBook .lb-crumb { display:none }
+  #loreBook .lb-mode { margin-left:auto; font-size:12px; padding-inline:6px }
+  #loreBook .lb-top { gap:5px }
+  #loreBook .lb-secret-toggle { font-size:12px; gap:4px }
+  #loreBook .lb-hero { padding:23px 17px }
+  #loreBook .lb-hero h2 { font-size:27px }
+  #loreBook .lb-stats { gap:0; justify-content:space-between; flex-wrap:wrap }
+  #loreBook .lb-stats .lb-btn { font-size:12px; padding-inline:3px }
+  #loreBook .lb-btn:not(.lb-navitem,.lb-inline,.lb-square) { padding:7px 9px; font-size:12px }
+  #loreBook .lb-bar h3 { flex-basis:100%; margin-bottom:5px }
+  #loreBook .lb-bar select { max-width:calc(50% - 5px); flex:1 0 auto }
+  #loreBook .lb-card,#loreBook .lb-character { padding:15px }
+  #loreBook .lb-article { padding:22px 15px }
+  #loreBook .lb-article h2 { font-size:22px }
+  #loreBook .lb-article h3 { font-size:18px }
+  #loreBook .lb-prose { font-size:15px }
+  #loreBook .lb-info { display:block }
+  #loreBook .lb-info dt { border-bottom:0; padding:10px 0 0 }
+  #loreBook .lb-info dd { padding:1px 0 10px }
+  #loreBook .lb-grid { grid-template-columns:minmax(0,1fr) }
+  #loreBook .lb-form .lb-scene-edit { padding:10px }
+  #loreBook .lb-editbar { gap:5px }
+  #loreBook .lb-editbar strong { font-size:12px }
+  #loreBook .lb-editbar .lb-icon { display:none }
+  #loreBook .lb-move { gap:4px }
+}
+@media (max-width:365px) {
+  #loreBook .lb-top .lb-btn { width:31px; height:34px }
+  #loreBook .lb-editbar strong { display:none }
+  #loreBook .lb-editbar [data-lb="done"] { margin-right:auto }
+}
+
+#loreBook img.lb-face[data-face="a412acbd0261"]{object-position:50% 65%}

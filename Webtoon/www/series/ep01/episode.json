@@ -1,0 +1,1486 @@
+{
+  "id": "ep01",
+  "no": 1,
+  "title": "세 번째 매듭",
+  "hero": "731c03e16e2c",
+  "cast": [
+    "731c03e16e2c",
+    "5ab2c62640d6"
+  ],
+  "summary": "누구보다 빨리 도착하는 시온은 왜 늘 맨 뒤에 있을까? 고기만두가 식기 전에 옥상으로 돌아가려는 밤, 계단 하나가 통째로 사라진다.",
+  "date": "2026-12-15",
+  "thumb": "thumb.png",
+  "region": "이음시 · 북문 계단",
+  "panels": [
+    {
+      "id": "ep01-001",
+      "src": "s01.png",
+      "cast": [],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "돌아보면, 계단이 한 층씩 없어졌다.",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 24,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep01-002",
+      "src": "s01.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "투둑",
+          "x": 28,
+          "y": 76,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 5,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        591
+      ]
+    },
+    {
+      "id": "ep01-003",
+      "src": "s01.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "…또 나만 남았네.",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 104,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep01-004",
+      "src": "s02.png",
+      "cast": [],
+      "location": "가락지 중앙역 · 북문",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "회력 413년 6월　·　이음시 북문, 해 질 무렵",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 51,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        586
+      ]
+    },
+    {
+      "id": "ep01-005",
+      "src": "s02.png",
+      "cast": [],
+      "location": "가락지 중앙역 · 북문",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "오늘도 맨 먼저 올라왔더라, 시온아.",
+          "x": 24,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 13,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        590,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep01-006",
+      "src": "s02.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "가락지 중앙역 · 북문",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "그럼 만두 하나 더 줘야지.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 25,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep01-007",
+      "src": "s03.png",
+      "cast": [],
+      "location": "북문 만둣집",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "톡",
+          "x": 83,
+          "y": 29,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 8,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep01-008",
+      "src": "s03.png",
+      "cast": [],
+      "location": "북문 만둣집",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "일등이 왜 늘 꼴찌 무리랑 내려와?",
+          "x": 22,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 22,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        587
+      ]
+    },
+    {
+      "id": "ep01-009",
+      "src": "s03.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 만둣집",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "길이 하나잖아.",
+          "x": 63,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 62,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1182,
+        887,
+        592
+      ]
+    },
+    {
+      "id": "ep01-010",
+      "src": "s04.png",
+      "cast": [],
+      "location": "가락지 중앙역 · 서관",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "덜컹",
+          "x": 17,
+          "y": 25,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 12,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep01-011",
+      "src": "s04.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "가락지 중앙역 · 서관",
+      "technique": "",
+      "lines": [
+        {
+          "type": "thought",
+          "speaker": "731c03e16e2c",
+          "text": "한 번.",
+          "x": 21,
+          "y": 18,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 30,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep01-012",
+      "src": "s04.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "가락지 중앙역 · 서관",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "늦발. 또 풀렸나?",
+          "x": 76,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 38,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep01-013",
+      "src": "s05.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "서관 · 지난해",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "회력 412년 겨울　·　처음 만난 날",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "행진 끝났는데 북은 왜 쳐?",
+          "x": 68,
+          "y": 85,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 28,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        587
+      ]
+    },
+    {
+      "id": "ep01-014",
+      "src": "s05.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "서관 · 지난해",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "끝내고 싶으면 자네가 쳐 보게.",
+          "x": 70,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 14,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        587
+      ]
+    },
+    {
+      "id": "ep01-015",
+      "src": "s05.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "서관 · 지난해",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "통, 토독",
+          "x": 73,
+          "y": 24,
+          "align": "center",
+          "size": 1.55
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "아. 이제 다 왔구나.",
+          "x": 27,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 90,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep01-016",
+      "src": "s06.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 옥상길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "다시, 북문",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "느린북. 오늘은 진짜 먼저 가.",
+          "x": 67,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 16,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        662
+      ]
+    },
+    {
+      "id": "ep01-017",
+      "src": "s06.png",
+      "cast": [],
+      "location": "북문 옥상길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "저기요! 북문까지 같이 가실 분!",
+          "x": 66,
+          "y": 22,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 20,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        665,
+        887,
+        550
+      ]
+    },
+    {
+      "id": "ep01-018",
+      "src": "s06.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "북문 옥상길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "저쪽에선 의견이 다르군.",
+          "x": 25,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 34,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1220,
+        887,
+        554
+      ]
+    },
+    {
+      "id": "ep01-019",
+      "src": "s07.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 첫 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "아, 귀찮아. 딱 한 층이다.",
+          "x": 63,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 32,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        586
+      ]
+    },
+    {
+      "id": "ep01-020",
+      "src": "s07.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 첫 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "thought",
+          "speaker": "731c03e16e2c",
+          "text": "두 번.",
+          "x": 69,
+          "y": 78,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 12,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        587
+      ]
+    },
+    {
+      "id": "ep01-021",
+      "src": "s07.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 첫 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "만두 식어요, 총각.",
+          "x": 75,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "고기만두면 두 층.",
+          "x": 22,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 65,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1185,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep01-022",
+      "src": "s08.png",
+      "cast": [],
+      "location": "북문 계단 · 옥상 건널목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "땡　땡",
+          "x": 19,
+          "y": 66,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 4,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep01-023",
+      "src": "s08.png",
+      "cast": [],
+      "location": "북문 계단 · 옥상 건널목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "내 환승표…!",
+          "x": 21,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 8,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep01-024",
+      "src": "s08.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 옥상 건널목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "개찰새다!",
+          "x": 23,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "수레 좀 맡아.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 18,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ]
+    },
+    {
+      "id": "ep01-025",
+      "src": "s09.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "백야의 검객 · 평타 연출안",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "비켜, 졸려.",
+          "x": 20,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 7,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        587
+      ]
+    },
+    {
+      "id": "ep01-026",
+      "src": "s09.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "백야의 검객 · 평타 연출안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "촤악",
+          "x": 19,
+          "y": 20,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 2,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep01-027",
+      "src": "s09.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "백야의 검객 · 평타 연출안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "틱",
+          "x": 83,
+          "y": 32,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 1,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ]
+    },
+    {
+      "id": "ep01-028",
+      "src": "s10.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "백야의 검객 · 평타 3타 연출안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "콰아아앙",
+          "x": 74,
+          "y": 81,
+          "align": "center",
+          "size": 2.1
+        }
+      ],
+      "gap": 81,
+      "w": 941,
+      "h": 1672
+    },
+    {
+      "id": "ep01-029",
+      "src": "s11.png",
+      "cast": [],
+      "location": "북문 옥상 건널목",
+      "technique": "",
+      "lines": [],
+      "gap": 58,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        472
+      ]
+    },
+    {
+      "id": "ep01-030",
+      "src": "s11.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "살았다… 총각, 다리 괜찮아요?",
+          "x": 71,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 24,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        476,
+        887,
+        643
+      ]
+    },
+    {
+      "id": "ep01-031",
+      "src": "s11.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "오늘도 일등인데, 뭐.",
+          "x": 29,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 44,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1123,
+        887,
+        651
+      ]
+    },
+    {
+      "id": "ep01-032",
+      "src": "s12.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "귀찮아, 먼저 가.",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 18,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep01-033",
+      "src": "s12.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "thought",
+          "speaker": "731c03e16e2c",
+          "text": "세 번.",
+          "x": 74,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 25,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        590,
+        887,
+        591
+      ]
+    },
+    {
+      "id": "ep01-034",
+      "src": "s12.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "그런데 이번엔, 묶고 나서도 일어날 수가 없었다.",
+          "x": 50,
+          "y": 101,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 92,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ]
+    },
+    {
+      "id": "ep01-035",
+      "src": "s13.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "둥",
+          "x": 44,
+          "y": 24,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 6,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep01-036",
+      "src": "s13.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "다 왔군.",
+          "x": 78,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 28,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep01-037",
+      "src": "s13.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "또 왔어? 뒤에 사람 없는데.",
+          "x": 24,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 30,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1185,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep01-038",
+      "src": "s14.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 노란 난간",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "내 뒤엔 하나 있는데.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 31,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        630
+      ]
+    },
+    {
+      "id": "ep01-039",
+      "src": "s14.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 노란 난간",
+      "technique": "",
+      "lines": [],
+      "gap": 66,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        634,
+        887,
+        643
+      ]
+    },
+    {
+      "id": "ep01-040",
+      "src": "s14.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 노란 난간",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "이 점 하나가 한 층이었는데.",
+          "x": 35,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 74,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1281,
+        887,
+        493
+      ]
+    },
+    {
+      "id": "ep01-041",
+      "src": "s15.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "동생은 꼭 나보다 한 층 빨랐다.",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 40,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        626
+      ]
+    },
+    {
+      "id": "ep01-042",
+      "src": "s15.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "자, 한 층 왔다! 형, 여기까지는 네 거야.",
+          "x": 75,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 53,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        628,
+        887,
+        553
+      ]
+    },
+    {
+      "id": "ep01-043",
+      "src": "s15.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "…진짜로 못 걷겠어.",
+          "x": 65,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 91,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ]
+    },
+    {
+      "id": "ep01-044",
+      "src": "s16.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 노란 난간",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "나 좀 기다려 줄래?",
+          "x": 57,
+          "y": 101,
+          "align": "center",
+          "size": 1.22
+        }
+      ],
+      "gap": 96,
+      "w": 941,
+      "h": 1672
+    },
+    {
+      "id": "ep01-045",
+      "src": "s17.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 만두통",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "만두 몇 개 남았나?",
+          "x": 78,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 16,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        665
+      ]
+    },
+    {
+      "id": "ep01-046",
+      "src": "s17.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 만두통",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "…셋.",
+          "x": 26,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        },
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "기다리기엔 하나 모자라네.",
+          "x": 75,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 29,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        669,
+        887,
+        548
+      ]
+    },
+    {
+      "id": "ep01-047",
+      "src": "s17.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 만두통",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "진짜 귀찮게 하네, 이 아저씨.",
+          "x": 24,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 58,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1221,
+        887,
+        553
+      ]
+    },
+    {
+      "id": "ep01-048",
+      "src": "s18.png",
+      "cast": [],
+      "location": "북문 옥상길 · 반대편",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "두 분! 이쪽에서 기다릴게요!",
+          "x": 63,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 55,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        547
+      ]
+    },
+    {
+      "id": "ep01-049",
+      "src": "s18.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 옥상길 · 반대편",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "두웅",
+          "x": 12,
+          "y": 80,
+          "align": "center",
+          "size": 1.72
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "너, 방금 안 쳤잖아.",
+          "x": 30,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 15,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        550,
+        887,
+        674
+      ]
+    },
+    {
+      "id": "ep01-050",
+      "src": "s18.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "북문 옥상길 · 반대편",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "…이건 내 북인데.",
+          "x": 64,
+          "y": 101,
+          "align": "center",
+          "size": 1.13
+        }
+      ],
+      "gap": 93,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1227,
+        887,
+        547
+      ]
+    }
+  ]
+}

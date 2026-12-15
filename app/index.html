@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>RPG 캐릭터 보관함</title>
+<style>
+:root{
+  --bg:#121015;--panel:#1a171e;--panel2:#221e27;--panel3:#2b2631;--line:#342e3b;
+  --text:#ede6da;--dim:#9b929d;--gold:#d6b26a;--gold2:#f1d593;--red:#e0685c;--ok:#7cc48f;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);
+  font-family:"Malgun Gothic","맑은 고딕","Apple SD Gothic Neo",system-ui,sans-serif;font-size:14px}
+body{display:flex;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+input,textarea,select{font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);
+  border-radius:8px;padding:9px 11px;outline:none;width:100%}
+input:focus,textarea:focus,select:focus{border-color:var(--gold)}
+textarea{resize:vertical;min-height:90px;line-height:1.5}
+
+/* 사이드바 */
+aside{width:236px;flex:none;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;height:100vh}
+.brand{padding:22px 20px 18px;border-bottom:1px solid var(--line)}
+.brand h1{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:19px;color:var(--gold2);letter-spacing:.5px}
+.brand p{margin:5px 0 0;color:var(--dim);font-size:12px}
+.classes{flex:1;overflow:auto;padding:10px 8px}
+.cls{display:flex;align-items:center;gap:6px;padding:9px 12px;border-radius:8px;cursor:pointer;user-select:none;position:relative}
+.cls:hover{background:var(--panel2)}
+.cls.on{background:var(--panel3);color:var(--gold2)}
+.cls .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cls .ct{color:var(--dim);font-size:12px;min-width:18px;text-align:right}
+.cls .tools{display:none;gap:2px}
+.cls:hover .tools{display:flex}
+.cls:hover .ct{display:none}
+.cls .tools button{background:none;border:0;color:var(--dim);padding:0 4px;font-size:13px}
+.cls .tools button:hover{color:var(--gold2)}
+.cls.drag-over{outline:1px dashed var(--gold)}
+.sep{height:1px;background:var(--line);margin:8px 6px}
+.side-btn{margin:10px 14px 16px;padding:9px;border-radius:8px;border:1px dashed var(--line);background:none;color:var(--dim)}
+.side-btn:hover{color:var(--gold2);border-color:var(--gold)}
+
+/* 메인 */
+main{flex:1;display:flex;flex-direction:column;height:100vh;min-width:0}
+.top{display:flex;align-items:center;gap:10px;padding:14px 22px;border-bottom:1px solid var(--line)}
+.top h2{margin:0;font-size:18px;font-weight:600;white-space:nowrap}
+.top .sub{color:var(--dim);font-size:12px;white-space:nowrap}
+.top .grow{flex:1}
+.top input{width:220px}
+.top select{width:auto}
+.btn{background:var(--panel3);border:1px solid var(--line);border-radius:8px;padding:9px 14px;white-space:nowrap}
+.btn:hover{border-color:var(--gold)}
+.btn.primary{background:var(--gold);color:#1b1408;border-color:var(--gold);font-weight:600}
+.btn.primary:hover{background:var(--gold2)}
+.btn.danger{color:var(--red)}
+.btn.danger:hover{border-color:var(--red)}
+.btn.sm{padding:6px 10px;font-size:13px}
+.content{flex:1;overflow:auto;padding:20px 22px 60px}
+.group h3{margin:6px 0 12px;font-size:15px;color:var(--gold);font-weight:600;display:flex;gap:8px;align-items:baseline}
+.group h3 span{color:var(--dim);font-size:12px;font-weight:400}
+.group{margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--card,190px),1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .12s,border-color .12s}
+.card:hover{transform:translateY(-2px);border-color:var(--gold)}
+.card .thumb{aspect-ratio:3/4;background:#0c0b0e;display:flex;align-items:center;justify-content:center;position:relative}
+.card .thumb img{width:100%;height:100%;object-fit:contain}
+.card .thumb .noimg{color:var(--dim);font-size:12px}
+.card .multi{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.65);border-radius:10px;padding:2px 8px;font-size:11px}
+.card .meta{padding:9px 11px}
+.card .name{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card .badge{color:var(--dim);font-size:12px;margin-top:2px}
+.empty{margin:70px auto;max-width:460px;text-align:center;color:var(--dim);line-height:1.8}
+.empty .key{display:inline-block;border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:1px 8px;color:var(--text);background:var(--panel2);font-size:13px}
+.empty b{color:var(--gold2)}
+
+/* 모달 */
+.overlay{position:fixed;inset:0;background:rgba(6,5,8,.78);display:none;align-items:center;justify-content:center;z-index:10;padding:28px}
+.overlay.show{display:flex}
+.modal{background:var(--panel);border:1px solid var(--line);border-radius:14px;width:min(1180px,100%);max-height:100%;display:flex;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.modal.small{width:min(760px,100%)}
+.viewer{flex:1.4;min-width:0;background:#0c0b0e;display:flex;flex-direction:column}
+.stage{flex:1;min-height:300px;display:flex;align-items:center;justify-content:center;position:relative;padding:14px}
+.stage img{max-width:100%;max-height:calc(100vh - 220px);object-fit:contain;cursor:zoom-in}
+.stage .placeholder{color:var(--dim);text-align:center;line-height:1.8;padding:40px}
+.stage .nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.5);border:0;border-radius:50%;width:38px;height:38px;font-size:18px}
+.stage .nav:hover{background:rgba(0,0,0,.8)}
+.stage .prev{left:10px}.stage .next{right:10px}
+.thumbs{display:flex;gap:8px;padding:10px 14px;overflow-x:auto;border-top:1px solid var(--line);min-height:78px;align-items:center}
+.thumbs .t{width:52px;height:60px;flex:none;border-radius:6px;overflow:hidden;border:2px solid transparent;cursor:pointer;background:#000;position:relative}
+.thumbs .t img{width:100%;height:100%;object-fit:cover}
+.thumbs .t.on{border-color:var(--gold)}
+.thumbs .t .x{position:absolute;right:1px;top:1px;background:rgba(0,0,0,.7);border:0;border-radius:4px;font-size:10px;line-height:1;padding:3px 4px;display:none}
+.thumbs .t:hover .x{display:block}
+.thumbs .hint{color:var(--dim);font-size:12px;white-space:nowrap;padding:0 6px}
+.form{width:360px;flex:none;padding:22px;display:flex;flex-direction:column;gap:14px;overflow:auto}
+.form h2{margin:0 0 2px;font-size:18px}
+.form label{display:block;color:var(--dim);font-size:12px;margin-bottom:6px}
+.form .row{display:flex;gap:8px;flex-wrap:wrap}
+.form .grow{flex:1}
+.form .foot{margin-top:auto;display:flex;gap:8px;justify-content:flex-end;padding-top:8px;flex-wrap:wrap}
+.form .tip{color:var(--dim);font-size:12px;line-height:1.6;background:var(--panel2);border-radius:8px;padding:10px 12px}
+.form .tip b{color:var(--gold2);font-weight:600}
+.shake{animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:20;display:none;align-items:center;justify-content:center;cursor:zoom-out}
+.lightbox.show{display:flex}
+.lightbox img{max-width:98vw;max-height:98vh;object-fit:contain}
+
+.dropzone{position:fixed;inset:0;z-index:30;display:none;align-items:center;justify-content:center;background:rgba(214,178,106,.12);border:3px dashed var(--gold);font-size:20px;color:var(--gold2);pointer-events:none}
+.dropzone.show{display:flex}
+
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:var(--panel3);border:1px solid var(--line);
+  padding:10px 18px;border-radius:10px;opacity:0;transition:.2s;z-index:40;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%)}
+.toast.err{border-color:var(--red);color:#ffb3aa}
+.toast.ok{border-color:var(--ok)}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#3a3340;border-radius:6px}::-webkit-scrollbar-track{background:transparent}
+</style>
+<link rel="stylesheet" href="/studio.css">
+<link rel="stylesheet" href="/atlas.css"><link rel="stylesheet" href="/lore.css">
+<link rel="stylesheet" href="/feedback.css">
+</head>
+<body>
+
+<aside>
+  <div class="brand">
+    <h1>⚔ 캐릭터 보관함</h1>
+    <p>언젠가 3D로 태어날 나의 영웅들</p>
+  </div>
+  <div class="classes" id="classList"></div>
+  <button class="btn sm" id="tasksBtn">일러스트 작업 목록</button>
+  <button class="btn sm" id="commonBtn">공통 애니메이션</button>
+  <button class="btn sm" id="trashBtn">휴지통 · 복구</button>
+  <button class="side-btn" id="addClassBtn">+ 계열 추가</button>
+</aside>
+
+<main>
+  <div class="top">
+    <h2 id="viewTitle">전체</h2>
+    <span class="sub" id="viewSub"></span>
+    <div class="grow"></div>
+    <input id="search" placeholder="이름 · 후보 · 장비 · 설정 검색">
+    <select id="sort">
+      <option value="new">최신순</option>
+      <option value="old">오래된순</option>
+      <option value="name">이름순</option>
+    </select>
+    <input type="range" id="size" min="130" max="340" value="190" title="카드 크기" style="width:90px;padding:0">
+    <button class="btn" id="openStoreBtn" title="탐색기로 보관함 폴더 열기">📁</button>
+    <button class="btn primary" id="newBtn">+ 새 캐릭터</button>
+  </div>
+  <div class="filters"><select id="job"></select><select id="stage"></select><select id="state"></select><select id="origin"></select><button class="btn sm" id="clear">필터 해제</button><span id="summary"></span></div>
+  <div class="content" id="content"></div>
+</main>
+
+<!-- 새 캐릭터 -->
+<div class="overlay" id="newOverlay">
+  <div class="modal">
+    <div class="viewer">
+      <div class="stage" id="newStage"></div>
+      <div class="thumbs" id="newThumbs"></div>
+    </div>
+    <div class="form">
+      <h2>새 캐릭터 등록</h2>
+      <div><label for="newName">이름</label><div class="profile-line"><input id="newName" placeholder="이름을 입력하거나 뽑아 보세요" maxlength="60"><button class="btn sm" id="drawName">이름 뽑기</button></div></div>
+      <div><label>계열</label><select id="newCls"></select></div>
+      <div class="profile-line sizes">
+        <label>키 (cm)<input id="newHeight" type="number" min="0.1" step="0.1" placeholder="미정"></label>
+        <label>몸무게 (kg)<input id="newWeight" type="number" min="0.1" step="0.1" placeholder="미정"></label>
+        <button class="btn sm" id="drawSize">체격 뽑기</button>
+      </div>
+      <div><label>메모 (선택) — 설정·성격·장비 등, 나중에 AI에게 건넬 설명</label>
+        <textarea id="newMemo" placeholder="예: 은발, 왼눈 흉터, 2m 대검, 검붉은 판금 갑옷…"></textarea></div>
+      <div class="tip"><b>Ctrl+V</b>를 더 누르면 같은 캐릭터에 일러스트가 추가돼요. (앞모습·옆모습·뒷모습을 모아두면 나중에 3D 만들 때 좋아요)</div>
+      <div class="foot">
+        <button class="btn" id="pickFileNew">파일에서 추가</button>
+        <button class="btn" data-close>취소</button>
+        <button class="btn primary" id="saveNew">저장 (Enter)</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 캐릭터 상세 -->
+<div class="overlay" id="detailOverlay">
+  <div class="modal">
+    <nav id="roster"></nav>
+    <section id="workspace">
+    <header class="bar"><button class="btn sm" id="prevChar">‹ 이전</button><strong id="who"></strong><button class="btn sm" id="nextChar">다음 ›</button><span id="saveStat"></span><a class="btn sm" id="export">전체 ZIP</a><button class="btn sm" id="exitDetail" data-close>닫기 ×</button></header>
+    <div id="tabs"></div>
+    <div id="basic">
+    <div class="viewer">
+      <div class="stage" id="dStage"></div>
+      <div class="thumbs" id="dThumbs"></div>
+    </div>
+    <div class="form">
+      <h2 id="dTitle"></h2>
+      <div>
+        <label for="dName">이름</label><input id="dName" maxlength="60">
+        <div class="profile-line idea-row"><span>이름 후보</span><strong id="nameIdea" aria-live="polite"></strong>
+          <button class="btn sm" id="rerollName">다시 뽑기</button><button class="btn sm" id="useIdea">적용</button>
+        </div>
+      </div>
+      <div class="pair sizes" title="신발과 장비를 제외한 캐릭터 설정값">
+        <label>키 (cm)<input id="heightCm" type="number" min="0.1" step="0.1" placeholder="미정"></label>
+        <label>몸무게 (kg)<input id="weightKg" type="number" min="0.1" step="0.1" placeholder="미정"></label>
+      </div>
+      <div><label>계열</label><select id="dCls"></select></div>
+      <div class="pair"><label>직업<input id="role"></label><label>전직 단계<input id="rank" placeholder="미정"></label></div>
+      <div><label id="descTitle">캐릭터 설명</label><textarea id="description" rows="5"></textarea></div>
+      <div><label>메모</label><textarea id="dMemo" rows="7"></textarea></div>
+      <div class="row">
+        <button class="btn sm" id="dCover">★ 대표 이미지로</button>
+        <button class="btn sm" id="dAddFile">+ 파일 추가</button>
+        <button class="btn sm" id="dFolder">📁 폴더 열기</button>
+      </div>
+      <div id="photoTools"></div>
+      <details open><summary id="progressTitle">제작 진행도</summary><div id="checks"></div></details>
+      <div class="foot">
+        <button class="btn danger" id="dDelete">캐릭터 삭제</button>
+        <div style="flex:1"></div>
+        <button class="btn primary" id="dSave">변경 저장</button>
+      </div>
+    </div>
+    </div>
+    <div id="production" hidden></div>
+    </section>
+  </div>
+</div>
+<dialog id="preview"></dialog>
+<dialog id="recovery"></dialog>
+
+<div class="lightbox" id="lightbox"><img id="lightImg" alt=""></div>
+<div class="dropzone" id="dropzone">여기에 놓으면 일러스트가 추가돼요</div>
+<div class="toast" id="toast"></div>
+<input type="file" id="filePicker" accept="image/*" multiple hidden>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+let S = {classes: [], chars: []};
+let view = localStorage.getItem('view') || '';   // '' = 전체
+let lastCls = localStorage.getItem('lastCls') || '';
+let pending = [];        // 새 캐릭터: [{blob,url}]
+let pendingIdx = 0;
+let cur = null;          // 상세: 캐릭터 id
+let curIdx = 0;
+
+async function api(method, url, body) {
+  const opt = {method, headers: {}};
+  if (body instanceof Blob) { opt.body = body; opt.headers['Content-Type'] = body.type || 'application/octet-stream'; }
+  else if (body !== undefined) { opt.body = JSON.stringify(body); opt.headers['Content-Type'] = 'application/json'; }
+  const r = await fetch(url, opt);
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || '요청 실패');
+  if (j.backupError) alert('원본은 저장됐지만 백업에 실패했습니다. '+j.backupError);
+  return j;
+}
+
+let toastT;
+function toast(msg, kind = '') {
+  const t = $('#toast');
+  t.textContent = msg; t.className = 'toast show ' + kind;
+  clearTimeout(toastT); toastT = setTimeout(() => t.className = 'toast ' + kind, 2400);
+}
+const fail = e => toast(e.message || String(e), 'err');
+
+async function load() {
+  S = await api('GET', '/api/state');
+  if (view && !S.classes.some(c => c.name === view)) view = '';
+  render();
+  if (cur && !tab) renderDetail();
+}
+
+/* ---------- 목록 ---------- */
+function render() {
+  filters();
+  const total = S.chars.length;
+  $('#classList').innerHTML =
+    `<div class="cls ${view === '' ? 'on' : ''}" data-cls=""><span class="nm">전체</span><span class="ct">${total}</span></div><div class="sep"></div>` +
+    S.classes.map(c => `
+      <div class="cls ${view === c.name ? 'on' : ''}" data-cls="${esc(c.name)}" draggable="true">
+        <span class="nm">${esc(c.name)}</span><small>${c.count?ratio(S.chars.filter(x=>x.cls===c.name)):''}</small><span class="ct">${c.count}</span>
+        <span class="tools"><button data-act="rename" title="이름 바꾸기">✎</button><button data-act="del" title="계열 삭제">✕</button></span>
+      </div>`).join('');
+
+  const q = $('#search').value.trim().toLowerCase();
+  const sort = $('#sort').value;
+  let list = S.chars.filter(c => (!view || c.cls === view) &&
+    matches(c) && (!q || [c.name,c.nameIdea,bodySize(c),c.memo,c.job,c.description,c.cls,c.stage,...c.equipment,...c.skills].join(' ').toLowerCase().includes(q)));
+  list.sort(sort === 'name' ? (a, b) => a.name.localeCompare(b.name, 'ko')
+          : sort === 'old' ? (a, b) => a.created.localeCompare(b.created)
+          : (a, b) => b.created.localeCompare(a.created));
+
+  $('#viewTitle').textContent = view || '전체';
+  roster=list;
+  $('#viewSub').textContent = `${list.length}명`;
+
+  const card = c => `
+    <div class="card" data-id="${c.id}">
+      <div class="thumb">${c.images[0] ? `<img loading="lazy" src="${c.images[0].url}&thumb=1" alt="">` : '<span class="noimg">일러스트 없음</span>'}
+        ${c.images.length > 1 ? `<span class="multi">${c.images.length}장</span>` : ''}</div>
+      <div class="meta"><div class="name">${esc(c.name)}<small class="s${c.state}">${statusNames[c.state]}</small></div><div class="badge">${esc([c.cls,c.job||'직업 미정',c.stage||'전직 미정'].join(' · '))}</div>
+        ${bodySize(c)?`<div class="body-size">${esc(bodySize(c))}</div>`:''}
+        <p>${esc(c.description||c.memo||'설명 미등록')}</p><div class="meter"><progress value="${c.done}" max="${c.total||1}"></progress>${ratio([c])}</div></div>
+    </div>`;
+
+  let html;
+  if (!total) {
+    html = `<div class="empty">아직 보관된 캐릭터가 없어요.<br><br>
+      어디서든 일러스트를 <span class="key">Ctrl</span> + <span class="key">C</span> 하고<br>
+      여기서 <span class="key">Ctrl</span> + <span class="key">V</span> 하면<br>
+      <b>이름</b>과 <b>계열</b>만 정해서 바로 저장돼요.<br><br>
+      이미지 파일을 끌어다 놓아도 돼요.</div>`;
+  } else if (!list.length) {
+    html = `<div class="empty">${q ? '검색 결과가 없어요.' : `<b>${esc(view)}</b> 계열에 아직 캐릭터가 없어요.<br>Ctrl+V 로 바로 추가해 보세요.`}</div>`;
+  } else if (!view && !q) {
+    html = S.classes.filter(k => list.some(c => c.cls === k.name)).map(k => `
+      <div class="group"><h3>${esc(k.name)} <span>${list.filter(c=>c.cls===k.name).length}명</span></h3>
+      <div class="grid">${list.filter(c => c.cls === k.name).map(card).join('')}</div></div>`).join('');
+  } else {
+    html = `<div class="grid">${list.map(card).join('')}</div>`;
+  }
+  $('#content').innerHTML = html;
+}
+
+$('#classList').addEventListener('click', async e => {
+  const item = e.target.closest('.cls'); if (!item) return;
+  const name = item.dataset.cls;
+  const act = e.target.closest('button')?.dataset.act;
+  try {
+    if (act === 'rename') {
+      const nn = prompt('계열 이름 바꾸기', name);
+      if (!nn || nn.trim() === name) return;
+      await api('PATCH', '/api/class', {old: name, new: nn.trim()});
+      if (view === name) view = nn.trim();
+      await load(); toast('계열 이름을 바꿨어요', 'ok');
+    } else if (act === 'del') {
+      if (!confirm(`'${name}' 계열을 삭제할까요? (비어 있는 계열만 삭제돼요)`)) return;
+      await api('DELETE', '/api/class?name=' + encodeURIComponent(name));
+      if (view === name) view = '';
+      await load(); toast('계열을 삭제했어요', 'ok');
+    } else {
+      view = name; localStorage.setItem('view', view); render();
+    }
+  } catch (err) { fail(err); }
+});
+
+// 계열 순서 드래그
+let dragCls = null;
+$('#classList').addEventListener('dragstart', e => { dragCls = e.target.closest('.cls')?.dataset.cls; e.dataTransfer.effectAllowed = 'move'; });
+$('#classList').addEventListener('dragover', e => {
+  if (dragCls == null) return; const it = e.target.closest('.cls[draggable]'); if (!it) return;
+  e.preventDefault(); document.querySelectorAll('.drag-over').forEach(x => x.classList.remove('drag-over')); it.classList.add('drag-over');
+});
+$('#classList').addEventListener('drop', async e => {
+  const it = e.target.closest('.cls[draggable]'); if (dragCls == null || !it) return;
+  e.preventDefault(); e.stopPropagation();
+  const names = S.classes.map(c => c.name).filter(n => n !== dragCls);
+  names.splice(names.indexOf(it.dataset.cls), 0, dragCls);
+  dragCls = null;
+  try { await api('POST', '/api/class/order', {order: names}); await load(); } catch (err) { fail(err); }
+});
+$('#classList').addEventListener('dragend', () => { dragCls = null; document.querySelectorAll('.drag-over').forEach(x => x.classList.remove('drag-over')); });
+
+$('#addClassBtn').onclick = async () => {
+  const n = prompt('새 계열 이름 (예: 창술사, 드루이드, 용기사)');
+  if (!n || !n.trim()) return;
+  try { await api('POST', '/api/class', {name: n.trim()}); view = n.trim(); localStorage.setItem('view', view); await load(); toast('계열을 추가했어요', 'ok'); }
+  catch (err) { fail(err); }
+};
+
+$('#content').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) openDetail(c.dataset.id); });
+$('#search').addEventListener('input', render);
+$('#sort').addEventListener('change', () => { localStorage.setItem('sort', $('#sort').value); render(); });
+$('#sort').value = localStorage.getItem('sort') || 'new';
+$('#size').addEventListener('input', () => { document.documentElement.style.setProperty('--card', $('#size').value + 'px'); localStorage.setItem('size', $('#size').value); });
+$('#size').value = localStorage.getItem('size') || 190;
+document.documentElement.style.setProperty('--card', $('#size').value + 'px');
+$('#openStoreBtn').onclick = () => api('POST', '/api/open').catch(fail);
+$('#newBtn').onclick = () => openNew([]);
+
+/* ---------- 공통 ---------- */
+function clsOptions(sel) {
+  return S.classes.map(c => `<option ${c.name === sel ? 'selected' : ''}>${esc(c.name)}</option>`).join('');
+}
+function topOverlay() {
+  if ($('#lightbox').classList.contains('show')) return 'light';
+  if ($('#detailOverlay').classList.contains('show')) return 'detail';
+  if ($('#newOverlay').classList.contains('show')) return 'new';
+  return null;
+}
+async function closeAll(which) {
+  if(which==='new' && saving && !$('#saveNew').disabled)return;
+  if (which === 'light') return $('#lightbox').classList.remove('show');
+  if (which === 'new') { $('#newOverlay').classList.remove('show'); pending.forEach(p => URL.revokeObjectURL(p.url)); pending = []; }
+  if (which === 'detail') { if(!await flush())return;$('#detailOverlay').classList.remove('show');cur=null;tab=0;requestId++;$('#production').replaceChildren();load().catch(fail); }
+}
+document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => closeAll(topOverlay()));
+document.querySelectorAll('.overlay').forEach(o => o.addEventListener('mousedown', e => { if (e.target === o) closeAll(topOverlay()); }));
+$('#lightbox').onclick = () => closeAll('light');
+function lightbox(src) { $('#lightImg').src = src; $('#lightbox').classList.add('show'); }
+
+function stageHTML(src, count, emptyMsg) {
+  if (!src) return `<div class="placeholder">${emptyMsg}</div>`;
+  return `<img src="${src}" alt="">` + (count > 1 ? '<button class="nav prev">‹</button><button class="nav next">›</button>' : '');
+}
+
+/* ---------- 새 캐릭터 ---------- */
+function openNew(blobs) {
+  pending = []; pendingIdx = 0;
+  blobs.forEach(addPending);
+  const def = view || (S.classes.some(c => c.name === lastCls) ? lastCls : S.classes[0]?.name);
+  $('#newCls').innerHTML = clsOptions(def);
+  $('#newName').value = ''; $('#newMemo').value = '';
+  $('#newHeight').value = ''; $('#newWeight').value = '';
+  $('#newOverlay').classList.add('show');
+  renderNew();
+  setTimeout(() => $('#newName').focus(), 30);
+}
+function addPending(b) { pending.push({blob: b, url: URL.createObjectURL(b)}); pendingIdx = pending.length - 1; }
+function renderNew() {
+  const p = pending[pendingIdx];
+  $('#newStage').innerHTML = stageHTML(p?.url, pending.length, '<b>Ctrl+V</b> 로 일러스트를 붙여넣거나<br>이미지 파일을 끌어다 놓으세요');
+  $('#newThumbs').innerHTML = pending.map((p, i) =>
+    `<div class="t ${i === pendingIdx ? 'on' : ''}" data-i="${i}"><img src="${p.url}" alt=""><button class="x" data-rm="${i}">✕</button></div>`).join('')
+    + `<span class="hint">${pending.length ? pending.length + '장' : ''}</span>`;
+}
+$('#newThumbs').addEventListener('click', e => {
+  const rm = e.target.closest('[data-rm]');
+  if (rm) { const i = +rm.dataset.rm; URL.revokeObjectURL(pending[i].url); pending.splice(i, 1); pendingIdx = Math.max(0, Math.min(pendingIdx, pending.length - 1)); return renderNew(); }
+  const t = e.target.closest('.t'); if (t) { pendingIdx = +t.dataset.i; renderNew(); }
+});
+$('#newStage').addEventListener('click', e => {
+  if (e.target.matches('.prev')) { pendingIdx = (pendingIdx - 1 + pending.length) % pending.length; renderNew(); }
+  else if (e.target.matches('.next')) { pendingIdx = (pendingIdx + 1) % pending.length; renderNew(); }
+  else if (e.target.tagName === 'IMG') lightbox(e.target.src);
+});
+$('#newName').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); saveNew(); } });
+$('#saveNew').onclick = saveNew;
+$('#pickFileNew').onclick = () => pickFiles(files => { files.forEach(addPending); renderNew(); });
+
+let saving = false;
+async function saveNew() {
+  if (saving) return;
+  const name = $('#newName').value.trim();
+  if (!name) { const el = $('#newName'); el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); el.focus(); return toast('이름을 입력해 주세요', 'err'); }
+  const cls = $('#newCls').value;
+  if(!$('#newHeight').reportValidity() || !$('#newWeight').reportValidity())return;
+  saving = true;
+  try {
+    const {id} = await api('POST', '/api/char', {name, cls, memo: $('#newMemo').value,
+      heightCm: $('#newHeight').valueAsNumber || null, weightKg: $('#newWeight').valueAsNumber || null});
+    for (const p of pending) await api('POST', `/api/char/${id}/image`, p.blob);
+    lastCls = cls; localStorage.setItem('lastCls', cls);
+    saving=false;closeAll('new');
+    await load();
+    toast(`'${name}' 저장 완료 — ${cls}`, 'ok');
+  } catch (err) { fail(err); }
+  finally { saving = false; }
+}
+
+/* ---------- 상세 ---------- */
+function curChar() { return S.chars.find(c => c.id === cur); }
+async function openDetail(id, keep=false) {
+  if(!await flush())return;
+  if(!keep) tab=0;
+  cur = id; curIdx = 0;
+  const c = curChar(); if (!c) return;
+  $('#dName').value = c.name; $('#dMemo').value = c.memo || '';
+  showProfile(c);
+  $('#dCls').innerHTML = clsOptions(c.cls);
+  $('#detailOverlay').classList.add('show');
+  renderDetail();
+  await refreshStudio();
+}
+function renderDetail() {
+  const c = curChar();
+  if (!c) return closeAll('detail');
+  curIdx = Math.max(0, Math.min(curIdx, c.images.length - 1));
+  $('#dTitle').textContent = c.name;
+  $('#dStage').innerHTML = stageHTML(c.images[curIdx]?.url, c.images.length, '일러스트가 없어요<br><b>Ctrl+V</b> 로 추가하세요');
+  $('#dThumbs').innerHTML = c.images.map((im, i) =>
+    `<div class="t ${i === curIdx ? 'on' : ''}" data-i="${i}" title="${esc(im.file)}${i === 0 ? ' (대표)' : ''}"><img src="${im.url}" alt=""><button class="x" data-rm="${esc(im.file)}">✕</button></div>`).join('')
+    + `<span class="hint">${c.images.length}장 · Ctrl+V 로 추가</span>`;
+  $('#dCover').disabled = curIdx === 0;
+  $('#dCover').style.opacity = curIdx === 0 ? .4 : 1;
+  photoTools();
+}
+$('#dThumbs').addEventListener('click', async e => {
+  const rm = e.target.closest('[data-rm]');
+  if (rm) {
+    if (!confirm('이 일러스트를 삭제할까요? (휴지통 폴더로 옮겨져요)')) return;
+    try { await api('DELETE', `/api/char/${cur}/image?file=${encodeURIComponent(rm.dataset.rm)}`); await load(); toast('휴지통으로 옮겼어요', 'ok'); } catch (err) { fail(err); }
+    return;
+  }
+  const t = e.target.closest('.t'); if (t) { curIdx = +t.dataset.i; renderDetail(); }
+});
+$('#dStage').addEventListener('click', e => {
+  const n = curChar()?.images.length || 0;
+  if (e.target.matches('.prev')) { curIdx = (curIdx - 1 + n) % n; renderDetail(); }
+  else if (e.target.matches('.next')) { curIdx = (curIdx + 1) % n; renderDetail(); }
+  else if (e.target.tagName === 'IMG') preview(e.target.src);
+});
+$('#dCover').onclick = async () => {
+  const c = curChar(); const im = c?.images[curIdx]; if (!im) return;
+  try { await api('POST', `/api/char/${cur}/cover?file=${encodeURIComponent(im.file)}`); curIdx = 0; await load(); toast('대표 이미지로 지정했어요', 'ok'); } catch (err) { fail(err); }
+};
+$('#dAddFile').onclick = () => pickFiles(files => addImagesToCur(files));
+$('#dFolder').onclick = () => api('POST', '/api/open?id=' + cur).catch(fail);
+$('#dSave').onclick = async () => { if(await flush()) toast('저장했어요','ok') };
+$('#dName').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) $('#dSave').click(); });
+$('#dDelete').onclick = async () => {
+  const c = curChar(); if (!c) return;
+  if (!confirm(`'${c.name}' 캐릭터를 삭제할까요?\n(완전히 지워지지 않고 '휴지통' 폴더로 옮겨져요)`)) return;
+  try { await api('DELETE', `/api/char/${cur}`); closeAll('detail'); await load(); toast('휴지통으로 옮겼어요', 'ok'); } catch (err) { fail(err); }
+};
+async function addImagesToCur(blobs) {
+  const id = cur;
+  try {
+    for (const b of blobs) await api('POST', `/api/char/${id}/image`, b);
+    await load();
+    if (cur === id) { curIdx = curChar().images.length - 1; renderDetail(); }
+    toast(`일러스트 ${blobs.length}장 추가`, 'ok');
+  } catch (err) { fail(err); }
+}
+
+/* ---------- 붙여넣기 / 드롭 / 파일 ---------- */
+function imagesFrom(dt) {
+  const out = [];
+  for (const it of dt?.items || []) if (it.kind === 'file' && it.type.startsWith('image/')) { const f = it.getAsFile(); if (f) out.push(f); }
+  if (!out.length) for (const f of dt?.files || []) if (f.type.startsWith('image/')) out.push(f);
+  return out;
+}
+function receive(blobs) {
+  if (!blobs.length) return false;
+  const top = topOverlay();
+  if (top === 'light') closeAll('light');
+  if (topOverlay() === 'detail') addImagesToCur(blobs);
+  else if (topOverlay() === 'new') { blobs.forEach(addPending); renderNew(); }
+  else openNew(blobs);
+  return true;
+}
+document.addEventListener('paste', e => {
+  if (document.querySelector('dialog[open]')) return;
+  if (topOverlay()==='detail' && tab && imagesFrom(e.clipboardData).length) {e.preventDefault(); importFiles(imagesFrom(e.clipboardData));return;}
+  const blobs = imagesFrom(e.clipboardData);
+  if (receive(blobs)) { e.preventDefault(); return; }
+  const tag = document.activeElement?.tagName;
+  if (tag !== 'INPUT' && tag !== 'TEXTAREA') toast('클립보드에 이미지가 없어요. 이미지를 Ctrl+C 한 뒤 다시 해보세요.', 'err');
+});
+let dragDepth = 0;
+const hasFiles = e => [...(e.dataTransfer?.types || [])].includes('Files');
+window.addEventListener('dragenter', e => { if (hasFiles(e)) { dragDepth++; $('#dropzone').classList.add('show'); } });
+window.addEventListener('dragleave', e => { if (hasFiles(e) && --dragDepth <= 0) { dragDepth = 0; $('#dropzone').classList.remove('show'); } });
+window.addEventListener('dragover', e => { if (hasFiles(e)) e.preventDefault(); });
+window.addEventListener('drop', e => {
+  if (!hasFiles(e)) return;
+  e.preventDefault(); dragDepth = 0; $('#dropzone').classList.remove('show');
+  if(topOverlay()==='detail' && tab) return importFiles([...e.dataTransfer.files]);
+  if (!receive(imagesFrom(e.dataTransfer))) toast('이미지 파일만 넣을 수 있어요', 'err');
+});
+let pickCb = null;
+function pickFiles(cb) { pickCb = cb; $('#filePicker').value = ''; $('#filePicker').click(); }
+$('#filePicker').addEventListener('change', () => { const f = [...$('#filePicker').files]; if (f.length && pickCb) pickCb(f); });
+
+/* ---------- 키보드 ---------- */
+document.addEventListener('keydown', e => {
+  if(document.querySelector('dialog[open]'))return;
+  const top = topOverlay();
+  if (e.key === 'Escape' && top) { e.preventDefault(); return closeAll(top); }
+  const typing = ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName);
+  if (typing || (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight')) return;
+  const d = e.key === 'ArrowLeft' ? -1 : 1;
+  if (top === 'detail'&&!tab) { const n = curChar()?.images.length || 0; if (n > 1) { curIdx = (curIdx + d + n) % n; renderDetail(); } }
+  else if (top === 'new' && pending.length > 1) { pendingIdx = (pendingIdx + d + pending.length) % pending.length; renderNew(); }
+});
+
+// 서버가 창이 열려 있는 걸 알 수 있게 주기적으로 신호
+setInterval(() => fetch('/api/ping').catch(() => {}), 60000);
+window.addEventListener('focus', () => {if(!topOverlay())load().catch(fail)});
+</script>
+<script src="/studio.js"></script>
+<script src="/atlas.js"></script><script src="/lore.js"></script>
+<script src="/feedback.js" data-preview="/webtoon/"></script>
+</body>
+</html>

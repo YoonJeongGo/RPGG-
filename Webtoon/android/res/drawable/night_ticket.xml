@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Folded rail ticket, moonlit left page and a line vanishing into the right page. -->
+    <path android:fillColor="#101115" android:pathData="M25,41 Q39,34 54,41 Q69,34 83,41 L83,76 Q68,72 54,80 Q40,72 25,76 Z"/>
+    <path android:fillColor="#F7CF89" android:pathData="M25,38 Q38,31 53,38 L53,73 Q40,66 25,71 L25,58 C31,58 31,50 25,50 Z"/>
+    <path android:fillColor="#EFBB68" android:pathData="M55,38 Q70,31 83,38 L83,50 C77,50 77,58 83,58 L83,71 Q68,66 55,73 Z"/>
+    <path android:fillColor="#1C1D23" android:pathData="M41,41 C31,43 30,57 40,60 C47,62 51,56 51,52 C42,57 36,47 41,41 Z"/>
+    <path android:fillColor="#1C1D23" android:pathData="M46,40 L47.1,43 L50,44 L47.1,45 L46,48 L44.9,45 L42,44 L44.9,43 Z"/>
+    <path android:fillColor="#1C1D23" android:pathData="M57,71 Q57,54 71,45 Q60,55 61,70 Z M70,69 Q66,55 72,45 Q68,56 75,69 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#1C1D23" android:strokeWidth="1.9" android:strokeLineCap="round"
+        android:pathData="M59,64 L72,62 M60,58 L69,57 M64,53 L69,52"/>
+    <path android:fillColor="#F6F2EA" android:pathData="M68,27 L69.3,30.7 L73,32 L69.3,33.3 L68,37 L66.7,33.3 L63,32 L66.7,30.7 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#D69042" android:strokeWidth="2.1" android:strokeLineCap="round"
+        android:pathData="M28,74 Q41,71 53,77 L55,77 Q67,71 80,74"/>
+</vector>

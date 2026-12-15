@@ -1,0 +1,1879 @@
+{
+  "title": "맨 뒤의 첫 박자",
+  "series": "ep02",
+  "planned": 50,
+  "ready": 50,
+  "remaining": 0,
+  "pending": [],
+  "sha256": {
+    "s01.png": "be6592e8c164b815d4f840abcebc81bf0f9a435476fdd644347db6320e20b2b2",
+    "s02v2.png": "ccb68c35df3c888ae338e0f277b4f6817ccb769b18d7e596e86975b2c4e07b78",
+    "s03v2.png": "11ebe12cabb817721fdf15bb1627952f62709f89e605c4a533b6d90bae989677",
+    "s04.png": "32485a26544dc154845bd19c4584e4e91a0852de71e90e4ac3737bcc288557af",
+    "s05.png": "ce28e93364260b70bfd1bdc815e4a9bccf32d8f4d890eb568dbdf734ea09d71d",
+    "s06v2.png": "e0f897eafe2d25dcb9e073e08f829ccd287ec6f120fe894f2f85375f37fb648b",
+    "s07.png": "99f47884ca00c36b3a2c12020a798c668dfbde8152aee6e58452d6781d66457f",
+    "s08.png": "c7f90f30a1243335fccc108f78df22e457e04c6b7d2218370d0d4fa0ae994696",
+    "s09v2.png": "e61836eb225cc5637abf13f8ddd5866fd6ab7e40959109e41fcc18fa2637dc27",
+    "s10.png": "dc7717d91f48706ab8ee427fa64e1fc3333452c043bfd09c9aa4905df037815d",
+    "s11.png": "d276982170e6a636bc43e4f6d1b4fe88eb3bdee9db779cefe24da8d1f4bafe88",
+    "s12.png": "8b0a20a49eea486b6ff951ece4401abf6bd866c1556ae62ba8ad2c5c8af3cc76",
+    "s13.png": "63974ba01d97beb30cb489deac8a3528341793bad76ea8d77471204e5f03ab55",
+    "s14.png": "bcf47f1a370ff16702978213d7d6e8836ce4b7ffc6dd01aa17eb3047f131a342",
+    "s15.png": "84f1aca5f76073d8947d4451026f545095cb0194ef3b858141415dd740807d66",
+    "s16.png": "913b81def5d626d9159fc32acdbf0aeb542986415547cfd77ec4f957b8dac940",
+    "s17.png": "94a658fa00e157eaad7742d74f4f01c9db6349235a32090cec98acd5186e0f2c",
+    "s18.png": "9a7aa7f0e9ca5410f3e9f2eb8dfc5cb2b01e699415793f90b596486cb4aed98c",
+    "thumb.png": "46d535db17611d7af1a8d9a599031859b83f7b2330106b43daeb821c896c6f5f"
+  },
+  "cuts": [
+    {
+      "id": "ep02-001",
+      "src": "s01.png",
+      "cast": [],
+      "location": "긴다리 장터 · 서쪽 입구",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "두웅",
+          "x": 62,
+          "y": 17,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 22,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "Rain-pocked surface of tea in an ivory cup beside the quiet rust-red waist drum of Kir, both his beater heads at rest on the table. A distant teal light from the opposite bank reflected in waves.",
+      "page": "ep02s01",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Rain-pocked surface of tea in an ivory cup beside the quiet rust-red waist drum of Kir, both his beater heads at rest on the table. A distant teal light from the opposite bank reflected in waves.\nMIDDLE PANEL 2 ONLY: Kir in three-quarter face close-up, warm dark eyes widened in disbelief, a cool raindrop clinging to his gold hoop. Reflected banks at dusk.\nBOTTOM PANEL 3 ONLY: Sweeping atmospheric view from behind Kir alone beneath the awning of riverside teahouse. Long ivory arched bridge disappears into a screen of summer rain, coral lanterns vanish in mist.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-002",
+      "src": "s01.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 서쪽 입구",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "또 들렸어.",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 13,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        591
+      ],
+      "shot": "Kir in three-quarter face close-up, warm dark eyes widened in disbelief, a cool raindrop clinging to his gold hoop. Reflected banks at dusk.",
+      "page": "ep02s01",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Rain-pocked surface of tea in an ivory cup beside the quiet rust-red waist drum of Kir, both his beater heads at rest on the table. A distant teal light from the opposite bank reflected in waves.\nMIDDLE PANEL 2 ONLY: Kir in three-quarter face close-up, warm dark eyes widened in disbelief, a cool raindrop clinging to his gold hoop. Reflected banks at dusk.\nBOTTOM PANEL 3 ONLY: Sweeping atmospheric view from behind Kir alone beneath the awning of riverside teahouse. Long ivory arched bridge disappears into a screen of summer rain, coral lanterns vanish in mist.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-003",
+      "src": "s01.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 서쪽 입구",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "한 달 뒤　·　회력 413년 7월, 연루 긴다리촌",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 83,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ],
+      "shot": "Sweeping atmospheric view from behind Kir alone beneath the awning of riverside teahouse. Long ivory arched bridge disappears into a screen of summer rain, coral lanterns vanish in mist.",
+      "page": "ep02s01",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Rain-pocked surface of tea in an ivory cup beside the quiet rust-red waist drum of Kir, both his beater heads at rest on the table. A distant teal light from the opposite bank reflected in waves.\nMIDDLE PANEL 2 ONLY: Kir in three-quarter face close-up, warm dark eyes widened in disbelief, a cool raindrop clinging to his gold hoop. Reflected banks at dusk.\nBOTTOM PANEL 3 ONLY: Sweeping atmospheric view from behind Kir alone beneath the awning of riverside teahouse. Long ivory arched bridge disappears into a screen of summer rain, coral lanterns vanish in mist.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-004",
+      "src": "s02v2.png",
+      "cast": [],
+      "location": "긴다리 장터 · 마찻길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "타닥　착　타닥",
+          "x": 59,
+          "y": 101,
+          "align": "center",
+          "size": 1.2
+        }
+      ],
+      "gap": 10,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        586
+      ],
+      "shot": "Low tracking shot of ONLY male porters boots walking on old wet bridge, leather and wood, rain and blur, cropped not showing any faces, clear anatomy of legs.",
+      "page": "ep02s02v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. IMPORTANT: All background extras are young adult men walking in men's boots. No women anywhere.\nTOP PANEL 1: Low tracking shot of ONLY male porters boots walking on old wet bridge, leather and wood, rain and blur, cropped not showing any faces, clear anatomy of legs.\nMIDDLE PANEL 2: Looking at Kir from the rear left, he walks backwards counting the feet of four tall young male porters with wooden boxes carried on slings, a thoughtful frown.\nBOTTOM PANEL 3: The distant last pair of male porters leather boots in motion leaving a completely empty rain washed pavement in the foreground, only a floating peach blossom petal drifting into a puddle.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-005",
+      "src": "s02v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 마찻길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "장화 둘. 나막신 넷. 그다음은…",
+          "x": 25,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 24,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        589,
+        887,
+        592
+      ],
+      "shot": "Looking at Kir from the rear left, he walks backwards counting the feet of four tall young male porters with wooden boxes carried on slings, a thoughtful frown.",
+      "page": "ep02s02v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. IMPORTANT: All background extras are young adult men walking in men's boots. No women anywhere.\nTOP PANEL 1: Low tracking shot of ONLY male porters boots walking on old wet bridge, leather and wood, rain and blur, cropped not showing any faces, clear anatomy of legs.\nMIDDLE PANEL 2: Looking at Kir from the rear left, he walks backwards counting the feet of four tall young male porters with wooden boxes carried on slings, a thoughtful frown.\nBOTTOM PANEL 3: The distant last pair of male porters leather boots in motion leaving a completely empty rain washed pavement in the foreground, only a floating peach blossom petal drifting into a puddle.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-006",
+      "src": "s02v2.png",
+      "cast": [],
+      "location": "긴다리 장터 · 마찻길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "빨간 구두가 안 들리네.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 45,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1186,
+        887,
+        588
+      ],
+      "shot": "The distant last pair of male porters leather boots in motion leaving a completely empty rain washed pavement in the foreground, only a floating peach blossom petal drifting into a puddle.",
+      "page": "ep02s02v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. IMPORTANT: All background extras are young adult men walking in men's boots. No women anywhere.\nTOP PANEL 1: Low tracking shot of ONLY male porters boots walking on old wet bridge, leather and wood, rain and blur, cropped not showing any faces, clear anatomy of legs.\nMIDDLE PANEL 2: Looking at Kir from the rear left, he walks backwards counting the feet of four tall young male porters with wooden boxes carried on slings, a thoughtful frown.\nBOTTOM PANEL 3: The distant last pair of male porters leather boots in motion leaving a completely empty rain washed pavement in the foreground, only a floating peach blossom petal drifting into a puddle.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-007",
+      "src": "s03v2.png",
+      "cast": [
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 장터 · 다리목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "키르. 모범 인솔 포상이 도착했네.",
+          "x": 74,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 19,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        606
+      ],
+      "shot": "Seen from below, Oswin, the bearded gate captain in gold with green mantle, under the bridge lanterns holds a small flat ochre envelope sealed with red wax out towards camera.",
+      "page": "ep02s03v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. IMPORTANT: All background extras are young adult men walking in men's boots. No women anywhere.\nTOP PANEL 1: Seen from below, Oswin, the bearded gate captain in gold with green mantle, under the bridge lanterns holds a small flat ochre envelope sealed with red wax out towards camera.\nMIDDLE PANEL 2: Reverse: tight on Kir in red and his polite but troubled smile looking at the envelope, the completely empty bridge behind him in cold rain.\nBOTTOM PANEL 3: Wide two-shot of Kir and Oswin, and ONLY those two adult men at a post at near end of elegant white bridge, Kir lifts his head at distant sound, Oswin looks down the silent road. Only these two characters and only on this bottom frame.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-008",
+      "src": "s03v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 다리목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "하필 오늘인가.",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 26,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        610,
+        887,
+        552
+      ],
+      "shot": "Reverse: tight on Kir in red and his polite but troubled smile looking at the envelope, the completely empty bridge behind him in cold rain.",
+      "page": "ep02s03v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. IMPORTANT: All background extras are young adult men walking in men's boots. No women anywhere.\nTOP PANEL 1: Seen from below, Oswin, the bearded gate captain in gold with green mantle, under the bridge lanterns holds a small flat ochre envelope sealed with red wax out towards camera.\nMIDDLE PANEL 2: Reverse: tight on Kir in red and his polite but troubled smile looking at the envelope, the completely empty bridge behind him in cold rain.\nBOTTOM PANEL 3: Wide two-shot of Kir and Oswin, and ONLY those two adult men at a post at near end of elegant white bridge, Kir lifts his head at distant sound, Oswin looks down the silent road. Only these two characters and only on this bottom frame.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-009",
+      "src": "s03v2.png",
+      "cast": [
+        "5ab2c62640d6",
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 장터 · 다리목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "전원 도착했잖나.",
+          "x": 72,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        },
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "한 분이 비었어.",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 63,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1166,
+        887,
+        608
+      ],
+      "shot": "Wide two-shot of Kir and Oswin, and ONLY those two adult men at a post at near end of elegant white bridge, Kir lifts his head at distant sound, Oswin looks down the silent road. Only these two characters and only on this bottom frame.",
+      "page": "ep02s03v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. IMPORTANT: All background extras are young adult men walking in men's boots. No women anywhere.\nTOP PANEL 1: Seen from below, Oswin, the bearded gate captain in gold with green mantle, under the bridge lanterns holds a small flat ochre envelope sealed with red wax out towards camera.\nMIDDLE PANEL 2: Reverse: tight on Kir in red and his polite but troubled smile looking at the envelope, the completely empty bridge behind him in cold rain.\nBOTTOM PANEL 3: Wide two-shot of Kir and Oswin, and ONLY those two adult men at a post at near end of elegant white bridge, Kir lifts his head at distant sound, Oswin looks down the silent road. Only these two characters and only on this bottom frame.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-010",
+      "src": "s04.png",
+      "cast": [
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 장터 · 접수대",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "지난번에 자네가 끝까지 부축했다던 그분?",
+          "x": 76,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 15,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        656
+      ],
+      "shot": "Oswin opens a dark leather folio on a table under the lamps. Tight detail on a small charcoal sketch of a drummer and elderly woman, seal, no letters.",
+      "page": "ep02s04",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Oswin opens a dark leather folio on a table under the lamps. Tight detail on a small charcoal sketch of a drummer and elderly woman, seal, no letters.\nMIDDLE PANEL 2 ONLY: Close-up on Kir with gaze lowered in embarrassment, gold earring dull against dark hair, a thin sliver of warm light across his face.\nBOTTOM PANEL 3 ONLY: A little red leather flat shoe with a repaired heel, seen in a bright sunlit memory in an old cobbled street, a brass coin rolling alongside it.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-011",
+      "src": "s04.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 접수대",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "보고서에는… 그렇게 썼지.",
+          "x": 25,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 71,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        661,
+        887,
+        566
+      ],
+      "shot": "Close-up on Kir with gaze lowered in embarrassment, gold earring dull against dark hair, a thin sliver of warm light across his face.",
+      "page": "ep02s04",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Oswin opens a dark leather folio on a table under the lamps. Tight detail on a small charcoal sketch of a drummer and elderly woman, seal, no letters.\nMIDDLE PANEL 2 ONLY: Close-up on Kir with gaze lowered in embarrassment, gold earring dull against dark hair, a thin sliver of warm light across his face.\nBOTTOM PANEL 3 ONLY: A little red leather flat shoe with a repaired heel, seen in a bright sunlit memory in an old cobbled street, a brass coin rolling alongside it.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-012",
+      "src": "s04.png",
+      "cast": [],
+      "location": "긴다리 장터 · 접수대",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "짤랑",
+          "x": 25,
+          "y": 30,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 38,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1232,
+        887,
+        542
+      ],
+      "shot": "A little red leather flat shoe with a repaired heel, seen in a bright sunlit memory in an old cobbled street, a brass coin rolling alongside it.",
+      "page": "ep02s04",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Oswin opens a dark leather folio on a table under the lamps. Tight detail on a small charcoal sketch of a drummer and elderly woman, seal, no letters.\nMIDDLE PANEL 2 ONLY: Close-up on Kir with gaze lowered in embarrassment, gold earring dull against dark hair, a thin sliver of warm light across his face.\nBOTTOM PANEL 3 ONLY: A little red leather flat shoe with a repaired heel, seen in a bright sunlit memory in an old cobbled street, a brass coin rolling alongside it.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-013",
+      "src": "s05.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "어릴 적, 할머니는 걸을 때마다 잔돈 소리가 났다.",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 44,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        542
+      ],
+      "shot": "Sun-bleached childhood memory. A fully clothed small dark brown boy Kir with short tied dark locks, trailing behind his warm grandmother in green with a soft blue cloth coin purse on her skirt at the market. Yellow afternoon sky.",
+      "page": "ep02s05",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Sun-bleached childhood memory. A fully clothed small dark brown boy Kir with short tied dark locks, trailing behind his warm grandmother in green with a soft blue cloth coin purse on her skirt at the market. Yellow afternoon sky.\nMIDDLE PANEL 2 ONLY: Knee-height close on brass coins clinking in a half-open indigo waist purse swinging at his grandmother's hip. Little boy hand reaches up in wonder.\nBOTTOM PANEL 3 ONLY: Laughing young Kir in a red vest, on a doorstep in golden sunshine tapping out a rhythm on a dull overturned copper basin. Grandmother in green in background smiles.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-014",
+      "src": "s05.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "할머니, 두 걸음만 더!",
+          "x": 22,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 8,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        544,
+        887,
+        604
+      ],
+      "shot": "Knee-height close on brass coins clinking in a half-open indigo waist purse swinging at his grandmother's hip. Little boy hand reaches up in wonder.",
+      "page": "ep02s05",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Sun-bleached childhood memory. A fully clothed small dark brown boy Kir with short tied dark locks, trailing behind his warm grandmother in green with a soft blue cloth coin purse on her skirt at the market. Yellow afternoon sky.\nMIDDLE PANEL 2 ONLY: Knee-height close on brass coins clinking in a half-open indigo waist purse swinging at his grandmother's hip. Little boy hand reaches up in wonder.\nBOTTOM PANEL 3 ONLY: Laughing young Kir in a red vest, on a doorstep in golden sunshine tapping out a rhythm on a dull overturned copper basin. Grandmother in green in background smiles.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-015",
+      "src": "s05.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "어른이 되고 나서도 그 소리만큼은\n꼭 흉내 낼 수 있었다.",
+          "x": 50,
+          "y": 101,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 68,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1150,
+        887,
+        624
+      ],
+      "shot": "Laughing young Kir in a red vest, on a doorstep in golden sunshine tapping out a rhythm on a dull overturned copper basin. Grandmother in green in background smiles.",
+      "page": "ep02s05",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Sun-bleached childhood memory. A fully clothed small dark brown boy Kir with short tied dark locks, trailing behind his warm grandmother in green with a soft blue cloth coin purse on her skirt at the market. Yellow afternoon sky.\nMIDDLE PANEL 2 ONLY: Knee-height close on brass coins clinking in a half-open indigo waist purse swinging at his grandmother's hip. Little boy hand reaches up in wonder.\nBOTTOM PANEL 3 ONLY: Laughing young Kir in a red vest, on a doorstep in golden sunshine tapping out a rhythm on a dull overturned copper basin. Grandmother in green in background smiles.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-016",
+      "src": "s06v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 공방 골목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "여덟 살, 그해 장이 파하던 날.",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 27,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "Bright warm sunlight, a sunny summer street in a distant memory. Close up of a LITTLE BOY (Kir aged EIGHT with short tied dark locks, fully dressed in simple rust-red tunic) overjoyed receiving his FIRST small turquoise lacquered hand drum with a brass rim, from his grandmother dressed in a pale olive GREEN robe with ivory sash. Small blue floral coin purse. No rain.",
+      "page": "ep02s06v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1: Bright warm sunlight, a sunny summer street in a distant memory. Close up of a LITTLE BOY (Kir aged EIGHT with short tied dark locks, fully dressed in simple rust-red tunic) overjoyed receiving his FIRST small turquoise lacquered hand drum with a brass rim, from his grandmother dressed in a pale olive GREEN robe with ivory sash. Small blue floral coin purse. No rain.\nMIDDLE PANEL 2: Distant childhood memory, extreme close on two small hands tying a short bright golden yellow scrap of cloth in a simple knot around the handle of the turquoise drum, sun cutting across the woodwork.\nBOTTOM PANEL 3: Many years later, a pink spring day. NOW adult Kir as in reference at the head of a musical procession, playing just ONE small hand drum, in this memory the drum is turquoise with a yellow knot, gold rim and a pale hide top. Proud smile, airborne petals over the bridge, male porters in blue shirts behind.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-017",
+      "src": "s06v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 공방 골목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "다른 북이랑 섞여도 이 끈만 보면 알지?",
+          "x": 37,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 49,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        589
+      ],
+      "shot": "Distant childhood memory, extreme close on two small hands tying a short bright golden yellow scrap of cloth in a simple knot around the handle of the turquoise drum, sun cutting across the woodwork.",
+      "page": "ep02s06v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1: Bright warm sunlight, a sunny summer street in a distant memory. Close up of a LITTLE BOY (Kir aged EIGHT with short tied dark locks, fully dressed in simple rust-red tunic) overjoyed receiving his FIRST small turquoise lacquered hand drum with a brass rim, from his grandmother dressed in a pale olive GREEN robe with ivory sash. Small blue floral coin purse. No rain.\nMIDDLE PANEL 2: Distant childhood memory, extreme close on two small hands tying a short bright golden yellow scrap of cloth in a simple knot around the handle of the turquoise drum, sun cutting across the woodwork.\nBOTTOM PANEL 3: Many years later, a pink spring day. NOW adult Kir as in reference at the head of a musical procession, playing just ONE small hand drum, in this memory the drum is turquoise with a yellow knot, gold rim and a pale hide top. Proud smile, airborne petals over the bridge, male porters in blue shirts behind.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-018",
+      "src": "s06v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 공방 골목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "그리고 지난봄, 처음으로 행렬의 선두에 섰다.",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 51,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ],
+      "shot": "Many years later, a pink spring day. NOW adult Kir as in reference at the head of a musical procession, playing just ONE small hand drum, in this memory the drum is turquoise with a yellow knot, gold rim and a pale hide top. Proud smile, airborne petals over the bridge, male porters in blue shirts behind.",
+      "page": "ep02s06v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1: Bright warm sunlight, a sunny summer street in a distant memory. Close up of a LITTLE BOY (Kir aged EIGHT with short tied dark locks, fully dressed in simple rust-red tunic) overjoyed receiving his FIRST small turquoise lacquered hand drum with a brass rim, from his grandmother dressed in a pale olive GREEN robe with ivory sash. Small blue floral coin purse. No rain.\nMIDDLE PANEL 2: Distant childhood memory, extreme close on two small hands tying a short bright golden yellow scrap of cloth in a simple knot around the handle of the turquoise drum, sun cutting across the woodwork.\nBOTTOM PANEL 3: Many years later, a pink spring day. NOW adult Kir as in reference at the head of a musical procession, playing just ONE small hand drum, in this memory the drum is turquoise with a yellow knot, gold rim and a pale hide top. Proud smile, airborne petals over the bridge, male porters in blue shirts behind.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-019",
+      "src": "s07.png",
+      "cast": [],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "우지끈",
+          "x": 65,
+          "y": 22,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 3,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "At dusk of the spring memory, market canopy is blown over by an unexpected gale at the pier, a wicker basket spilling bright oranges across the path, the crowd lurches. No injuries.",
+      "page": "ep02s07",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: At dusk of the spring memory, market canopy is blown over by an unexpected gale at the pier, a wicker basket spilling bright oranges across the path, the crowd lurches. No injuries.\nMIDDLE PANEL 2 ONLY: Kir as an adult empty-handed rushing to help arrest a tipping wheeled cart, his small teal FIRST drum tumbles out of reach and rolls off in foreground under a bench, yellow ribbon streak.\nBOTTOM PANEL 3 ONLY: Low view from beneath the bench behind the drum. A pair of very scuffed dark red leather women's flat shoes and a plum skirt stop just beside it. Only shoes and hem, pitch of sunset.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-020",
+      "src": "s07.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "수레부터 잡아!",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 10,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        589
+      ],
+      "shot": "Kir as an adult empty-handed rushing to help arrest a tipping wheeled cart, his small teal FIRST drum tumbles out of reach and rolls off in foreground under a bench, yellow ribbon streak.",
+      "page": "ep02s07",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: At dusk of the spring memory, market canopy is blown over by an unexpected gale at the pier, a wicker basket spilling bright oranges across the path, the crowd lurches. No injuries.\nMIDDLE PANEL 2 ONLY: Kir as an adult empty-handed rushing to help arrest a tipping wheeled cart, his small teal FIRST drum tumbles out of reach and rolls off in foreground under a bench, yellow ribbon streak.\nBOTTOM PANEL 3 ONLY: Low view from beneath the bench behind the drum. A pair of very scuffed dark red leather women's flat shoes and a plum skirt stop just beside it. Only shoes and hem, pitch of sunset.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-021",
+      "src": "s07.png",
+      "cast": [],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [],
+      "gap": 83,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1182,
+        887,
+        592
+      ],
+      "shot": "Low view from beneath the bench behind the drum. A pair of very scuffed dark red leather women's flat shoes and a plum skirt stop just beside it. Only shoes and hem, pitch of sunset.",
+      "page": "ep02s07",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: At dusk of the spring memory, market canopy is blown over by an unexpected gale at the pier, a wicker basket spilling bright oranges across the path, the crowd lurches. No injuries.\nMIDDLE PANEL 2 ONLY: Kir as an adult empty-handed rushing to help arrest a tipping wheeled cart, his small teal FIRST drum tumbles out of reach and rolls off in foreground under a bench, yellow ribbon streak.\nBOTTOM PANEL 3 ONLY: Low view from beneath the bench behind the drum. A pair of very scuffed dark red leather women's flat shoes and a plum skirt stop just beside it. Only shoes and hem, pitch of sunset.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-022",
+      "src": "s08.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "거기 어르신! 혼자 오실 수 있겠어요?",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 20,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "Kir with empty sling across chest anxiously looking back over his shoulder at the very tail of the moving crowd through blowing yellow cloth. No drum on him.",
+      "page": "ep02s08",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Kir with empty sling across chest anxiously looking back over his shoulder at the very tail of the moving crowd through blowing yellow cloth. No drum on him.\nMIDDLE PANEL 2 ONLY: Far down the procession an elderly market woman in mustard and plum, one arm holding a lumpy teal cloth parcel tucked against her back, smiles and waves him onward with the other.\nBOTTOM PANEL 3 ONLY: Kir slows his pace and begins clapping his empty hands gently in time to footsteps. Sun dies on the water, the elderly woman in the distance. No drum in sight.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-023",
+      "src": "s08.png",
+      "cast": [],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "내 걱정은 말고, 자네나 잘 가!",
+          "x": 73,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 31,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        589
+      ],
+      "shot": "Far down the procession an elderly market woman in mustard and plum, one arm holding a lumpy teal cloth parcel tucked against her back, smiles and waves him onward with the other.",
+      "page": "ep02s08",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Kir with empty sling across chest anxiously looking back over his shoulder at the very tail of the moving crowd through blowing yellow cloth. No drum on him.\nMIDDLE PANEL 2 ONLY: Far down the procession an elderly market woman in mustard and plum, one arm holding a lumpy teal cloth parcel tucked against her back, smiles and waves him onward with the other.\nBOTTOM PANEL 3 ONLY: Kir slows his pace and begins clapping his empty hands gently in time to footsteps. Sun dies on the water, the elderly woman in the distance. No drum in sight.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-024",
+      "src": "s08.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "앞장설 때는 몰랐다. 한 걸음이 그렇게 긴 줄.",
+          "x": 50,
+          "y": 101,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 67,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ],
+      "shot": "Kir slows his pace and begins clapping his empty hands gently in time to footsteps. Sun dies on the water, the elderly woman in the distance. No drum in sight.",
+      "page": "ep02s08",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Kir with empty sling across chest anxiously looking back over his shoulder at the very tail of the moving crowd through blowing yellow cloth. No drum on him.\nMIDDLE PANEL 2 ONLY: Far down the procession an elderly market woman in mustard and plum, one arm holding a lumpy teal cloth parcel tucked against her back, smiles and waves him onward with the other.\nBOTTOM PANEL 3 ONLY: Kir slows his pace and begins clapping his empty hands gently in time to footsteps. Sun dies on the water, the elderly woman in the distance. No drum in sight.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-025",
+      "src": "s09v2.png",
+      "cast": [],
+      "location": "긴다리촌 · 순회패 숙소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "짤랑　짤랑",
+          "x": 18,
+          "y": 32,
+          "align": "center",
+          "size": 1.55
+        }
+      ],
+      "gap": 16,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "Spring evening. A handful of male market porters contribute coins to a deep empty copper basin under magenta fabric awnings. Crop tightly to hands and coins and a small sprig of cherry blossom.",
+      "page": "ep02s09v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1: Spring evening. A handful of male market porters contribute coins to a deep empty copper basin under magenta fabric awnings. Crop tightly to hands and coins and a small sprig of cherry blossom.\nMIDDLE PANEL 2: Under a door lamp, two young MALE porters in their twenties in dark blue work jackets and caps, presenting adult Kir with a brand new rust-red hand drum. He cups his mouth with both hands in grateful surprise. Only three young adult men in frame. No ladies, no elders.\nBOTTOM PANEL 3: Rainy summer present day. Tight shot from Kir's viewpoint of his adult hands resting on this same well-used red hide drum rim, soft blurred wet white bridge behind. No other people or faces.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-026",
+      "src": "s09v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 순회패 숙소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "자, 이걸로 내일도 우리랑 걸어 줘.",
+          "x": 74,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 63,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        593,
+        887,
+        587
+      ],
+      "shot": "Under a door lamp, two young MALE porters in their twenties in dark blue work jackets and caps, presenting adult Kir with a brand new rust-red hand drum. He cups his mouth with both hands in grateful surprise. Only three young adult men in frame. No ladies, no elders.",
+      "page": "ep02s09v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1: Spring evening. A handful of male market porters contribute coins to a deep empty copper basin under magenta fabric awnings. Crop tightly to hands and coins and a small sprig of cherry blossom.\nMIDDLE PANEL 2: Under a door lamp, two young MALE porters in their twenties in dark blue work jackets and caps, presenting adult Kir with a brand new rust-red hand drum. He cups his mouth with both hands in grateful surprise. Only three young adult men in frame. No ladies, no elders.\nBOTTOM PANEL 3: Rainy summer present day. Tight shot from Kir's viewpoint of his adult hands resting on this same well-used red hide drum rim, soft blurred wet white bridge behind. No other people or faces.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-027",
+      "src": "s09v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 순회패 숙소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "다시, 칠월의 긴다리",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        },
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "그날부터 맨 뒤 신발만 보고 걸었는데.",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 27,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ],
+      "shot": "Rainy summer present day. Tight shot from Kir's viewpoint of his adult hands resting on this same well-used red hide drum rim, soft blurred wet white bridge behind. No other people or faces.",
+      "page": "ep02s09v2",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1: Spring evening. A handful of male market porters contribute coins to a deep empty copper basin under magenta fabric awnings. Crop tightly to hands and coins and a small sprig of cherry blossom.\nMIDDLE PANEL 2: Under a door lamp, two young MALE porters in their twenties in dark blue work jackets and caps, presenting adult Kir with a brand new rust-red hand drum. He cups his mouth with both hands in grateful surprise. Only three young adult men in frame. No ladies, no elders.\nBOTTOM PANEL 3: Rainy summer present day. Tight shot from Kir's viewpoint of his adult hands resting on this same well-used red hide drum rim, soft blurred wet white bridge behind. No other people or faces.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-028",
+      "src": "s10.png",
+      "cast": [
+        "5ab2c62640d6",
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 서쪽 초소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "포상은 잠깐 맡아 줘. 한 명 더 데려와야 해.",
+          "x": 27,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 31,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        657
+      ],
+      "shot": "At night Kir is handing the sealed gold envelope back to Oswin under a canopy by the ivory bridge. Both adult men, Kir intensely serious, Oswin watching.",
+      "page": "ep02s10",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: At night Kir is handing the sealed gold envelope back to Oswin under a canopy by the ivory bridge. Both adult men, Kir intensely serious, Oswin watching.\nMIDDLE PANEL 2 ONLY: Oswin rests his elbow on the railing and points toward the opposite bank. Beyond, by a red lantern, a small shape in yellow barely visible through dense rain.\nBOTTOM PANEL 3 ONLY: Extreme close of Kir's hand lifting one soft drum mallet over his modern red drum. Beads of water hover as leather trembles in response.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-029",
+      "src": "s10.png",
+      "cast": [
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 서쪽 초소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "먼저 오는 쪽이 누군지 잘 보게.",
+          "x": 74,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 13,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        659,
+        887,
+        545
+      ],
+      "shot": "Oswin rests his elbow on the railing and points toward the opposite bank. Beyond, by a red lantern, a small shape in yellow barely visible through dense rain.",
+      "page": "ep02s10",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: At night Kir is handing the sealed gold envelope back to Oswin under a canopy by the ivory bridge. Both adult men, Kir intensely serious, Oswin watching.\nMIDDLE PANEL 2 ONLY: Oswin rests his elbow on the railing and points toward the opposite bank. Beyond, by a red lantern, a small shape in yellow barely visible through dense rain.\nBOTTOM PANEL 3 ONLY: Extreme close of Kir's hand lifting one soft drum mallet over his modern red drum. Beads of water hover as leather trembles in response.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-030",
+      "src": "s10.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 서쪽 초소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "두웅",
+          "x": 75,
+          "y": 19,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 8,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1206,
+        887,
+        568
+      ],
+      "shot": "Extreme close of Kir's hand lifting one soft drum mallet over his modern red drum. Beads of water hover as leather trembles in response.",
+      "page": "ep02s10",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: At night Kir is handing the sealed gold envelope back to Oswin under a canopy by the ivory bridge. Both adult men, Kir intensely serious, Oswin watching.\nMIDDLE PANEL 2 ONLY: Oswin rests his elbow on the railing and points toward the opposite bank. Beyond, by a red lantern, a small shape in yellow barely visible through dense rain.\nBOTTOM PANEL 3 ONLY: Extreme close of Kir's hand lifting one soft drum mallet over his modern red drum. Beads of water hover as leather trembles in response.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-031",
+      "src": "s11.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 중앙 · 응답",
+      "technique": "느린북 · 장단의 시각화 제안",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "둥, 쉬고.",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 9,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        550
+      ],
+      "shot": "Close-up on Kir with eyes shut, inhaling, raising one padded mallet, droplets sliding over bronze bracelet. Blackness and two lanterns.",
+      "page": "ep02s11",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Close-up on Kir with eyes shut, inhaling, raising one padded mallet, droplets sliding over bronze bracelet. Blackness and two lanterns.\nMIDDLE PANEL 2 ONLY: Dynamic strong first beat on his red drum in foreground. A broad ripple of bronze-gold light catches the airborne rain, his braids whip behind him. Visual poetic rhythm, not fire.\nBOTTOM PANEL 3 ONLY: Second slight tap of a mallet at drum's edge shown very tight in profile. Three small brass-gold ripples fall into a line of puddles by his sandals. High contrast.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-032",
+      "src": "s11.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 중앙 · 응답",
+      "technique": "느린북 · 장단의 시각화 제안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "둥",
+          "x": 20,
+          "y": 69,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 3,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        553,
+        887,
+        663
+      ],
+      "shot": "Dynamic strong first beat on his red drum in foreground. A broad ripple of bronze-gold light catches the airborne rain, his braids whip behind him. Visual poetic rhythm, not fire.",
+      "page": "ep02s11",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Close-up on Kir with eyes shut, inhaling, raising one padded mallet, droplets sliding over bronze bracelet. Blackness and two lanterns.\nMIDDLE PANEL 2 ONLY: Dynamic strong first beat on his red drum in foreground. A broad ripple of bronze-gold light catches the airborne rain, his braids whip behind him. Visual poetic rhythm, not fire.\nBOTTOM PANEL 3 ONLY: Second slight tap of a mallet at drum's edge shown very tight in profile. Three small brass-gold ripples fall into a line of puddles by his sandals. High contrast.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-033",
+      "src": "s11.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 중앙 · 응답",
+      "technique": "느린북 · 장단의 시각화 제안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "톡",
+          "x": 80,
+          "y": 76,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 1,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1219,
+        887,
+        555
+      ],
+      "shot": "Second slight tap of a mallet at drum's edge shown very tight in profile. Three small brass-gold ripples fall into a line of puddles by his sandals. High contrast.",
+      "page": "ep02s11",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Close-up on Kir with eyes shut, inhaling, raising one padded mallet, droplets sliding over bronze bracelet. Blackness and two lanterns.\nMIDDLE PANEL 2 ONLY: Dynamic strong first beat on his red drum in foreground. A broad ripple of bronze-gold light catches the airborne rain, his braids whip behind him. Visual poetic rhythm, not fire.\nBOTTOM PANEL 3 ONLY: Second slight tap of a mallet at drum's edge shown very tight in profile. Three small brass-gold ripples fall into a line of puddles by his sandals. High contrast.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-034",
+      "src": "s12.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 중앙 · 응답",
+      "technique": "느린북 · 평타 3타 연출안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "두우웅",
+          "x": 26,
+          "y": 79,
+          "align": "center",
+          "size": 2.1
+        }
+      ],
+      "gap": 103,
+      "w": 941,
+      "h": 1672,
+      "shot": "Stunning single full-height dramatic third-beat splash. A strong low angle, Kir alone on the ivory bridge, dark tied locks flying with the centrifugal gesture, his rust red drum at waist, both padded mallets rebounding. The whole rainy street comes alive with a sequence of enormous concentric golden rings reflected along an endless deep teal river. Ripples carry away beads of rain in precise expanding circles under a chain of lit plum lanterns, upward to a tiny golden glint at the other side. His heroic posture, believable legs, natural hands, clear silhouette and clothing detail. Color is a visual metaphor for music.",
+      "page": "ep02s12",
+      "prompt": "One single FULL BLEED TALL portrait 9:16 illustration. NO panel divisions. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nStunning single full-height dramatic third-beat splash. A strong low angle, Kir alone on the ivory bridge, dark tied locks flying with the centrifugal gesture, his rust red drum at waist, both padded mallets rebounding. The whole rainy street comes alive with a sequence of enormous concentric golden rings reflected along an endless deep teal river. Ripples carry away beads of rain in precise expanding circles under a chain of lit plum lanterns, upward to a tiny golden glint at the other side. His heroic posture, believable legs, natural hands, clear silhouette and clothing detail. Color is a visual metaphor for music.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-035",
+      "src": "s13.png",
+      "cast": [],
+      "location": "긴다리 동편 · 마중",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "따닥!",
+          "x": 85,
+          "y": 31,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 16,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        587
+      ],
+      "shot": "In answer a pale blue ripple cuts through the last gold rings on the wet paving. Close-up of very familiar scuffed dark red flat shoes stepping over it under hem of aubergine skirt.",
+      "page": "ep02s13",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: In answer a pale blue ripple cuts through the last gold rings on the wet paving. Close-up of very familiar scuffed dark red flat shoes stepping over it under hem of aubergine skirt.\nMIDDLE PANEL 2 ONLY: Reveal. The spry elderly market woman in her mustard jacket, white hair bun and plum skirt beams at us holding up a small faded teal-lacquer drum with a weathered mustard yellow strip tied on. Crooked awning behind her.\nBOTTOM PANEL 3 ONLY: Tight on Kir's stunned eyes, a hesitant trembling smile breaking through rain. No other faces.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-036",
+      "src": "s13.png",
+      "cast": [],
+      "location": "긴다리 동편 · 마중",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "왜 이렇게 늦나. 한참을 쳤구먼.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 39,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        589
+      ],
+      "shot": "Reveal. The spry elderly market woman in her mustard jacket, white hair bun and plum skirt beams at us holding up a small faded teal-lacquer drum with a weathered mustard yellow strip tied on. Crooked awning behind her.",
+      "page": "ep02s13",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: In answer a pale blue ripple cuts through the last gold rings on the wet paving. Close-up of very familiar scuffed dark red flat shoes stepping over it under hem of aubergine skirt.\nMIDDLE PANEL 2 ONLY: Reveal. The spry elderly market woman in her mustard jacket, white hair bun and plum skirt beams at us holding up a small faded teal-lacquer drum with a weathered mustard yellow strip tied on. Crooked awning behind her.\nBOTTOM PANEL 3 ONLY: Tight on Kir's stunned eyes, a hesitant trembling smile breaking through rain. No other faces.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-037",
+      "src": "s13.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 동편 · 마중",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "…제 첫 북이네요.",
+          "x": 29,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 68,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ],
+      "shot": "Tight on Kir's stunned eyes, a hesitant trembling smile breaking through rain. No other faces.",
+      "page": "ep02s13",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: In answer a pale blue ripple cuts through the last gold rings on the wet paving. Close-up of very familiar scuffed dark red flat shoes stepping over it under hem of aubergine skirt.\nMIDDLE PANEL 2 ONLY: Reveal. The spry elderly market woman in her mustard jacket, white hair bun and plum skirt beams at us holding up a small faded teal-lacquer drum with a weathered mustard yellow strip tied on. Crooked awning behind her.\nBOTTOM PANEL 3 ONLY: Tight on Kir's stunned eyes, a hesitant trembling smile breaking through rain. No other faces.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-038",
+      "src": "s14.png",
+      "cast": [],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "이 끈까지 그대로…",
+          "x": 23,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 47,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        587
+      ],
+      "shot": "Beautiful extreme close on the weathered teal drum's chipped wooden rim, faded saffron cloth tied to its handle and hand-sewn repair in the same yellow thread. Two elderly hands support it.",
+      "page": "ep02s14",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Beautiful extreme close on the weathered teal drum's chipped wooden rim, faded saffron cloth tied to its handle and hand-sewn repair in the same yellow thread. Two elderly hands support it.\nMIDDLE PANEL 2 ONLY: Quick spring flashback, from under a bench, the old woman in yellow crouches and rescues the teal drum beside the oranges. Sunlight. Clear view of her hand reaching for the yellow loop.\nBOTTOM PANEL 3 ONLY: Back to rain. Side two-shot. Petite old woman with the teal drum under her arm looks shrewdly up at very tall Kir with a red waist drum. She gestures at his long legs.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-039",
+      "src": "s14.png",
+      "cast": [],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "저게 의자 밑으로 굴러가더라고.",
+          "x": 71,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 26,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        588
+      ],
+      "shot": "Quick spring flashback, from under a bench, the old woman in yellow crouches and rescues the teal drum beside the oranges. Sunlight. Clear view of her hand reaching for the yellow loop.",
+      "page": "ep02s14",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Beautiful extreme close on the weathered teal drum's chipped wooden rim, faded saffron cloth tied to its handle and hand-sewn repair in the same yellow thread. Two elderly hands support it.\nMIDDLE PANEL 2 ONLY: Quick spring flashback, from under a bench, the old woman in yellow crouches and rescues the teal drum beside the oranges. Sunlight. Clear view of her hand reaching for the yellow loop.\nBOTTOM PANEL 3 ONLY: Back to rain. Side two-shot. Petite old woman with the teal drum under her arm looks shrewdly up at very tall Kir with a red waist drum. She gestures at his long legs.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-040",
+      "src": "s14.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "주워 오느라 늦었더니 자네까지 느려지잖아.",
+          "x": 69,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 58,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1185,
+        887,
+        589
+      ],
+      "shot": "Back to rain. Side two-shot. Petite old woman with the teal drum under her arm looks shrewdly up at very tall Kir with a red waist drum. She gestures at his long legs.",
+      "page": "ep02s14",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Beautiful extreme close on the weathered teal drum's chipped wooden rim, faded saffron cloth tied to its handle and hand-sewn repair in the same yellow thread. Two elderly hands support it.\nMIDDLE PANEL 2 ONLY: Quick spring flashback, from under a bench, the old woman in yellow crouches and rescues the teal drum beside the oranges. Sunlight. Clear view of her hand reaching for the yellow loop.\nBOTTOM PANEL 3 ONLY: Back to rain. Side two-shot. Petite old woman with the teal drum under her arm looks shrewdly up at very tall Kir with a red waist drum. She gestures at his long legs.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-041",
+      "src": "s15.png",
+      "cast": [],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "따라잡을 만하면 또 내 걸음에 맞추고!",
+          "x": 70,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 25,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        589
+      ],
+      "shot": "Close-up of the old market lady laughing so hard her eyes disappear in wrinkles, a chipped front tooth, the drum against her shoulder, lanterns like stars.",
+      "page": "ep02s15",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Close-up of the old market lady laughing so hard her eyes disappear in wrinkles, a chipped front tooth, the drum against her shoulder, lanterns like stars.\nMIDDLE PANEL 2 ONLY: Tall adult Kir in deep red tunic folds forward with hands on knees, laughing at himself as the old woman gives his arm a reassuring pat.\nBOTTOM PANEL 3 ONLY: In the distance under rain Kir and the elderly woman with two distinct drums head together toward Oswin's distant bridge hut. They walk in sync reflected in jade.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-042",
+      "src": "s15.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "첫 북은 날 따라오고 있었네.",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 53,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        590
+      ],
+      "shot": "Tall adult Kir in deep red tunic folds forward with hands on knees, laughing at himself as the old woman gives his arm a reassuring pat.",
+      "page": "ep02s15",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Close-up of the old market lady laughing so hard her eyes disappear in wrinkles, a chipped front tooth, the drum against her shoulder, lanterns like stars.\nMIDDLE PANEL 2 ONLY: Tall adult Kir in deep red tunic folds forward with hands on knees, laughing at himself as the old woman gives his arm a reassuring pat.\nBOTTOM PANEL 3 ONLY: In the distance under rain Kir and the elderly woman with two distinct drums head together toward Oswin's distant bridge hut. They walk in sync reflected in jade.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-043",
+      "src": "s15.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "그럼 오늘은 제가 좀 따라가도 되겠습니까?",
+          "x": 24,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 69,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ],
+      "shot": "In the distance under rain Kir and the elderly woman with two distinct drums head together toward Oswin's distant bridge hut. They walk in sync reflected in jade.",
+      "page": "ep02s15",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Close-up of the old market lady laughing so hard her eyes disappear in wrinkles, a chipped front tooth, the drum against her shoulder, lanterns like stars.\nMIDDLE PANEL 2 ONLY: Tall adult Kir in deep red tunic folds forward with hands on knees, laughing at himself as the old woman gives his arm a reassuring pat.\nBOTTOM PANEL 3 ONLY: In the distance under rain Kir and the elderly woman with two distinct drums head together toward Oswin's distant bridge hut. They walk in sync reflected in jade.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-044",
+      "src": "s16.png",
+      "cast": [
+        "5ab2c62640d6",
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 서쪽 초소 · 다시 쓴 보고",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "‘끝까지 부축했다.’ 이 대목은 어떻게 고칠까?",
+          "x": 76,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 28,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "Oswin seated behind desk raises his brow and holds a fountain pen out to Kir, elderly woman behind Kir has her arms folded. Amber-lit papers.",
+      "page": "ep02s16",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Oswin seated behind desk raises his brow and holds a fountain pen out to Kir, elderly woman behind Kir has her arms folded. Amber-lit papers.\nMIDDLE PANEL 2 ONLY: Close on Kir canceling the wax seal on the gold commendation envelope with a rough ink cross, his hand and a pen over the blank form. No actual writing.\nBOTTOM PANEL 3 ONLY: Kir's face in profile earnestly smiling to the old lady and Oswin. She leans on the desk as if thinking, finger at her chin.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-045",
+      "src": "s16.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 서쪽 초소 · 다시 쓴 보고",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "‘이분이 제 북을 부축해 주셨다.’",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 44,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        590
+      ],
+      "shot": "Close on Kir canceling the wax seal on the gold commendation envelope with a rough ink cross, his hand and a pen over the blank form. No actual writing.",
+      "page": "ep02s16",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Oswin seated behind desk raises his brow and holds a fountain pen out to Kir, elderly woman behind Kir has her arms folded. Amber-lit papers.\nMIDDLE PANEL 2 ONLY: Close on Kir canceling the wax seal on the gold commendation envelope with a rough ink cross, his hand and a pen over the blank form. No actual writing.\nBOTTOM PANEL 3 ONLY: Kir's face in profile earnestly smiling to the old lady and Oswin. She leans on the desk as if thinking, finger at her chin.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-046",
+      "src": "s16.png",
+      "cast": [
+        "5ab2c62640d6",
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 서쪽 초소 · 다시 쓴 보고",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "그럼 내 품삯은?",
+          "x": 70,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 47,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ],
+      "shot": "Kir's face in profile earnestly smiling to the old lady and Oswin. She leans on the desk as if thinking, finger at her chin.",
+      "page": "ep02s16",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: Oswin seated behind desk raises his brow and holds a fountain pen out to Kir, elderly woman behind Kir has her arms folded. Amber-lit papers.\nMIDDLE PANEL 2 ONLY: Close on Kir canceling the wax seal on the gold commendation envelope with a rough ink cross, his hand and a pen over the blank form. No actual writing.\nBOTTOM PANEL 3 ONLY: Kir's face in profile earnestly smiling to the old lady and Oswin. She leans on the desk as if thinking, finger at her chin.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep02-047",
+      "src": "s17.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 뒤풀이",
+      "technique": "두 북의 합주 · 생활 연출",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "오늘 첫 장단, 부탁합니다!",
+          "x": 40,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        },
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "따다다닥",
+          "x": 61,
+          "y": 80,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 50,
+      "w": 941,
+      "h": 1672,
+      "shot": "Vertical joyful full splash finale. Spry small old woman with white bun, mustard jacket and plum skirt boldly leads a dancing procession toward camera with a tiny chipped teal hand drum trailing yellow ribbon in her hands. Big dark-skinned Kir in red with his own rust-red drum is running to keep up one step BEHIND HER, laughing, one loose sandal flying from his foot. Distinct correct human anatomy and natural hands and legs. Warm audience clapping from jade balconies, soaring pink paper lights like falling flowers, dazzling splashes in the rain, deep perspective on ivory arch bridge.",
+      "page": "ep02s17",
+      "prompt": "One single FULL BLEED TALL portrait 9:16 illustration. NO panel divisions. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nVertical joyful full splash finale. Spry small old woman with white bun, mustard jacket and plum skirt boldly leads a dancing procession toward camera with a tiny chipped teal hand drum trailing yellow ribbon in her hands. Big dark-skinned Kir in red with his own rust-red drum is running to keep up one step BEHIND HER, laughing, one loose sandal flying from his foot. Distinct correct human anatomy and natural hands and legs. Warm audience clapping from jade balconies, soaring pink paper lights like falling flowers, dazzling splashes in the rain, deep perspective on ivory arch bridge.",
+      "refs": [
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-048",
+      "src": "s18.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 마지막 다리",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "자네도 일부러 늦었나?",
+          "x": 74,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 48,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "From behind, a red leather flat and a brown leather sandal have come to rest side by side in shallow water. The rain has passed, pink lantern reflections.",
+      "page": "ep02s18",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: From behind, a red leather flat and a brown leather sandal have come to rest side by side in shallow water. The rain has passed, pink lantern reflections.\nMIDDLE PANEL 2 ONLY: Kir and the elderly drummer exchange conspiratorial grins each trying to hang back and let the other go first. The two different drums between them, late blue twilight, the emptying market.\nBOTTOM PANEL 3 ONLY: Quiet final view over Oswin's shoulder as he gently places Kir's abandoned light brown sandal on the bridge's ivory parapet, watching the two small figures on the bridge. A line of plum lamps still burning for them all the way home.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep02-049",
+      "src": "s18.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 마지막 다리",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "한 번만요. 이번엔 진짜로 신발이 벗겨져서.",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 53,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        588
+      ],
+      "shot": "Kir and the elderly drummer exchange conspiratorial grins each trying to hang back and let the other go first. The two different drums between them, late blue twilight, the emptying market.",
+      "page": "ep02s18",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: From behind, a red leather flat and a brown leather sandal have come to rest side by side in shallow water. The rain has passed, pink lantern reflections.\nMIDDLE PANEL 2 ONLY: Kir and the elderly drummer exchange conspiratorial grins each trying to hang back and let the other go first. The two different drums between them, late blue twilight, the emptying market.\nBOTTOM PANEL 3 ONLY: Quiet final view over Oswin's shoulder as he gently places Kir's abandoned light brown sandal on the bridge's ivory parapet, watching the two small figures on the bridge. A line of plum lamps still burning for them all the way home.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep02-050",
+      "src": "s18.png",
+      "cast": [
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 장터 · 마지막 다리",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "이런. 오늘은 내가 맨 뒤로군.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 101,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ],
+      "shot": "Quiet final view over Oswin's shoulder as he gently places Kir's abandoned light brown sandal on the bridge's ivory parapet, watching the two small figures on the bridge. A line of plum lamps still burning for them all the way home.",
+      "page": "ep02s18",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. Yeonru, rainy riverside theatre city in summer. A long low arch bridge with ivory balustrades over a wide river, plum blossom paper lanterns lit warm coral, old two-story timber playhouses with jade shutters, plum velvet awnings, glistening wet stones, deep jade water. Reference 1 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum. Reference 2 is Oswin, middle-aged grizzled short brown hair grey at temples and beard, bronze-gold guard armor, green cloak and a gold lion emblem. If mentioned, the elderly market woman is the same lively small lady in her early 70s with a broad brown face, white hair twisted in a small high bun, mustard-yellow short jacket, plain aubergine long skirt, faded teal sash and dark red leather flat shoes. The missing FIRST drum is small with chipped deep teal lacquer and a faded saffron strip tied to the handle, distinct from Kir's newer rust-red drum.\nTOP PANEL 1 ONLY: From behind, a red leather flat and a brown leather sandal have come to rest side by side in shallow water. The rain has passed, pink lantern reflections.\nMIDDLE PANEL 2 ONLY: Kir and the elderly drummer exchange conspiratorial grins each trying to hang back and let the other go first. The two different drums between them, late blue twilight, the emptying market.\nBOTTOM PANEL 3 ONLY: Quiet final view over Oswin's shoulder as he gently places Kir's abandoned light brown sandal on the bridge's ivory parapet, watching the two small figures on the bridge. A line of plum lamps still burning for them all the way home.",
+      "refs": [
+        133,
+        45
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    }
+  ]
+}

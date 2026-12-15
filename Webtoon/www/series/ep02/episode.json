@@ -1,0 +1,1449 @@
+{
+  "id": "ep02",
+  "no": 2,
+  "title": "맨 뒤의 첫 박자",
+  "hero": "5ab2c62640d6",
+  "cast": [
+    "5ab2c62640d6",
+    "eb2c8575cf97"
+  ],
+  "summary": "장마가 시작된 긴다리 장터. 키르는 포상을 받기 직전, 한 켤레의 발소리가 비었다는 걸 깨닫는다. 강 건너에서 익숙한 장단이 들려온다.",
+  "date": "2026-12-15",
+  "thumb": "thumb.png",
+  "region": "무대도시 연루 · 긴다리촌",
+  "panels": [
+    {
+      "id": "ep02-001",
+      "src": "s01.png",
+      "cast": [],
+      "location": "긴다리 장터 · 서쪽 입구",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "두웅",
+          "x": 62,
+          "y": 17,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 22,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep02-002",
+      "src": "s01.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 서쪽 입구",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "또 들렸어.",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 13,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        591
+      ]
+    },
+    {
+      "id": "ep02-003",
+      "src": "s01.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 서쪽 입구",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "한 달 뒤　·　회력 413년 7월, 연루 긴다리촌",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 83,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep02-004",
+      "src": "s02v2.png",
+      "cast": [],
+      "location": "긴다리 장터 · 마찻길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "타닥　착　타닥",
+          "x": 59,
+          "y": 101,
+          "align": "center",
+          "size": 1.2
+        }
+      ],
+      "gap": 10,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        586
+      ]
+    },
+    {
+      "id": "ep02-005",
+      "src": "s02v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 마찻길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "장화 둘. 나막신 넷. 그다음은…",
+          "x": 25,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 24,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        589,
+        887,
+        592
+      ]
+    },
+    {
+      "id": "ep02-006",
+      "src": "s02v2.png",
+      "cast": [],
+      "location": "긴다리 장터 · 마찻길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "빨간 구두가 안 들리네.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 45,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1186,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep02-007",
+      "src": "s03v2.png",
+      "cast": [
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 장터 · 다리목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "키르. 모범 인솔 포상이 도착했네.",
+          "x": 74,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 19,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        606
+      ]
+    },
+    {
+      "id": "ep02-008",
+      "src": "s03v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 다리목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "하필 오늘인가.",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 26,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        610,
+        887,
+        552
+      ]
+    },
+    {
+      "id": "ep02-009",
+      "src": "s03v2.png",
+      "cast": [
+        "5ab2c62640d6",
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 장터 · 다리목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "전원 도착했잖나.",
+          "x": 72,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        },
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "한 분이 비었어.",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 63,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1166,
+        887,
+        608
+      ]
+    },
+    {
+      "id": "ep02-010",
+      "src": "s04.png",
+      "cast": [
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 장터 · 접수대",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "지난번에 자네가 끝까지 부축했다던 그분?",
+          "x": 76,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 15,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        656
+      ]
+    },
+    {
+      "id": "ep02-011",
+      "src": "s04.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 접수대",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "보고서에는… 그렇게 썼지.",
+          "x": 25,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 71,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        661,
+        887,
+        566
+      ]
+    },
+    {
+      "id": "ep02-012",
+      "src": "s04.png",
+      "cast": [],
+      "location": "긴다리 장터 · 접수대",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "짤랑",
+          "x": 25,
+          "y": 30,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 38,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1232,
+        887,
+        542
+      ]
+    },
+    {
+      "id": "ep02-013",
+      "src": "s05.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "어릴 적, 할머니는 걸을 때마다 잔돈 소리가 났다.",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 44,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        542
+      ]
+    },
+    {
+      "id": "ep02-014",
+      "src": "s05.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "할머니, 두 걸음만 더!",
+          "x": 22,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 8,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        544,
+        887,
+        604
+      ]
+    },
+    {
+      "id": "ep02-015",
+      "src": "s05.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "어른이 되고 나서도 그 소리만큼은\n꼭 흉내 낼 수 있었다.",
+          "x": 50,
+          "y": 101,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 68,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1150,
+        887,
+        624
+      ]
+    },
+    {
+      "id": "ep02-016",
+      "src": "s06v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 공방 골목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "여덟 살, 그해 장이 파하던 날.",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 27,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep02-017",
+      "src": "s06v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 공방 골목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "다른 북이랑 섞여도 이 끈만 보면 알지?",
+          "x": 37,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 49,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep02-018",
+      "src": "s06v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 공방 골목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "그리고 지난봄, 처음으로 행렬의 선두에 섰다.",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 51,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ]
+    },
+    {
+      "id": "ep02-019",
+      "src": "s07.png",
+      "cast": [],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "우지끈",
+          "x": 65,
+          "y": 22,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 3,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep02-020",
+      "src": "s07.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "수레부터 잡아!",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 10,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep02-021",
+      "src": "s07.png",
+      "cast": [],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [],
+      "gap": 83,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1182,
+        887,
+        592
+      ]
+    },
+    {
+      "id": "ep02-022",
+      "src": "s08.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "거기 어르신! 혼자 오실 수 있겠어요?",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 20,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep02-023",
+      "src": "s08.png",
+      "cast": [],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "내 걱정은 말고, 자네나 잘 가!",
+          "x": 73,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 31,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep02-024",
+      "src": "s08.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "연루 강변 · 지난봄",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "앞장설 때는 몰랐다. 한 걸음이 그렇게 긴 줄.",
+          "x": 50,
+          "y": 101,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 67,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ]
+    },
+    {
+      "id": "ep02-025",
+      "src": "s09v2.png",
+      "cast": [],
+      "location": "긴다리촌 · 순회패 숙소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "짤랑　짤랑",
+          "x": 18,
+          "y": 32,
+          "align": "center",
+          "size": 1.55
+        }
+      ],
+      "gap": 16,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep02-026",
+      "src": "s09v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 순회패 숙소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "자, 이걸로 내일도 우리랑 걸어 줘.",
+          "x": 74,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 63,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        593,
+        887,
+        587
+      ]
+    },
+    {
+      "id": "ep02-027",
+      "src": "s09v2.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리촌 · 순회패 숙소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "다시, 칠월의 긴다리",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        },
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "그날부터 맨 뒤 신발만 보고 걸었는데.",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 27,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep02-028",
+      "src": "s10.png",
+      "cast": [
+        "5ab2c62640d6",
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 서쪽 초소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "포상은 잠깐 맡아 줘. 한 명 더 데려와야 해.",
+          "x": 27,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 31,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        657
+      ]
+    },
+    {
+      "id": "ep02-029",
+      "src": "s10.png",
+      "cast": [
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 서쪽 초소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "먼저 오는 쪽이 누군지 잘 보게.",
+          "x": 74,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 13,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        659,
+        887,
+        545
+      ]
+    },
+    {
+      "id": "ep02-030",
+      "src": "s10.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 서쪽 초소",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "두웅",
+          "x": 75,
+          "y": 19,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 8,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1206,
+        887,
+        568
+      ]
+    },
+    {
+      "id": "ep02-031",
+      "src": "s11.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 중앙 · 응답",
+      "technique": "느린북 · 장단의 시각화 제안",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "둥, 쉬고.",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 9,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        550
+      ]
+    },
+    {
+      "id": "ep02-032",
+      "src": "s11.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 중앙 · 응답",
+      "technique": "느린북 · 장단의 시각화 제안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "둥",
+          "x": 20,
+          "y": 69,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 3,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        553,
+        887,
+        663
+      ]
+    },
+    {
+      "id": "ep02-033",
+      "src": "s11.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 중앙 · 응답",
+      "technique": "느린북 · 장단의 시각화 제안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "톡",
+          "x": 80,
+          "y": 76,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 1,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1219,
+        887,
+        555
+      ]
+    },
+    {
+      "id": "ep02-034",
+      "src": "s12.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 중앙 · 응답",
+      "technique": "느린북 · 평타 3타 연출안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "두우웅",
+          "x": 26,
+          "y": 79,
+          "align": "center",
+          "size": 2.1
+        }
+      ],
+      "gap": 103,
+      "w": 941,
+      "h": 1672
+    },
+    {
+      "id": "ep02-035",
+      "src": "s13.png",
+      "cast": [],
+      "location": "긴다리 동편 · 마중",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "따닥!",
+          "x": 85,
+          "y": 31,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 16,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        587
+      ]
+    },
+    {
+      "id": "ep02-036",
+      "src": "s13.png",
+      "cast": [],
+      "location": "긴다리 동편 · 마중",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "왜 이렇게 늦나. 한참을 쳤구먼.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 39,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep02-037",
+      "src": "s13.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 동편 · 마중",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "…제 첫 북이네요.",
+          "x": 29,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 68,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep02-038",
+      "src": "s14.png",
+      "cast": [],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "이 끈까지 그대로…",
+          "x": 23,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 47,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        587
+      ]
+    },
+    {
+      "id": "ep02-039",
+      "src": "s14.png",
+      "cast": [],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "저게 의자 밑으로 굴러가더라고.",
+          "x": 71,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 26,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep02-040",
+      "src": "s14.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "주워 오느라 늦었더니 자네까지 느려지잖아.",
+          "x": 69,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 58,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1185,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep02-041",
+      "src": "s15.png",
+      "cast": [],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "따라잡을 만하면 또 내 걸음에 맞추고!",
+          "x": 70,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 25,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        589
+      ]
+    },
+    {
+      "id": "ep02-042",
+      "src": "s15.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "첫 북은 날 따라오고 있었네.",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 53,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep02-043",
+      "src": "s15.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 동편 · 매화 등 아래",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "그럼 오늘은 제가 좀 따라가도 되겠습니까?",
+          "x": 24,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 69,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep02-044",
+      "src": "s16.png",
+      "cast": [
+        "5ab2c62640d6",
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 서쪽 초소 · 다시 쓴 보고",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "‘끝까지 부축했다.’ 이 대목은 어떻게 고칠까?",
+          "x": 76,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 28,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep02-045",
+      "src": "s16.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 서쪽 초소 · 다시 쓴 보고",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "‘이분이 제 북을 부축해 주셨다.’",
+          "x": 28,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 44,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep02-046",
+      "src": "s16.png",
+      "cast": [
+        "5ab2c62640d6",
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 서쪽 초소 · 다시 쓴 보고",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "그럼 내 품삯은?",
+          "x": 70,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 47,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ]
+    },
+    {
+      "id": "ep02-047",
+      "src": "s17.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 뒤풀이",
+      "technique": "두 북의 합주 · 생활 연출",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "오늘 첫 장단, 부탁합니다!",
+          "x": 40,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        },
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "따다다닥",
+          "x": 61,
+          "y": 80,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 50,
+      "w": 941,
+      "h": 1672
+    },
+    {
+      "id": "ep02-048",
+      "src": "s18.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 마지막 다리",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "자네도 일부러 늦었나?",
+          "x": 74,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 48,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep02-049",
+      "src": "s18.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "긴다리 장터 · 마지막 다리",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "한 번만요. 이번엔 진짜로 신발이 벗겨져서.",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 53,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        588
+      ]
+    },
+    {
+      "id": "ep02-050",
+      "src": "s18.png",
+      "cast": [
+        "eb2c8575cf97"
+      ],
+      "location": "긴다리 장터 · 마지막 다리",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "eb2c8575cf97",
+          "text": "이런. 오늘은 내가 맨 뒤로군.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 101,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ]
+    }
+  ]
+}

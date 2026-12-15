@@ -1,0 +1,92 @@
+[
+  {
+    "character": "전사/묵연",
+    "key": "gearV2",
+    "group": "gear",
+    "slot": "금장 검은 검집에 든 장검",
+    "note": "대표 일러스트 기반 장비 단독 시안",
+    "path": "보관함/전사/묵연/제작/gear/f6cb9914578e-v1.png",
+    "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 금장 검은 검집에 든 장검 (keep sheathed) from 묵연. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering."
+  },
+  {
+    "character": "격투가/라엘",
+    "key": "gear1",
+    "group": "gear",
+    "slot": "은빛 끝장식의 긴 검은 봉",
+    "note": "대표 일러스트 기반 장비 단독 시안",
+    "path": "보관함/격투가/라엘/제작/gear/322c4730619a-v1.png",
+    "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 은빛 끝장식의 긴 검은 봉 from 라엘. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering."
+  },
+  {
+    "character": "격투가/태산",
+    "key": "gear2",
+    "group": "gear",
+    "slot": "끝에 황동 띠를 두른 붉은 나무 장봉",
+    "note": "대표 일러스트 기반 장비 단독 시안",
+    "path": "보관함/격투가/태산/제작/gear/8014f7160058-v1.png",
+    "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 끝에 황동 띠를 두른 붉은 나무 장봉 from 태산. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering."
+  },
+  {
+    "character": "전사/유신",
+    "key": "gear3",
+    "group": "gear",
+    "slot": "흰 술 달린 은빛 장창",
+    "note": "대표 일러스트 기반 장비 단독 시안",
+    "path": "보관함/전사/유신/제작/gear/d14eb4fbc7fd-v1.png",
+    "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 흰 술 달린 은빛 장창 from 유신. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering."
+  },
+  {
+    "character": "전사/채령",
+    "key": "gear4",
+    "group": "gear",
+    "slot": "붉은 술이 달린 검은 장창",
+    "note": "대표 일러스트 기반 장비 단독 시안",
+    "path": "보관함/전사/채령/제작/gear/5fd0a980d00b-v1.png",
+    "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 붉은 술이 달린 검은 장창 from 채령. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering."
+  },
+  {
+    "character": "전사/브람",
+    "key": "gear5",
+    "group": "gear",
+    "slot": "넓은 날의 은빛 한날 도끼",
+    "note": "대표 일러스트 기반 장비 단독 시안",
+    "path": "보관함/전사/브람/제작/gear/c093551bd97f-v1.png",
+    "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 넓은 날의 은빛 한날 도끼 from 브람. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering."
+  },
+  {
+    "character": "전사/프레이",
+    "key": "gear6",
+    "group": "gear",
+    "slot": "커다란 청색 양날 전투도끼",
+    "note": "대표 일러스트 기반 장비 단독 시안",
+    "path": "보관함/전사/프레이/제작/gear/c2c50fe545b3-v1.png",
+    "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 커다란 청색 양날 전투도끼 from 프레이. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering."
+  },
+  {
+    "character": "전사/로크",
+    "key": "gear7",
+    "group": "gear",
+    "slot": "사각형 금속 대형 망치",
+    "note": "대표 일러스트 기반 장비 단독 시안",
+    "path": "보관함/전사/로크/제작/gear/81ec166324d9-v1.png",
+    "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 사각형 금속 대형 망치 from 로크. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering."
+  },
+  {
+    "character": "전사/시화",
+    "key": "gear8",
+    "group": "gear",
+    "slot": "초승달 모양의 언월도",
+    "note": "대표 일러스트 기반 장비 단독 시안",
+    "path": "보관함/전사/시화/제작/gear/0caac8b1bad1-v1.png",
+    "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 초승달 모양의 언월도 from 시화. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering."
+  },
+  {
+    "character": "전사/현도",
+    "key": "gear9",
+    "group": "gear",
+    "slot": "금빛 장식의 긴 할버드",
+    "note": "대표 일러스트 기반 장비 단독 시안",
+    "path": "보관함/전사/현도/제작/gear/03299801eb65-v1.png",
+    "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 금빛 장식의 긴 할버드 from 현도. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering."
+  }
+]

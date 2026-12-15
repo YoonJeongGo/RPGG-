@@ -1,0 +1,92 @@
+[
+  {
+    "character": "마법사/에다",
+    "group": "model",
+    "slot": "T자세 정면",
+    "key": "e0",
+    "note": "양손 엄지가 위로 향하는 T자세",
+    "prompt": "Identity-preserve RPG modeling illustration. Reference is Eda, reproduce her as the very same adult woman with the exact same refined anime linework, proportions, face, violet eyes, loosely tied wavy near-black ponytail, diamond amethyst earrings, short ivory jacket with black piping and three horizontal gold tabs, high-neck black top, high-waisted wide ankle trousers, chunky black ankle boots with gold accents. One clean isolated study only on flat pure white. No lettering, no grid, no cropping. Full body 7.7 heads tall, square frame, orthographic model turnaround. Exact neutral T pose, standing upright feet hip width apart both flat, arms extended straight horizontally at shoulder height, elbows wrists straight, both hands empty, keep five clearly separated natural fingers each, thumbs distinct. Leave white margins beyond hands, hair, soles. No effects, no orb, no props. Facing directly forward. Rotate palms toward viewer, clearly splay all fingers so each is individually visible with white between. Lift wrists exactly to shoulder line.",
+    "path": "보관함/마법사/에다/제작/model/7cfc98c1ec5f-v1.png"
+  },
+  {
+    "character": "마법사/에다",
+    "group": "model",
+    "slot": "T자세 후면",
+    "key": "eback",
+    "note": "추정 · 원화에서 보이지 않는 등판 절개선과 뒷주머니. 손등이 보이고 양쪽 엄지는 위.",
+    "prompt": "Precise anatomy correction of BOTH hands only in this rear view. Preserve the whole square composition, body, hair, clothes, cuffs, head and feet pixel closely. Both hands are currently upside down. Redraw each hand so its short thick THUMB is the UPPERMOST digit, extending diagonally UP towards the top of the page, adjacent to the index finger. Bottom digit must be a delicate straight pinky. Vertical order on BOTH hands from top edge to bottom: thumb (highest, close to wrist), index, middle (longest), ring, little finger (lowest). Dorsal hands facing viewer, visible fingernails. The palms face forward away from the rear camera. Straight wrists and horizontal arms. Exactly five distinct digits per hand. Gold ring on her right hand on viewer right. White background. No additional elements.",
+    "path": "보관함/마법사/에다/제작/model/365f2cf30bdc-v1.png"
+  },
+  {
+    "character": "마법사/에다",
+    "group": "model",
+    "slot": "T자세 좌측면",
+    "key": "eside0",
+    "note": "양손 엄지가 위로 향하는 T자세",
+    "prompt": "Identity-preserve RPG modeling illustration. Reference is Eda, reproduce her as the very same adult woman with the exact same refined anime linework, proportions, face, violet eyes, loosely tied wavy near-black ponytail, diamond amethyst earrings, short ivory jacket with black piping and three horizontal gold tabs, high-neck black top, high-waisted wide ankle trousers, chunky black ankle boots with gold accents. One clean isolated study only on flat pure white. No lettering, no grid, no cropping. Full body 7.7 heads tall, square frame, orthographic model turnaround. Exact neutral T pose, standing upright feet hip width apart both flat, arms extended straight horizontally at shoulder height, elbows wrists straight, both hands empty, keep five clearly separated natural fingers each, thumbs distinct. Leave white margins beyond hands, hair, soles. No effects, no orb, no props. Strict side profile facing left, hand seen end-on with fingertips aligned in a VERTICAL column. Palms oriented in the same direction as her gaze, thumb highest pointing UP toward ceiling above index, little finger lowest towards floor. Show narrow vertical edge of hand with tips of extended fingers stacked vertically and spaced. Forearm pointing straight at camera, no elbow bend. Nose, feet and entire body facing left.",
+    "path": "보관함/마법사/에다/제작/model/edf23de11005-v1.png"
+  },
+  {
+    "character": "마법사/에다",
+    "group": "model",
+    "slot": "T자세 우측면",
+    "key": "eside1",
+    "note": "양손 엄지가 위로 향하는 T자세",
+    "prompt": "Identity-preserve RPG modeling illustration. Reference is Eda, reproduce her as the very same adult woman with the exact same refined anime linework, proportions, face, violet eyes, loosely tied wavy near-black ponytail, diamond amethyst earrings, short ivory jacket with black piping and three horizontal gold tabs, high-neck black top, high-waisted wide ankle trousers, chunky black ankle boots with gold accents. One clean isolated study only on flat pure white. No lettering, no grid, no cropping. Full body 7.7 heads tall, square frame, orthographic model turnaround. Exact neutral T pose, standing upright feet hip width apart both flat, arms extended straight horizontally at shoulder height, elbows wrists straight, both hands empty, keep five clearly separated natural fingers each, thumbs distinct. Leave white margins beyond hands, hair, soles. No effects, no orb, no props. Strict side profile facing right, hand seen end-on with fingertips aligned in a VERTICAL column. Palms oriented in the same direction as her gaze, thumb highest pointing UP toward ceiling above index, little finger lowest towards floor. Show narrow vertical edge of hand with tips of extended fingers stacked vertically and spaced. Forearm pointing straight at camera, no elbow bend. Nose, feet and entire body facing right.",
+    "path": "보관함/마법사/에다/제작/model/dc464229ca51-v1.png"
+  },
+  {
+    "character": "마법사/에다",
+    "group": "model",
+    "slot": "얼굴 정면",
+    "key": "e4",
+    "note": "대표 그림 기반 신규 자료",
+    "prompt": "Identity-preserve RPG modeling illustration. Reference is Eda, reproduce her as the very same adult woman with the exact same refined anime linework, proportions, face, violet eyes, loosely tied wavy near-black ponytail, diamond amethyst earrings, short ivory jacket with black piping and three horizontal gold tabs, high-neck black top, high-waisted wide ankle trousers, chunky black ankle boots with gold accents. One clean isolated study only on flat pure white. No lettering, no grid, no cropping. A very detailed single head study from top of hair to clavicles, straight-on front, neutral face.",
+    "path": "보관함/마법사/에다/제작/model/7ada57d42fd3-v1.png"
+  },
+  {
+    "character": "마법사/에다",
+    "group": "model",
+    "slot": "얼굴 측면",
+    "key": "e5",
+    "note": "대표 그림 기반 신규 자료",
+    "prompt": "Identity-preserve RPG modeling illustration. Reference is Eda, reproduce her as the very same adult woman with the exact same refined anime linework, proportions, face, violet eyes, loosely tied wavy near-black ponytail, diamond amethyst earrings, short ivory jacket with black piping and three horizontal gold tabs, high-neck black top, high-waisted wide ankle trousers, chunky black ankle boots with gold accents. One clean isolated study only on flat pure white. No lettering, no grid, no cropping. Single very detailed closeup of head from top of hair to clavicles, true side profile facing left, neutral face.",
+    "path": "보관함/마법사/에다/제작/model/60680c942616-v1.png"
+  },
+  {
+    "character": "마법사/에다",
+    "group": "model",
+    "slot": "복장 상세",
+    "key": "e6",
+    "note": "대표 그림 기반 신규 자료",
+    "prompt": "Identity-preserve RPG modeling illustration. Reference is Eda, reproduce her as the very same adult woman with the exact same refined anime linework, proportions, face, violet eyes, loosely tied wavy near-black ponytail, diamond amethyst earrings, short ivory jacket with black piping and three horizontal gold tabs, high-neck black top, high-waisted wide ankle trousers, chunky black ankle boots with gold accents. One clean isolated study only on flat pure white. No lettering, no grid, no cropping. Garment only, isolated cropped ivory jacket as worn on invisible mannequin. Front. No person or other objects, show seams and gold toggles.",
+    "path": "보관함/마법사/에다/제작/model/529670f9e38f-v1.png"
+  },
+  {
+    "character": "마법사/에다",
+    "group": "model",
+    "slot": "장신구 상세",
+    "key": "e7",
+    "note": "대표 그림 기반 신규 자료",
+    "prompt": "Identity-preserve RPG modeling illustration. Reference is Eda, reproduce her as the very same adult woman with the exact same refined anime linework, proportions, face, violet eyes, loosely tied wavy near-black ponytail, diamond amethyst earrings, short ivory jacket with black piping and three horizontal gold tabs, high-neck black top, high-waisted wide ankle trousers, chunky black ankle boots with gold accents. One clean isolated study only on flat pure white. No lettering, no grid, no cropping. Only her single diamond shaped amethyst gold earring, isolated enlarged jewelry concept, no human.",
+    "path": "보관함/마법사/에다/제작/model/5ad980e4281f-v1.png"
+  },
+  {
+    "character": "마법사/에다",
+    "group": "gear",
+    "slot": "금색 반지",
+    "key": "e8",
+    "note": "대표 그림 기반 신규 자료",
+    "prompt": "Identity-preserve RPG modeling illustration. Reference is Eda, reproduce her as the very same adult woman with the exact same refined anime linework, proportions, face, violet eyes, loosely tied wavy near-black ponytail, diamond amethyst earrings, short ivory jacket with black piping and three horizontal gold tabs, high-neck black top, high-waisted wide ankle trousers, chunky black ankle boots with gold accents. One clean isolated study only on flat pure white. No lettering, no grid, no cropping. Only her small gold magic finger ring isolated enlarged, simple gold band with fine edging. No people, no hands.",
+    "path": "보관함/마법사/에다/제작/gear/2a19473930b5-v1.png"
+  },
+  {
+    "character": "마법사/에다",
+    "group": "gear",
+    "slot": "중력 구체",
+    "key": "e9",
+    "note": "대표 그림 기반 신규 자료",
+    "prompt": "Identity-preserve RPG modeling illustration. Reference is Eda, reproduce her as the very same adult woman with the exact same refined anime linework, proportions, face, violet eyes, loosely tied wavy near-black ponytail, diamond amethyst earrings, short ivory jacket with black piping and three horizontal gold tabs, high-neck black top, high-waisted wide ankle trousers, chunky black ankle boots with gold accents. One clean isolated study only on flat pure white. No lettering, no grid, no cropping. Only her floating dark purple miniature planet with thin luminous violet orbit, isolated enlarged. No people or hands.",
+    "path": "보관함/마법사/에다/제작/gear/6baaf1f2ddbb-v1.png"
+  }
+]

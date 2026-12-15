@@ -1,0 +1,1929 @@
+{
+  "title": "세 번째 매듭",
+  "series": "ep01",
+  "planned": 50,
+  "ready": 50,
+  "remaining": 0,
+  "pending": [],
+  "sha256": {
+    "s01.png": "9e0a6360f28a6e42ce38dc277f5189cbead60bb8eff5207e258f3b29a2c32e3e",
+    "s02.png": "22ff2cbecb446b2e0746b3aa86af0ba16948d7d4c614d6e2ed163def77c8d4ed",
+    "s03.png": "661529ef2d4574ee657fcb008d7719187a3f2b33de8fe1f69677e4ff6409f57b",
+    "s04.png": "8e3d31d209525533855d691d7bf4b7359a48727b70ce4fcfe5016c668a8f4a2a",
+    "s05.png": "70fd361684726fc40e6fa4724b657c89f1c56a5a18ea2dcd1e19574588fbf480",
+    "s06.png": "40aecb16f9591cc15ae1e5b4c5d2b456d6ba168012e17af5d03a635232102367",
+    "s07.png": "fb6f453e4cbe61bcb01040ba1f992f1c03423c4e7edad36fd6f2ffa5aa1486ac",
+    "s08.png": "c3fc4ff835388b85fb21e3150bdc1282dc6859b69cadf845293da5cab986ae74",
+    "s09.png": "47ebbf77b481e463991af945f8d26faa2db98733b921a1954ff02f9c1ca2c857",
+    "s10.png": "e8d46e8c434d965f0a43160abe68aa703fd27a79f798d1a944d9b0e8f2ac8522",
+    "s11.png": "25112dd0696fee205bbfd0b2af61377e39b910878662d3b55d4fdebe0b2e7d29",
+    "s12.png": "6f7a8eef1f6f50fecdce0e56494c448af40b4c31b28cf7d6b16aca46c4a1f523",
+    "s13.png": "945eb10b9162c6fb3ff8091265a65809ffed98dd2125dbe7fd109a95352146ce",
+    "s14.png": "5177d79dfa7f6ef31490087a43450787d674a91fd00aecc3ad87527e5af0dc6d",
+    "s15.png": "7792ba4e404877685e2afdc59b0d3ce57994c3ba97c147bc21d950b6aa38bd30",
+    "s16.png": "7ed240891670272ecff03fbf9b80695774d94637d1c78ca782f316b0756abedf",
+    "s17.png": "6dd4de71d0ced26c11b75fafc3e19d1b432acbb857643923a71bf0f26678469e",
+    "s18.png": "12c5e6cf0ee4589e058aea2aaedbc47a9280255b90e8844b312ec08e561aecd6",
+    "thumb.png": "5037ebefbcfa6b82045a9bf37c0c1a93689c0d8eb91b10c24ae69a6e78e86565"
+  },
+  "cuts": [
+    {
+      "id": "ep01-001",
+      "src": "s01.png",
+      "cast": [],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "돌아보면, 계단이 한 층씩 없어졌다.",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 24,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "Vertigo overhead. A jagged void opens in a very high outdoor public stairway. A small man in black is a speck on the last stone step over an ocean of moonlit fog, a yellow rail ends in nothing.",
+      "page": "ep01s01",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Vertigo overhead. A jagged void opens in a very high outdoor public stairway. A small man in black is a speck on the last stone step over an ocean of moonlit fog, a yellow rail ends in nothing.\nMIDDLE PANEL 2 ONLY: Tight on Sion's black combat boot hovering just beyond the edge, the loose black lace trailing into bottomless blue. Profile, clear silhouette.\nBOTTOM PANEL 3 ONLY: Close on Sion turning, pale strands whipping in the wind, one startled silver gray eye in focus looking DOWN behind him, amber stair lights.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-002",
+      "src": "s01.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "투둑",
+          "x": 28,
+          "y": 76,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 5,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        591
+      ],
+      "shot": "Tight on Sion's black combat boot hovering just beyond the edge, the loose black lace trailing into bottomless blue. Profile, clear silhouette.",
+      "page": "ep01s01",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Vertigo overhead. A jagged void opens in a very high outdoor public stairway. A small man in black is a speck on the last stone step over an ocean of moonlit fog, a yellow rail ends in nothing.\nMIDDLE PANEL 2 ONLY: Tight on Sion's black combat boot hovering just beyond the edge, the loose black lace trailing into bottomless blue. Profile, clear silhouette.\nBOTTOM PANEL 3 ONLY: Close on Sion turning, pale strands whipping in the wind, one startled silver gray eye in focus looking DOWN behind him, amber stair lights.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-003",
+      "src": "s01.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "…또 나만 남았네.",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 104,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ],
+      "shot": "Close on Sion turning, pale strands whipping in the wind, one startled silver gray eye in focus looking DOWN behind him, amber stair lights.",
+      "page": "ep01s01",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Vertigo overhead. A jagged void opens in a very high outdoor public stairway. A small man in black is a speck on the last stone step over an ocean of moonlit fog, a yellow rail ends in nothing.\nMIDDLE PANEL 2 ONLY: Tight on Sion's black combat boot hovering just beyond the edge, the loose black lace trailing into bottomless blue. Profile, clear silhouette.\nBOTTOM PANEL 3 ONLY: Close on Sion turning, pale strands whipping in the wind, one startled silver gray eye in focus looking DOWN behind him, amber stair lights.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-004",
+      "src": "s02.png",
+      "cast": [],
+      "location": "가락지 중앙역 · 북문",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "회력 413년 6월　·　이음시 북문, 해 질 무렵",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 51,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        586
+      ],
+      "shot": "High wide establishing panorama of dense railway hill town, late orange sunset before the incident. A steam train emerging from a huge round glass station onto an elevated stone arch, laundry lines.",
+      "page": "ep01s02",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: High wide establishing panorama of dense railway hill town, late orange sunset before the incident. A steam train emerging from a huge round glass station onto an elevated stone arch, laundry lines.\nMIDDLE PANEL 2 ONLY: A bustling outdoor dumpling stall with red hanging lamp at the bottom of the stone stairs, city workers queued, warm steam and a vendor woman in apron, profile of impatient Sion.\nBOTTOM PANEL 3 ONLY: From the vendor's POV: Sion looking mildly offended, holding up a round squat brushed aluminium lunch tin with two brass side clasps.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-005",
+      "src": "s02.png",
+      "cast": [],
+      "location": "가락지 중앙역 · 북문",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "오늘도 맨 먼저 올라왔더라, 시온아.",
+          "x": 24,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 13,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        590,
+        887,
+        589
+      ],
+      "shot": "A bustling outdoor dumpling stall with red hanging lamp at the bottom of the stone stairs, city workers queued, warm steam and a vendor woman in apron, profile of impatient Sion.",
+      "page": "ep01s02",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: High wide establishing panorama of dense railway hill town, late orange sunset before the incident. A steam train emerging from a huge round glass station onto an elevated stone arch, laundry lines.\nMIDDLE PANEL 2 ONLY: A bustling outdoor dumpling stall with red hanging lamp at the bottom of the stone stairs, city workers queued, warm steam and a vendor woman in apron, profile of impatient Sion.\nBOTTOM PANEL 3 ONLY: From the vendor's POV: Sion looking mildly offended, holding up a round squat brushed aluminium lunch tin with two brass side clasps.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-006",
+      "src": "s02.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "가락지 중앙역 · 북문",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "그럼 만두 하나 더 줘야지.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 25,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ],
+      "shot": "From the vendor's POV: Sion looking mildly offended, holding up a round squat brushed aluminium lunch tin with two brass side clasps.",
+      "page": "ep01s02",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: High wide establishing panorama of dense railway hill town, late orange sunset before the incident. A steam train emerging from a huge round glass station onto an elevated stone arch, laundry lines.\nMIDDLE PANEL 2 ONLY: A bustling outdoor dumpling stall with red hanging lamp at the bottom of the stone stairs, city workers queued, warm steam and a vendor woman in apron, profile of impatient Sion.\nBOTTOM PANEL 3 ONLY: From the vendor's POV: Sion looking mildly offended, holding up a round squat brushed aluminium lunch tin with two brass side clasps.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-007",
+      "src": "s03.png",
+      "cast": [],
+      "location": "북문 만둣집",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "톡",
+          "x": 83,
+          "y": 29,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 8,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        589
+      ],
+      "shot": "Specular warm close-up of a pair of chopsticks putting a plump steaming meat dumpling among the others in a silver round lunch pail.",
+      "page": "ep01s03",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Specular warm close-up of a pair of chopsticks putting a plump steaming meat dumpling among the others in a silver round lunch pail.\nMIDDLE PANEL 2 ONLY: Older woman dumpling cook in brown apron leans across stall, teasing smile and eyes narrowed, warm backlight.\nBOTTOM PANEL 3 ONLY: Black techwear Sion stifles a yawn glancing back over his shoulder, a tired cleaning woman wearing teal work uniform pushes a small two wheeled brass cleaning cart past in the distance.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-008",
+      "src": "s03.png",
+      "cast": [],
+      "location": "북문 만둣집",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "일등이 왜 늘 꼴찌 무리랑 내려와?",
+          "x": 22,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 22,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        587
+      ],
+      "shot": "Older woman dumpling cook in brown apron leans across stall, teasing smile and eyes narrowed, warm backlight.",
+      "page": "ep01s03",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Specular warm close-up of a pair of chopsticks putting a plump steaming meat dumpling among the others in a silver round lunch pail.\nMIDDLE PANEL 2 ONLY: Older woman dumpling cook in brown apron leans across stall, teasing smile and eyes narrowed, warm backlight.\nBOTTOM PANEL 3 ONLY: Black techwear Sion stifles a yawn glancing back over his shoulder, a tired cleaning woman wearing teal work uniform pushes a small two wheeled brass cleaning cart past in the distance.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-009",
+      "src": "s03.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 만둣집",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "길이 하나잖아.",
+          "x": 63,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 62,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1182,
+        887,
+        592
+      ],
+      "shot": "Black techwear Sion stifles a yawn glancing back over his shoulder, a tired cleaning woman wearing teal work uniform pushes a small two wheeled brass cleaning cart past in the distance.",
+      "page": "ep01s03",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Specular warm close-up of a pair of chopsticks putting a plump steaming meat dumpling among the others in a silver round lunch pail.\nMIDDLE PANEL 2 ONLY: Older woman dumpling cook in brown apron leans across stall, teasing smile and eyes narrowed, warm backlight.\nBOTTOM PANEL 3 ONLY: Black techwear Sion stifles a yawn glancing back over his shoulder, a tired cleaning woman wearing teal work uniform pushes a small two wheeled brass cleaning cart past in the distance.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-010",
+      "src": "s04.png",
+      "cast": [],
+      "location": "가락지 중앙역 · 서관",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "덜컹",
+          "x": 17,
+          "y": 25,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 12,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "Late-afternoon commuter boots walking away among long diagonal shadows on concourse tiles. One small brass wheel of a cleaning cart in the back caught in a crack, a few wet broom twigs.",
+      "page": "ep01s04",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Late-afternoon commuter boots walking away among long diagonal shadows on concourse tiles. One small brass wheel of a cleaning cart in the back caught in a crack, a few wet broom twigs.\nMIDDLE PANEL 2 ONLY: Tight low over Sion's shoulder, he crouches and tugs one bow loop of his black bootlace, deliberately undoing a knot below a slant of light.\nBOTTOM PANEL 3 ONLY: From across the station, Kir the adult drummer alone in the crowd, looking towards us with a raised eyebrow and half-smile, drum slung low, commuters streak past in motion blur.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-011",
+      "src": "s04.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "가락지 중앙역 · 서관",
+      "technique": "",
+      "lines": [
+        {
+          "type": "thought",
+          "speaker": "731c03e16e2c",
+          "text": "한 번.",
+          "x": 21,
+          "y": 18,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 30,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        588
+      ],
+      "shot": "Tight low over Sion's shoulder, he crouches and tugs one bow loop of his black bootlace, deliberately undoing a knot below a slant of light.",
+      "page": "ep01s04",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Late-afternoon commuter boots walking away among long diagonal shadows on concourse tiles. One small brass wheel of a cleaning cart in the back caught in a crack, a few wet broom twigs.\nMIDDLE PANEL 2 ONLY: Tight low over Sion's shoulder, he crouches and tugs one bow loop of his black bootlace, deliberately undoing a knot below a slant of light.\nBOTTOM PANEL 3 ONLY: From across the station, Kir the adult drummer alone in the crowd, looking towards us with a raised eyebrow and half-smile, drum slung low, commuters streak past in motion blur.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-012",
+      "src": "s04.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "가락지 중앙역 · 서관",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "늦발. 또 풀렸나?",
+          "x": 76,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 38,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ],
+      "shot": "From across the station, Kir the adult drummer alone in the crowd, looking towards us with a raised eyebrow and half-smile, drum slung low, commuters streak past in motion blur.",
+      "page": "ep01s04",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Late-afternoon commuter boots walking away among long diagonal shadows on concourse tiles. One small brass wheel of a cleaning cart in the back caught in a crack, a few wet broom twigs.\nMIDDLE PANEL 2 ONLY: Tight low over Sion's shoulder, he crouches and tugs one bow loop of his black bootlace, deliberately undoing a knot below a slant of light.\nBOTTOM PANEL 3 ONLY: From across the station, Kir the adult drummer alone in the crowd, looking towards us with a raised eyebrow and half-smile, drum slung low, commuters streak past in motion blur.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-013",
+      "src": "s05.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "서관 · 지난해",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "회력 412년 겨울　·　처음 만난 날",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "행진 끝났는데 북은 왜 쳐?",
+          "x": 68,
+          "y": 85,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 28,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        587
+      ],
+      "shot": "Soft sepia flashback with snow outside. Station hall emptied after parade, Sion yawning with tired pointed eyes, surprised to hear one last beat. Kir at far end of perspective.",
+      "page": "ep01s05",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Soft sepia flashback with snow outside. Station hall emptied after parade, Sion yawning with tired pointed eyes, surprised to hear one last beat. Kir at far end of perspective.\nMIDDLE PANEL 2 ONLY: A close cultural gesture, Kir's brown hand offering a single soft drum mallet to Sion's pale hand, empty hall soft sun.\nBOTTOM PANEL 3 ONLY: Two-shot of Sion tapping a clumsy beat on Kir's waist drum while Kir breaks into laughter, behind them a uniformed teal cleaner with a small wheeled cart finally rounds a corner in the distance.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-014",
+      "src": "s05.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "서관 · 지난해",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "끝내고 싶으면 자네가 쳐 보게.",
+          "x": 70,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 14,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        587
+      ],
+      "shot": "A close cultural gesture, Kir's brown hand offering a single soft drum mallet to Sion's pale hand, empty hall soft sun.",
+      "page": "ep01s05",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Soft sepia flashback with snow outside. Station hall emptied after parade, Sion yawning with tired pointed eyes, surprised to hear one last beat. Kir at far end of perspective.\nMIDDLE PANEL 2 ONLY: A close cultural gesture, Kir's brown hand offering a single soft drum mallet to Sion's pale hand, empty hall soft sun.\nBOTTOM PANEL 3 ONLY: Two-shot of Sion tapping a clumsy beat on Kir's waist drum while Kir breaks into laughter, behind them a uniformed teal cleaner with a small wheeled cart finally rounds a corner in the distance.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-015",
+      "src": "s05.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "서관 · 지난해",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "통, 토독",
+          "x": 73,
+          "y": 24,
+          "align": "center",
+          "size": 1.55
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "아. 이제 다 왔구나.",
+          "x": 27,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 90,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1184,
+        887,
+        590
+      ],
+      "shot": "Two-shot of Sion tapping a clumsy beat on Kir's waist drum while Kir breaks into laughter, behind them a uniformed teal cleaner with a small wheeled cart finally rounds a corner in the distance.",
+      "page": "ep01s05",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Soft sepia flashback with snow outside. Station hall emptied after parade, Sion yawning with tired pointed eyes, surprised to hear one last beat. Kir at far end of perspective.\nMIDDLE PANEL 2 ONLY: A close cultural gesture, Kir's brown hand offering a single soft drum mallet to Sion's pale hand, empty hall soft sun.\nBOTTOM PANEL 3 ONLY: Two-shot of Sion tapping a clumsy beat on Kir's waist drum while Kir breaks into laughter, behind them a uniformed teal cleaner with a small wheeled cart finally rounds a corner in the distance.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-016",
+      "src": "s06.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 옥상길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "다시, 북문",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "느린북. 오늘은 진짜 먼저 가.",
+          "x": 67,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 16,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        662
+      ],
+      "shot": "Present, sunset turning blue. Sion straightens at the station opening, bored catlike expression to Kir in foreground shoulder, his silver tin tucked in a black fabric sling at hip.",
+      "page": "ep01s06",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Present, sunset turning blue. Sion straightens at the station opening, bored catlike expression to Kir in foreground shoulder, his silver tin tucked in a black fabric sling at hip.\nMIDDLE PANEL 2 ONLY: Long distance looking down from the tiled roof. In front of teal awnings the teal-uniformed cleaner pushes her tiny brass janitor cart onto a tall stone stair ramp, streams of commuters well ahead.\nBOTTOM PANEL 3 ONLY: Three quarters back Kir looking the same way with his hand cupped by his ear, his red sleeveless vest with gold edging in the wind. Setting sun sinks.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-017",
+      "src": "s06.png",
+      "cast": [],
+      "location": "북문 옥상길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "저기요! 북문까지 같이 가실 분!",
+          "x": 66,
+          "y": 22,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 20,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        665,
+        887,
+        550
+      ],
+      "shot": "Long distance looking down from the tiled roof. In front of teal awnings the teal-uniformed cleaner pushes her tiny brass janitor cart onto a tall stone stair ramp, streams of commuters well ahead.",
+      "page": "ep01s06",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Present, sunset turning blue. Sion straightens at the station opening, bored catlike expression to Kir in foreground shoulder, his silver tin tucked in a black fabric sling at hip.\nMIDDLE PANEL 2 ONLY: Long distance looking down from the tiled roof. In front of teal awnings the teal-uniformed cleaner pushes her tiny brass janitor cart onto a tall stone stair ramp, streams of commuters well ahead.\nBOTTOM PANEL 3 ONLY: Three quarters back Kir looking the same way with his hand cupped by his ear, his red sleeveless vest with gold edging in the wind. Setting sun sinks.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-018",
+      "src": "s06.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "북문 옥상길",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "저쪽에선 의견이 다르군.",
+          "x": 25,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 34,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1220,
+        887,
+        554
+      ],
+      "shot": "Three quarters back Kir looking the same way with his hand cupped by his ear, his red sleeveless vest with gold edging in the wind. Setting sun sinks.",
+      "page": "ep01s06",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Present, sunset turning blue. Sion straightens at the station opening, bored catlike expression to Kir in foreground shoulder, his silver tin tucked in a black fabric sling at hip.\nMIDDLE PANEL 2 ONLY: Long distance looking down from the tiled roof. In front of teal awnings the teal-uniformed cleaner pushes her tiny brass janitor cart onto a tall stone stair ramp, streams of commuters well ahead.\nBOTTOM PANEL 3 ONLY: Three quarters back Kir looking the same way with his hand cupped by his ear, his red sleeveless vest with gold edging in the wind. Setting sun sinks.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-019",
+      "src": "s07.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 첫 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "아, 귀찮아. 딱 한 층이다.",
+          "x": 63,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 32,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        586
+      ],
+      "shot": "Street-level perspective down the stair ramp toward Sion walking backwards beside the middle-aged cleaning woman and her small cart. She grimaces with effort under the rising lamps.",
+      "page": "ep01s07",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Street-level perspective down the stair ramp toward Sion walking backwards beside the middle-aged cleaning woman and her small cart. She grimaces with effort under the rising lamps.\nMIDDLE PANEL 2 ONLY: Insert close on a black loose bootlace loop among wet golden-lit stair stones. Small reflection of Sion kneeling, a cart rolling past in foreground.\nBOTTOM PANEL 3 ONLY: Looking up at a softly grinning Sion in a halo of amber steam. Gentle evening breeze and the amber glow of the food stall behind him.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-020",
+      "src": "s07.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 첫 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "thought",
+          "speaker": "731c03e16e2c",
+          "text": "두 번.",
+          "x": 69,
+          "y": 78,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 12,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        587
+      ],
+      "shot": "Insert close on a black loose bootlace loop among wet golden-lit stair stones. Small reflection of Sion kneeling, a cart rolling past in foreground.",
+      "page": "ep01s07",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Street-level perspective down the stair ramp toward Sion walking backwards beside the middle-aged cleaning woman and her small cart. She grimaces with effort under the rising lamps.\nMIDDLE PANEL 2 ONLY: Insert close on a black loose bootlace loop among wet golden-lit stair stones. Small reflection of Sion kneeling, a cart rolling past in foreground.\nBOTTOM PANEL 3 ONLY: Looking up at a softly grinning Sion in a halo of amber steam. Gentle evening breeze and the amber glow of the food stall behind him.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-021",
+      "src": "s07.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 첫 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "만두 식어요, 총각.",
+          "x": 75,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "고기만두면 두 층.",
+          "x": 22,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 65,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1185,
+        887,
+        589
+      ],
+      "shot": "Looking up at a softly grinning Sion in a halo of amber steam. Gentle evening breeze and the amber glow of the food stall behind him.",
+      "page": "ep01s07",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Street-level perspective down the stair ramp toward Sion walking backwards beside the middle-aged cleaning woman and her small cart. She grimaces with effort under the rising lamps.\nMIDDLE PANEL 2 ONLY: Insert close on a black loose bootlace loop among wet golden-lit stair stones. Small reflection of Sion kneeling, a cart rolling past in foreground.\nBOTTOM PANEL 3 ONLY: Looking up at a softly grinning Sion in a halo of amber steam. Gentle evening breeze and the amber glow of the food stall behind him.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-022",
+      "src": "s08.png",
+      "cast": [],
+      "location": "북문 계단 · 옥상 건널목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "땡　땡",
+          "x": 19,
+          "y": 66,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 4,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "Dusk. An amber emergency bell shakes in silhouette under a teal awning above the roof crossing. Clouds of black, ravenlike paper creatures with needle white eyes erupt from a dark transit arch, train tickets in their beaks.",
+      "page": "ep01s08",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Dusk. An amber emergency bell shakes in silhouette under a teal awning above the roof crossing. Clouds of black, ravenlike paper creatures with needle white eyes erupt from a dark transit arch, train tickets in their beaks.\nMIDDLE PANEL 2 ONLY: Over the shoulder of the startled cleaning woman in teal and her cart. The upper landing in front of her peels away into geometric black flurries. Far-side yellow rail stranded above mist.\nBOTTOM PANEL 3 ONLY: Kir in red at the foot of the stair takes in the frightened crowd, Sion a spear of black and white running past him toward camera, eyes narrowed sharply.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-023",
+      "src": "s08.png",
+      "cast": [],
+      "location": "북문 계단 · 옥상 건널목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "내 환승표…!",
+          "x": 21,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 8,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        588
+      ],
+      "shot": "Over the shoulder of the startled cleaning woman in teal and her cart. The upper landing in front of her peels away into geometric black flurries. Far-side yellow rail stranded above mist.",
+      "page": "ep01s08",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Dusk. An amber emergency bell shakes in silhouette under a teal awning above the roof crossing. Clouds of black, ravenlike paper creatures with needle white eyes erupt from a dark transit arch, train tickets in their beaks.\nMIDDLE PANEL 2 ONLY: Over the shoulder of the startled cleaning woman in teal and her cart. The upper landing in front of her peels away into geometric black flurries. Far-side yellow rail stranded above mist.\nBOTTOM PANEL 3 ONLY: Kir in red at the foot of the stair takes in the frightened crowd, Sion a spear of black and white running past him toward camera, eyes narrowed sharply.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-024",
+      "src": "s08.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 옥상 건널목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "개찰새다!",
+          "x": 23,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "수레 좀 맡아.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 18,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ],
+      "shot": "Kir in red at the foot of the stair takes in the frightened crowd, Sion a spear of black and white running past him toward camera, eyes narrowed sharply.",
+      "page": "ep01s08",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Dusk. An amber emergency bell shakes in silhouette under a teal awning above the roof crossing. Clouds of black, ravenlike paper creatures with needle white eyes erupt from a dark transit arch, train tickets in their beaks.\nMIDDLE PANEL 2 ONLY: Over the shoulder of the startled cleaning woman in teal and her cart. The upper landing in front of her peels away into geometric black flurries. Far-side yellow rail stranded above mist.\nBOTTOM PANEL 3 ONLY: Kir in red at the foot of the stair takes in the frightened crowd, Sion a spear of black and white running past him toward camera, eyes narrowed sharply.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-025",
+      "src": "s09.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "백야의 검객 · 평타 연출안",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "비켜, 졸려.",
+          "x": 20,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 7,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        587
+      ],
+      "shot": "Extreme close-up of Sion’s focused gray eye and black cheek markings with paper bird reflected in iris. Tiny white pinpoint, ink black lashes.",
+      "page": "ep01s09",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Extreme close-up of Sion’s focused gray eye and black cheek markings with paper bird reflected in iris. Tiny white pinpoint, ink black lashes.\nMIDDLE PANEL 2 ONLY: Dynamic side view of Sion in a high-speed first burst of ivory afterlight, one curved streak surrounds a group of winged black ticket creatures. Strong silhouette, clear anatomy, no gore.\nBOTTOM PANEL 3 ONLY: Shallow horizontal second beat, smaller delicate silver crescent at ankle level, the tiny black paper fragments and white footfalls of the same runner skimming the flagstones. Only boots and the light, no torso.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-026",
+      "src": "s09.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "백야의 검객 · 평타 연출안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "촤악",
+          "x": 19,
+          "y": 20,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 2,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        591,
+        887,
+        589
+      ],
+      "shot": "Dynamic side view of Sion in a high-speed first burst of ivory afterlight, one curved streak surrounds a group of winged black ticket creatures. Strong silhouette, clear anatomy, no gore.",
+      "page": "ep01s09",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Extreme close-up of Sion’s focused gray eye and black cheek markings with paper bird reflected in iris. Tiny white pinpoint, ink black lashes.\nMIDDLE PANEL 2 ONLY: Dynamic side view of Sion in a high-speed first burst of ivory afterlight, one curved streak surrounds a group of winged black ticket creatures. Strong silhouette, clear anatomy, no gore.\nBOTTOM PANEL 3 ONLY: Shallow horizontal second beat, smaller delicate silver crescent at ankle level, the tiny black paper fragments and white footfalls of the same runner skimming the flagstones. Only boots and the light, no torso.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-027",
+      "src": "s09.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "백야의 검객 · 평타 연출안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "틱",
+          "x": 83,
+          "y": 32,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 1,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ],
+      "shot": "Shallow horizontal second beat, smaller delicate silver crescent at ankle level, the tiny black paper fragments and white footfalls of the same runner skimming the flagstones. Only boots and the light, no torso.",
+      "page": "ep01s09",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Extreme close-up of Sion’s focused gray eye and black cheek markings with paper bird reflected in iris. Tiny white pinpoint, ink black lashes.\nMIDDLE PANEL 2 ONLY: Dynamic side view of Sion in a high-speed first burst of ivory afterlight, one curved streak surrounds a group of winged black ticket creatures. Strong silhouette, clear anatomy, no gore.\nBOTTOM PANEL 3 ONLY: Shallow horizontal second beat, smaller delicate silver crescent at ankle level, the tiny black paper fragments and white footfalls of the same runner skimming the flagstones. Only boots and the light, no torso.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-028",
+      "src": "s10.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "백야의 검객 · 평타 3타 연출안",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "콰아아앙",
+          "x": 74,
+          "y": 81,
+          "align": "center",
+          "size": 2.1
+        }
+      ],
+      "gap": 81,
+      "w": 941,
+      "h": 1672,
+      "shot": "A SINGLE breathtaking vertical full splash climactic THIRD beat. Sion caught midair in a sweeping graceful twist in front of an enormous rising white crescent like a breaking wave of light curving up from his feet. Black coat billows, single intact silhouette, cleanly proportioned hands and two legs in a dynamic athletic jump. A shattering mass of ravenlike paper spirits above scatters into a rain of luminous ticket scraps. Dwarfed distant city below, a diagonal gold railway and street lamps in cyan mist. Impact is vastly larger than a normal human, deep black pools and elegant negative space. No duplicates or text.",
+      "page": "ep01s10",
+      "prompt": "One single FULL BLEED TALL portrait 9:16 illustration. NO panel divisions. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nA SINGLE breathtaking vertical full splash climactic THIRD beat. Sion caught midair in a sweeping graceful twist in front of an enormous rising white crescent like a breaking wave of light curving up from his feet. Black coat billows, single intact silhouette, cleanly proportioned hands and two legs in a dynamic athletic jump. A shattering mass of ravenlike paper spirits above scatters into a rain of luminous ticket scraps. Dwarfed distant city below, a diagonal gold railway and street lamps in cyan mist. Impact is vastly larger than a normal human, deep black pools and elegant negative space. No duplicates or text.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-029",
+      "src": "s11.png",
+      "cast": [],
+      "location": "북문 옥상 건널목",
+      "technique": "",
+      "lines": [],
+      "gap": 58,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        472
+      ],
+      "shot": "Silence, lone warm punched ticket drifting in a starry field of dark wet roof tiles, one corner torn, glow spreading outward without letters.",
+      "page": "ep01s11",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Silence, lone warm punched ticket drifting in a starry field of dark wet roof tiles, one corner torn, glow spreading outward without letters.\nMIDDLE PANEL 2 ONLY: Kir below in red helps the woman in a teal cleaning coat to steady her small cart. Both look up, amber lamp ring light on their faces.\nBOTTOM PANEL 3 ONLY: Sion has landed on one knee on stone, glancing askance at his leg. White bangs stuck to his sweating cheek. Small intact brushed silver round lunch container on black sling.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-030",
+      "src": "s11.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "살았다… 총각, 다리 괜찮아요?",
+          "x": 71,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 24,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        476,
+        887,
+        643
+      ],
+      "shot": "Kir below in red helps the woman in a teal cleaning coat to steady her small cart. Both look up, amber lamp ring light on their faces.",
+      "page": "ep01s11",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Silence, lone warm punched ticket drifting in a starry field of dark wet roof tiles, one corner torn, glow spreading outward without letters.\nMIDDLE PANEL 2 ONLY: Kir below in red helps the woman in a teal cleaning coat to steady her small cart. Both look up, amber lamp ring light on their faces.\nBOTTOM PANEL 3 ONLY: Sion has landed on one knee on stone, glancing askance at his leg. White bangs stuck to his sweating cheek. Small intact brushed silver round lunch container on black sling.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-031",
+      "src": "s11.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 옥상 건널목",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "오늘도 일등인데, 뭐.",
+          "x": 29,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 44,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1123,
+        887,
+        651
+      ],
+      "shot": "Sion has landed on one knee on stone, glancing askance at his leg. White bangs stuck to his sweating cheek. Small intact brushed silver round lunch container on black sling.",
+      "page": "ep01s11",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Silence, lone warm punched ticket drifting in a starry field of dark wet roof tiles, one corner torn, glow spreading outward without letters.\nMIDDLE PANEL 2 ONLY: Kir below in red helps the woman in a teal cleaning coat to steady her small cart. Both look up, amber lamp ring light on their faces.\nBOTTOM PANEL 3 ONLY: Sion has landed on one knee on stone, glancing askance at his leg. White bangs stuck to his sweating cheek. Small intact brushed silver round lunch container on black sling.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-032",
+      "src": "s12.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "귀찮아, 먼저 가.",
+          "x": 26,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 18,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "Deep night. Rear view from beside Sion, looking up the stairs as the teal-clad cleaner and her trolley turn onto the landing at last with commuters and lanterns.",
+      "page": "ep01s12",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Deep night. Rear view from beside Sion, looking up the stairs as the teal-clad cleaner and her trolley turn onto the landing at last with commuters and lanterns.\nMIDDLE PANEL 2 ONLY: Extreme close on his pale fingers deliberately pulling free the knotted bow on his black hiking boot. Fine lace detail, wet stone, silver buckle.\nBOTTOM PANEL 3 ONLY: Match to opening. Wide shot from underneath Sion seated on the last stone stair with black boots unable to move, no one else. The void of demolished stairway trailing away into mist and a yellow rail cut short.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-033",
+      "src": "s12.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "thought",
+          "speaker": "731c03e16e2c",
+          "text": "세 번.",
+          "x": 74,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 25,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        590,
+        887,
+        591
+      ],
+      "shot": "Extreme close on his pale fingers deliberately pulling free the knotted bow on his black hiking boot. Fine lace detail, wet stone, silver buckle.",
+      "page": "ep01s12",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Deep night. Rear view from beside Sion, looking up the stairs as the teal-clad cleaner and her trolley turn onto the landing at last with commuters and lanterns.\nMIDDLE PANEL 2 ONLY: Extreme close on his pale fingers deliberately pulling free the knotted bow on his black hiking boot. Fine lace detail, wet stone, silver buckle.\nBOTTOM PANEL 3 ONLY: Match to opening. Wide shot from underneath Sion seated on the last stone stair with black boots unable to move, no one else. The void of demolished stairway trailing away into mist and a yellow rail cut short.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-034",
+      "src": "s12.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "그런데 이번엔, 묶고 나서도 일어날 수가 없었다.",
+          "x": 50,
+          "y": 101,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 92,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ],
+      "shot": "Match to opening. Wide shot from underneath Sion seated on the last stone stair with black boots unable to move, no one else. The void of demolished stairway trailing away into mist and a yellow rail cut short.",
+      "page": "ep01s12",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Deep night. Rear view from beside Sion, looking up the stairs as the teal-clad cleaner and her trolley turn onto the landing at last with commuters and lanterns.\nMIDDLE PANEL 2 ONLY: Extreme close on his pale fingers deliberately pulling free the knotted bow on his black hiking boot. Fine lace detail, wet stone, silver buckle.\nBOTTOM PANEL 3 ONLY: Match to opening. Wide shot from underneath Sion seated on the last stone stair with black boots unable to move, no one else. The void of demolished stairway trailing away into mist and a yellow rail cut short.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-035",
+      "src": "s13.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "둥",
+          "x": 44,
+          "y": 24,
+          "align": "center",
+          "size": 1.72
+        }
+      ],
+      "gap": 6,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        588
+      ],
+      "shot": "Ground-level reveal. A brown sandalled foot and the hem of a red garment come to a standstill just below the landing in front of Sion's black boots, two distinct pairs of feet.",
+      "page": "ep01s13",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Ground-level reveal. A brown sandalled foot and the hem of a red garment come to a standstill just below the landing in front of Sion's black boots, two distinct pairs of feet.\nMIDDLE PANEL 2 ONLY: Kir seen from below against bright train windows in evening fog, dark brown face very calm. His soft drum mallet is still against the drum skin.\nBOTTOM PANEL 3 ONLY: Sion's seated tired POV reversed looking up, eyes shadowed under his hair. The high collar hides his mouth, an unconvincing smirk.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-036",
+      "src": "s13.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "다 왔군.",
+          "x": 78,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 28,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        592,
+        887,
+        589
+      ],
+      "shot": "Kir seen from below against bright train windows in evening fog, dark brown face very calm. His soft drum mallet is still against the drum skin.",
+      "page": "ep01s13",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Ground-level reveal. A brown sandalled foot and the hem of a red garment come to a standstill just below the landing in front of Sion's black boots, two distinct pairs of feet.\nMIDDLE PANEL 2 ONLY: Kir seen from below against bright train windows in evening fog, dark brown face very calm. His soft drum mallet is still against the drum skin.\nBOTTOM PANEL 3 ONLY: Sion's seated tired POV reversed looking up, eyes shadowed under his hair. The high collar hides his mouth, an unconvincing smirk.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-037",
+      "src": "s13.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 마지막 층",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "또 왔어? 뒤에 사람 없는데.",
+          "x": 24,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 30,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1185,
+        887,
+        589
+      ],
+      "shot": "Sion's seated tired POV reversed looking up, eyes shadowed under his hair. The high collar hides his mouth, an unconvincing smirk.",
+      "page": "ep01s13",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Ground-level reveal. A brown sandalled foot and the hem of a red garment come to a standstill just below the landing in front of Sion's black boots, two distinct pairs of feet.\nMIDDLE PANEL 2 ONLY: Kir seen from below against bright train windows in evening fog, dark brown face very calm. His soft drum mallet is still against the drum skin.\nBOTTOM PANEL 3 ONLY: Sion's seated tired POV reversed looking up, eyes shadowed under his hair. The high collar hides his mouth, an unconvincing smirk.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-038",
+      "src": "s14.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 노란 난간",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "내 뒤엔 하나 있는데.",
+          "x": 72,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 31,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        630
+      ],
+      "shot": "Kir sits one step below Sion and points sidelong very gently toward Sion. View over silver hair on left into Kir's warm eyes.",
+      "page": "ep01s14",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Kir sits one step below Sion and points sidelong very gently toward Sion. View over silver hair on left into Kir's warm eyes.\nMIDDLE PANEL 2 ONLY: Sion looks across the vast empty receding wet stone staircase with its yellow handrail, hand on knee, no workers, fog lit by a passing train.\nBOTTOM PANEL 3 ONLY: Extreme close on the ink mark just below Sion's gray eye. One drop of sweat catches the light like a falling star, hearing an old memory.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-039",
+      "src": "s14.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 노란 난간",
+      "technique": "",
+      "lines": [],
+      "gap": 66,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        634,
+        887,
+        643
+      ],
+      "shot": "Sion looks across the vast empty receding wet stone staircase with its yellow handrail, hand on knee, no workers, fog lit by a passing train.",
+      "page": "ep01s14",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Kir sits one step below Sion and points sidelong very gently toward Sion. View over silver hair on left into Kir's warm eyes.\nMIDDLE PANEL 2 ONLY: Sion looks across the vast empty receding wet stone staircase with its yellow handrail, hand on knee, no workers, fog lit by a passing train.\nBOTTOM PANEL 3 ONLY: Extreme close on the ink mark just below Sion's gray eye. One drop of sweat catches the light like a falling star, hearing an old memory.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-040",
+      "src": "s14.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 노란 난간",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "이 점 하나가 한 층이었는데.",
+          "x": 35,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 74,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1281,
+        887,
+        493
+      ],
+      "shot": "Extreme close on the ink mark just below Sion's gray eye. One drop of sweat catches the light like a falling star, hearing an old memory.",
+      "page": "ep01s14",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Kir sits one step below Sion and points sidelong very gently toward Sion. View over silver hair on left into Kir's warm eyes.\nMIDDLE PANEL 2 ONLY: Sion looks across the vast empty receding wet stone staircase with its yellow handrail, hand on knee, no workers, fog lit by a passing train.\nBOTTOM PANEL 3 ONLY: Extreme close on the ink mark just below Sion's gray eye. One drop of sweat catches the light like a falling star, hearing an old memory.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-041",
+      "src": "s15.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "caption",
+          "speaker": "",
+          "text": "동생은 꼭 나보다 한 층 빨랐다.",
+          "x": 50,
+          "y": -1,
+          "align": "center",
+          "size": 0.92
+        }
+      ],
+      "gap": 40,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        626
+      ],
+      "shot": "Warm summer childhood memory at this same stair in bright watercolor sunlight, two small siblings fully dressed in simple shirts and overalls, little silver-haired Sion sits panting, younger sibling already up a flight looking back encouragingly.",
+      "page": "ep01s15",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Warm summer childhood memory at this same stair in bright watercolor sunlight, two small siblings fully dressed in simple shirts and overalls, little silver-haired Sion sits panting, younger sibling already up a flight looking back encouragingly.\nMIDDLE PANEL 2 ONLY: Tender close-up. Child Sion, small tousled white hair and gray eyes, looking cross-eyed as a smaller hand stipples a playful charcoal dot just below his eye. Golden backlight.\nBOTTOM PANEL 3 ONLY: Snap to now: tight view of grown-up Sion alone in his black jacket, same mark and eyes lowered, hands hiding his face just up to his nose, immersed in indigo shadows.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-042",
+      "src": "s15.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "자, 한 층 왔다! 형, 여기까지는 네 거야.",
+          "x": 75,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 53,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        628,
+        887,
+        553
+      ],
+      "shot": "Tender close-up. Child Sion, small tousled white hair and gray eyes, looking cross-eyed as a smaller hand stipples a playful charcoal dot just below his eye. Golden backlight.",
+      "page": "ep01s15",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Warm summer childhood memory at this same stair in bright watercolor sunlight, two small siblings fully dressed in simple shirts and overalls, little silver-haired Sion sits panting, younger sibling already up a flight looking back encouragingly.\nMIDDLE PANEL 2 ONLY: Tender close-up. Child Sion, small tousled white hair and gray eyes, looking cross-eyed as a smaller hand stipples a playful charcoal dot just below his eye. Golden backlight.\nBOTTOM PANEL 3 ONLY: Snap to now: tight view of grown-up Sion alone in his black jacket, same mark and eyes lowered, hands hiding his face just up to his nose, immersed in indigo shadows.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-043",
+      "src": "s15.png",
+      "cast": [
+        "731c03e16e2c"
+      ],
+      "location": "북문 계단 · 어린 시절",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "…진짜로 못 걷겠어.",
+          "x": 65,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 91,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1183,
+        887,
+        591
+      ],
+      "shot": "Snap to now: tight view of grown-up Sion alone in his black jacket, same mark and eyes lowered, hands hiding his face just up to his nose, immersed in indigo shadows.",
+      "page": "ep01s15",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back.\nTOP PANEL 1 ONLY: Warm summer childhood memory at this same stair in bright watercolor sunlight, two small siblings fully dressed in simple shirts and overalls, little silver-haired Sion sits panting, younger sibling already up a flight looking back encouragingly.\nMIDDLE PANEL 2 ONLY: Tender close-up. Child Sion, small tousled white hair and gray eyes, looking cross-eyed as a smaller hand stipples a playful charcoal dot just below his eye. Golden backlight.\nBOTTOM PANEL 3 ONLY: Snap to now: tight view of grown-up Sion alone in his black jacket, same mark and eyes lowered, hands hiding his face just up to his nose, immersed in indigo shadows.",
+      "refs": [
+        36
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-044",
+      "src": "s16.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 노란 난간",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "나 좀 기다려 줄래?",
+          "x": 57,
+          "y": 101,
+          "align": "center",
+          "size": 1.22
+        }
+      ],
+      "gap": 96,
+      "w": 941,
+      "h": 1672,
+      "shot": "Full dramatic vertical portrait from beside Kir's dark shoulder on lower left. High on the staircase an exhausted adult Sion sitting, white hair windblown, lifts his silver eyes and looks directly and vulnerably at Kir. One relaxed open hand palm up toward us on his knee, the other lets go of a little stamped brass queue token that falls through frame. His eyes just wet. Behind his silhouette the luminous windows of a passing train wash gold across a deep turquoise night. Quiet, ample breathing space, focus on face. Correct hands.",
+      "page": "ep01s16",
+      "prompt": "One single FULL BLEED TALL portrait 9:16 illustration. NO panel divisions. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nFull dramatic vertical portrait from beside Kir's dark shoulder on lower left. High on the staircase an exhausted adult Sion sitting, white hair windblown, lifts his silver eyes and looks directly and vulnerably at Kir. One relaxed open hand palm up toward us on his knee, the other lets go of a little stamped brass queue token that falls through frame. His eyes just wet. Behind his silhouette the luminous windows of a passing train wash gold across a deep turquoise night. Quiet, ample breathing space, focus on face. Correct hands.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-045",
+      "src": "s17.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 만두통",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "만두 몇 개 남았나?",
+          "x": 78,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 16,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        665
+      ],
+      "shot": "Tight close on smiling Kir looking sideways, amber earring glints. He is gently setting his drum on the flat step.",
+      "page": "ep01s17",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Tight close on smiling Kir looking sideways, amber earring glints. He is gently setting his drum on the flat step.\nMIDDLE PANEL 2 ONLY: Foreground improvised dinner, small round silver lunch pail with steamed dumplings perched on a red waist drum now used as a table, over their knees. Two men sitting side by side in distant rooftop lamplight.\nBOTTOM PANEL 3 ONLY: Funny two-shot from the side. Sion with cheeks full of dumpling hides a smile, Kir laughs with him and cradles a dumpling of his own. Black city behind them crossed by a thin warm gold light.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-046",
+      "src": "s17.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 만두통",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "…셋.",
+          "x": 26,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        },
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "기다리기엔 하나 모자라네.",
+          "x": 75,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 29,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        669,
+        887,
+        548
+      ],
+      "shot": "Foreground improvised dinner, small round silver lunch pail with steamed dumplings perched on a red waist drum now used as a table, over their knees. Two men sitting side by side in distant rooftop lamplight.",
+      "page": "ep01s17",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Tight close on smiling Kir looking sideways, amber earring glints. He is gently setting his drum on the flat step.\nMIDDLE PANEL 2 ONLY: Foreground improvised dinner, small round silver lunch pail with steamed dumplings perched on a red waist drum now used as a table, over their knees. Two men sitting side by side in distant rooftop lamplight.\nBOTTOM PANEL 3 ONLY: Funny two-shot from the side. Sion with cheeks full of dumpling hides a smile, Kir laughs with him and cradles a dumpling of his own. Black city behind them crossed by a thin warm gold light.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-047",
+      "src": "s17.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 계단 · 만두통",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "진짜 귀찮게 하네, 이 아저씨.",
+          "x": 24,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 58,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1221,
+        887,
+        553
+      ],
+      "shot": "Funny two-shot from the side. Sion with cheeks full of dumpling hides a smile, Kir laughs with him and cradles a dumpling of his own. Black city behind them crossed by a thin warm gold light.",
+      "page": "ep01s17",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Tight close on smiling Kir looking sideways, amber earring glints. He is gently setting his drum on the flat step.\nMIDDLE PANEL 2 ONLY: Foreground improvised dinner, small round silver lunch pail with steamed dumplings perched on a red waist drum now used as a table, over their knees. Two men sitting side by side in distant rooftop lamplight.\nBOTTOM PANEL 3 ONLY: Funny two-shot from the side. Sion with cheeks full of dumpling hides a smile, Kir laughs with him and cradles a dumpling of his own. Black city behind them crossed by a thin warm gold light.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    },
+    {
+      "id": "ep01-048",
+      "src": "s18.png",
+      "cast": [],
+      "location": "북문 옥상길 · 반대편",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "",
+          "text": "두 분! 이쪽에서 기다릴게요!",
+          "x": 63,
+          "y": -1,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 55,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        0,
+        887,
+        547
+      ],
+      "shot": "Large view of the moonlit missing steps suspended between gaps. Far across the mist a single upraised lamp of a janitor in teal. Warm light grows from BOTH ends of a missing stair in opposing streams and meets at the middle forming a new stone step.",
+      "page": "ep01s18",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Large view of the moonlit missing steps suspended between gaps. Far across the mist a single upraised lamp of a janitor in teal. Warm light grows from BOTH ends of a missing stair in opposing streams and meets at the middle forming a new stone step.\nMIDDLE PANEL 2 ONLY: From above, Kir and Sion sitting side by side among the glowing steps. Kir lifts both hands away from a drum being used for food. Tiny circles in the tea inside the tin lid react to a low sound.\nBOTTOM PANEL 3 ONLY: Extreme close on Kir's ear with gold hoop and brown eye snapping open in recognition. Across dark water reflected in his pupil is a distant magenta plum-shaped paper lamp.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 0,
+      "ready": true
+    },
+    {
+      "id": "ep01-049",
+      "src": "s18.png",
+      "cast": [
+        "731c03e16e2c",
+        "5ab2c62640d6"
+      ],
+      "location": "북문 옥상길 · 반대편",
+      "technique": "",
+      "lines": [
+        {
+          "type": "sfx",
+          "speaker": "",
+          "text": "두웅",
+          "x": 12,
+          "y": 80,
+          "align": "center",
+          "size": 1.72
+        },
+        {
+          "type": "speech",
+          "speaker": "731c03e16e2c",
+          "text": "너, 방금 안 쳤잖아.",
+          "x": 30,
+          "y": 101,
+          "align": "center",
+          "size": 1
+        }
+      ],
+      "gap": 15,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        550,
+        887,
+        674
+      ],
+      "shot": "From above, Kir and Sion sitting side by side among the glowing steps. Kir lifts both hands away from a drum being used for food. Tiny circles in the tea inside the tin lid react to a low sound.",
+      "page": "ep01s18",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Large view of the moonlit missing steps suspended between gaps. Far across the mist a single upraised lamp of a janitor in teal. Warm light grows from BOTH ends of a missing stair in opposing streams and meets at the middle forming a new stone step.\nMIDDLE PANEL 2 ONLY: From above, Kir and Sion sitting side by side among the glowing steps. Kir lifts both hands away from a drum being used for food. Tiny circles in the tea inside the tin lid react to a low sound.\nBOTTOM PANEL 3 ONLY: Extreme close on Kir's ear with gold hoop and brown eye snapping open in recognition. Across dark water reflected in his pupil is a distant magenta plum-shaped paper lamp.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 1,
+      "ready": true
+    },
+    {
+      "id": "ep01-050",
+      "src": "s18.png",
+      "cast": [
+        "5ab2c62640d6"
+      ],
+      "location": "북문 옥상길 · 반대편",
+      "technique": "",
+      "lines": [
+        {
+          "type": "speech",
+          "speaker": "5ab2c62640d6",
+          "text": "…이건 내 북인데.",
+          "x": 64,
+          "y": 101,
+          "align": "center",
+          "size": 1.13
+        }
+      ],
+      "gap": 93,
+      "w": 887,
+      "h": 1774,
+      "crop": [
+        0,
+        1227,
+        887,
+        547
+      ],
+      "shot": "Extreme close on Kir's ear with gold hoop and brown eye snapping open in recognition. Across dark water reflected in his pupil is a distant magenta plum-shaped paper lamp.",
+      "page": "ep01s18",
+      "prompt": "TALL 1:2 portrait comic PAGE. Draw exactly THREE separate WIDE landscape rectangular illustrated PANELS, stacked top to bottom in a SINGLE column. Straight thin pure white full-width horizontal dividing strips at exactly one-third and two-thirds height. NO vertical divisions, NO border around page, equal full-width panels fill canvas. THREE DISTINCT SHOTS, different camera position and different storytelling beat in each panel. An original finished premium Korean color fantasy manhwa for print and mobile, masterful expressive character acting and exact anatomy, razor-sharp inking with hand-painted cel shading, atmospheric perspective, strong cinematic shape design with meticulous face, costume and light reflections. NO TITLE NO LETTERING NO TEXT NO SPEECH BUBBLES NO ONOMATOPOEIA NO PAGE NUMBER NO WATERMARK anywhere. Maintain exact visual identity of the reference characters, change their poses and show them only if specified. No white backdrop. The North Gate of Ieum, a magical Korean steep hill railway city, wine-colored brick arched houses, tiled roofs, sunlight gold yellow handrails along stone stairs and parallel trolley ramp, teal awnings, amber gaslight contrasted against deep midnight peacock blue mist. Reference 1 is Sion, 22yo man, messy short silver-white layered hair, thin dark bobby pins, signature black markings below one gray eye, silver earrings, BLACK high collar techwear jacket and black cargo trousers, white cross motif, chains and one black sheathed prop across back. Reference 2 is Kir, man age 26, warm deep brown skin, dark dreadlocks tied high with gold beads, bronze jewelry and sleeveless rust-red tunic with gold embroidery, brown loose pants and laced sandals, one small red-brown waist drum.\nTOP PANEL 1 ONLY: Large view of the moonlit missing steps suspended between gaps. Far across the mist a single upraised lamp of a janitor in teal. Warm light grows from BOTH ends of a missing stair in opposing streams and meets at the middle forming a new stone step.\nMIDDLE PANEL 2 ONLY: From above, Kir and Sion sitting side by side among the glowing steps. Kir lifts both hands away from a drum being used for food. Tiny circles in the tea inside the tin lid react to a low sound.\nBOTTOM PANEL 3 ONLY: Extreme close on Kir's ear with gold hoop and brown eye snapping open in recognition. Across dark water reflected in his pupil is a distant magenta plum-shaped paper lamp.",
+      "refs": [
+        36,
+        133
+      ],
+      "sourceFrame": 2,
+      "ready": true
+    }
+  ]
+}

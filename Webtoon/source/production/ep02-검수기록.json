@@ -1,0 +1,617 @@
+[
+  {
+    "id": "ep02-001",
+    "sha256": "be6592e8c164b815d4f840abcebc81bf0f9a435476fdd644347db6320e20b2b2",
+    "source": "s01.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-002",
+    "sha256": "be6592e8c164b815d4f840abcebc81bf0f9a435476fdd644347db6320e20b2b2",
+    "source": "s01.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-003",
+    "sha256": "be6592e8c164b815d4f840abcebc81bf0f9a435476fdd644347db6320e20b2b2",
+    "source": "s01.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-004",
+    "sha256": "ccb68c35df3c888ae338e0f277b4f6817ccb769b18d7e596e86975b2c4e07b78",
+    "source": "s02v2.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 2,
+    "note": "도입부에 어르신이 보이지 않도록 짐꾼과 빈 거리로 변경",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-005",
+    "sha256": "ccb68c35df3c888ae338e0f277b4f6817ccb769b18d7e596e86975b2c4e07b78",
+    "source": "s02v2.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 2,
+    "note": "도입부에 어르신이 보이지 않도록 짐꾼과 빈 거리로 변경",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-006",
+    "sha256": "ccb68c35df3c888ae338e0f277b4f6817ccb769b18d7e596e86975b2c4e07b78",
+    "source": "s02v2.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 2,
+    "note": "도입부에 어르신이 보이지 않도록 짐꾼과 빈 거리로 변경",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-007",
+    "sha256": "11ebe12cabb817721fdf15bb1627952f62709f89e605c4a533b6d90bae989677",
+    "source": "s03v2.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 2,
+    "note": "포상 봉투를 받는 순간에 키르와 오스윈만 남김",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-008",
+    "sha256": "11ebe12cabb817721fdf15bb1627952f62709f89e605c4a533b6d90bae989677",
+    "source": "s03v2.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 2,
+    "note": "포상 봉투를 받는 순간에 키르와 오스윈만 남김",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-009",
+    "sha256": "11ebe12cabb817721fdf15bb1627952f62709f89e605c4a533b6d90bae989677",
+    "source": "s03v2.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 2,
+    "note": "포상 봉투를 받는 순간에 키르와 오스윈만 남김",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-010",
+    "sha256": "32485a26544dc154845bd19c4584e4e91a0852de71e90e4ac3737bcc288557af",
+    "source": "s04.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-011",
+    "sha256": "32485a26544dc154845bd19c4584e4e91a0852de71e90e4ac3737bcc288557af",
+    "source": "s04.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-012",
+    "sha256": "32485a26544dc154845bd19c4584e4e91a0852de71e90e4ac3737bcc288557af",
+    "source": "s04.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-013",
+    "sha256": "ce28e93364260b70bfd1bdc815e4a9bccf32d8f4d890eb568dbdf734ea09d71d",
+    "source": "s05.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-014",
+    "sha256": "ce28e93364260b70bfd1bdc815e4a9bccf32d8f4d890eb568dbdf734ea09d71d",
+    "source": "s05.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-015",
+    "sha256": "ce28e93364260b70bfd1bdc815e4a9bccf32d8f4d890eb568dbdf734ea09d71d",
+    "source": "s05.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-016",
+    "sha256": "e0f897eafe2d25dcb9e073e08f829ccd287ec6f120fe894f2f85375f37fb648b",
+    "source": "s06v2.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 2,
+    "note": "할머니의 녹색 옷과 푸른 주머니 유지",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-017",
+    "sha256": "e0f897eafe2d25dcb9e073e08f829ccd287ec6f120fe894f2f85375f37fb648b",
+    "source": "s06v2.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 2,
+    "note": "할머니의 녹색 옷과 푸른 주머니 유지",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-018",
+    "sha256": "e0f897eafe2d25dcb9e073e08f829ccd287ec6f120fe894f2f85375f37fb648b",
+    "source": "s06v2.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 2,
+    "note": "할머니의 녹색 옷과 푸른 주머니 유지",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-019",
+    "sha256": "99f47884ca00c36b3a2c12020a798c668dfbde8152aee6e58452d6781d66457f",
+    "source": "s07.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-020",
+    "sha256": "99f47884ca00c36b3a2c12020a798c668dfbde8152aee6e58452d6781d66457f",
+    "source": "s07.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-021",
+    "sha256": "99f47884ca00c36b3a2c12020a798c668dfbde8152aee6e58452d6781d66457f",
+    "source": "s07.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-022",
+    "sha256": "c7f90f30a1243335fccc108f78df22e457e04c6b7d2218370d0d4fa0ae994696",
+    "source": "s08.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-023",
+    "sha256": "c7f90f30a1243335fccc108f78df22e457e04c6b7d2218370d0d4fa0ae994696",
+    "source": "s08.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-024",
+    "sha256": "c7f90f30a1243335fccc108f78df22e457e04c6b7d2218370d0d4fa0ae994696",
+    "source": "s08.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-025",
+    "sha256": "e61836eb225cc5637abf13f8ddd5866fd6ab7e40959109e41fcc18fa2637dc27",
+    "source": "s09v2.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 2,
+    "note": "새 북을 준 상인들과 옛 북을 찾아 준 어르신을 구분",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-026",
+    "sha256": "e61836eb225cc5637abf13f8ddd5866fd6ab7e40959109e41fcc18fa2637dc27",
+    "source": "s09v2.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 2,
+    "note": "새 북을 준 상인들과 옛 북을 찾아 준 어르신을 구분",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-027",
+    "sha256": "e61836eb225cc5637abf13f8ddd5866fd6ab7e40959109e41fcc18fa2637dc27",
+    "source": "s09v2.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 2,
+    "note": "새 북을 준 상인들과 옛 북을 찾아 준 어르신을 구분",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-028",
+    "sha256": "dc7717d91f48706ab8ee427fa64e1fc3333452c043bfd09c9aa4905df037815d",
+    "source": "s10.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-029",
+    "sha256": "dc7717d91f48706ab8ee427fa64e1fc3333452c043bfd09c9aa4905df037815d",
+    "source": "s10.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-030",
+    "sha256": "dc7717d91f48706ab8ee427fa64e1fc3333452c043bfd09c9aa4905df037815d",
+    "source": "s10.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-031",
+    "sha256": "d276982170e6a636bc43e4f6d1b4fe88eb3bdee9db779cefe24da8d1f4bafe88",
+    "source": "s11.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-032",
+    "sha256": "d276982170e6a636bc43e4f6d1b4fe88eb3bdee9db779cefe24da8d1f4bafe88",
+    "source": "s11.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-033",
+    "sha256": "d276982170e6a636bc43e4f6d1b4fe88eb3bdee9db779cefe24da8d1f4bafe88",
+    "source": "s11.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-034",
+    "sha256": "8b0a20a49eea486b6ff951ece4401abf6bd866c1556ae62ba8ad2c5c8af3cc76",
+    "source": "s12.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-035",
+    "sha256": "63974ba01d97beb30cb489deac8a3528341793bad76ea8d77471204e5f03ab55",
+    "source": "s13.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-036",
+    "sha256": "63974ba01d97beb30cb489deac8a3528341793bad76ea8d77471204e5f03ab55",
+    "source": "s13.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-037",
+    "sha256": "63974ba01d97beb30cb489deac8a3528341793bad76ea8d77471204e5f03ab55",
+    "source": "s13.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-038",
+    "sha256": "bcf47f1a370ff16702978213d7d6e8836ce4b7ffc6dd01aa17eb3047f131a342",
+    "source": "s14.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-039",
+    "sha256": "bcf47f1a370ff16702978213d7d6e8836ce4b7ffc6dd01aa17eb3047f131a342",
+    "source": "s14.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-040",
+    "sha256": "bcf47f1a370ff16702978213d7d6e8836ce4b7ffc6dd01aa17eb3047f131a342",
+    "source": "s14.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-041",
+    "sha256": "84f1aca5f76073d8947d4451026f545095cb0194ef3b858141415dd740807d66",
+    "source": "s15.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-042",
+    "sha256": "84f1aca5f76073d8947d4451026f545095cb0194ef3b858141415dd740807d66",
+    "source": "s15.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-043",
+    "sha256": "84f1aca5f76073d8947d4451026f545095cb0194ef3b858141415dd740807d66",
+    "source": "s15.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-044",
+    "sha256": "913b81def5d626d9159fc32acdbf0aeb542986415547cfd77ec4f957b8dac940",
+    "source": "s16.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-045",
+    "sha256": "913b81def5d626d9159fc32acdbf0aeb542986415547cfd77ec4f957b8dac940",
+    "source": "s16.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-046",
+    "sha256": "913b81def5d626d9159fc32acdbf0aeb542986415547cfd77ec4f957b8dac940",
+    "source": "s16.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-047",
+    "sha256": "94a658fa00e157eaad7742d74f4f01c9db6349235a32090cec98acd5186e0f2c",
+    "source": "s17.png",
+    "references": [
+      "5ab2c62640d6.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-048",
+    "sha256": "9a7aa7f0e9ca5410f3e9f2eb8dfc5cb2b01e699415793f90b596486cb4aed98c",
+    "source": "s18.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-049",
+    "sha256": "9a7aa7f0e9ca5410f3e9f2eb8dfc5cb2b01e699415793f90b596486cb4aed98c",
+    "source": "s18.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  },
+  {
+    "id": "ep02-050",
+    "sha256": "9a7aa7f0e9ca5410f3e9f2eb8dfc5cb2b01e699415793f90b596486cb4aed98c",
+    "source": "s18.png",
+    "references": [
+      "5ab2c62640d6.png",
+      "eb2c8575cf97.png"
+    ],
+    "artRevision": 1,
+    "note": "최초 등록",
+    "editorial": "원화·대사·작품 ID 및 모바일 레이아웃 확인",
+    "status": "감상판"
+  }
+]

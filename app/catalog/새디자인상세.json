@@ -1,0 +1,110 @@
+[
+  {
+    "key": "refit0_0",
+    "character": "전사/묵연",
+    "slot": "T자세 좌측면",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 묵연, 붉은 눈과 낮게 묶은 긴 흑발, 매화 자수가 든 상아색 긴 외투와 붉은 허리띠, 검은 바지와 장화. Orthographic true side elevation facing left. Match front T stance in side profile, upright. Nose and toes point to the left edge. Camera on the exact axis of arms sees her near hand foreshortened end-on in front of her shoulder, opposite arm hidden behind body. Extended arms horizontally T-pose, perpendicular to image plane. Empty hands. Five digits, thumb highest, little finger lowest, palms point left. Full body head to shoes, both feet grounded, 5% white margin. No held items.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/전사/묵연/제작/model/899d92b4e255-v1.png"
+  },
+  {
+    "key": "refit0_1",
+    "character": "전사/묵연",
+    "slot": "T자세 우측면",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 묵연, 붉은 눈과 낮게 묶은 긴 흑발, 매화 자수가 든 상아색 긴 외투와 붉은 허리띠, 검은 바지와 장화. Orthographic true side elevation facing right. Match front T stance in side profile, upright. Nose and toes point to the right edge. Camera on the exact axis of arms sees her near hand foreshortened end-on in front of her shoulder, opposite arm hidden behind body. Extended arms horizontally T-pose, perpendicular to image plane. Empty hands. Five digits, thumb highest, little finger lowest, palms point right. Full body head to shoes, both feet grounded, 5% white margin. No held items.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/전사/묵연/제작/model/41c3cf5cc346-v1.png"
+  },
+  {
+    "key": "refit0_2",
+    "character": "전사/묵연",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 묵연, 붉은 눈과 낮게 묶은 긴 흑발, 매화 자수가 든 상아색 긴 외투와 붉은 허리띠, 검은 바지와 장화. High resolution head and neck study straight on. Eyes looking straight ahead. Include entire top of head, hair and shoulders. Neutral face.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/전사/묵연/제작/model/52ef4c13af5a-v1.png"
+  },
+  {
+    "key": "refit0_3",
+    "character": "전사/묵연",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 묵연, 붉은 눈과 낮게 묶은 긴 흑발, 매화 자수가 든 상아색 긴 외투와 붉은 허리띠, 검은 바지와 장화. Head and neck study, perfect 90 degree side profile facing left, include top of hair to shoulders, neutral expression.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/전사/묵연/제작/model/e2dbd9f4b178-v1.png"
+  },
+  {
+    "key": "refit0_4",
+    "character": "전사/묵연",
+    "slot": "복장 상세",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 묵연, 붉은 눈과 낮게 묶은 긴 흑발, 매화 자수가 든 상아색 긴 외투와 붉은 허리띠, 검은 바지와 장화. Only her ivory and vermilion long coat with ink black lapels and embroidered single plum tree blossom branch, with sash over it. Worn on invisible mannequin. Include entire hem and sleeves. No person or hair.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/전사/묵연/제작/model/304ebbef89ce-v1.png"
+  },
+  {
+    "key": "refit0_5",
+    "character": "전사/묵연",
+    "slot": "장신구 상세",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 묵연, 붉은 눈과 낮게 묶은 긴 흑발, 매화 자수가 든 상아색 긴 외투와 붉은 허리띠, 검은 바지와 장화. Single isolated accessory from her hair. The bronze hairpin tied with her red knotted cord and matching pair of tassels. Elegant high detail inventory art, no hair, no hand, no person.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/전사/묵연/제작/model/22829cd2b48f-v1.png"
+  },
+  {
+    "key": "refit1_0",
+    "character": "격투가/라엘",
+    "slot": "T자세 좌측면",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 라엘, 청회색 눈과 밤갈색 중단발, 청록색 봄버 재킷과 차콜 이너, 밝은 회색 카고 팬츠와 주황색 끈의 하이탑. Orthographic true side elevation facing left. Match front T stance in side profile, upright. Nose and toes point to the left edge. Camera on the exact axis of arms sees her near hand foreshortened end-on in front of her shoulder, opposite arm hidden behind body. Extended arms horizontally T-pose, perpendicular to image plane. Empty hands. Five digits, thumb highest, little finger lowest, palms point left. Full body head to shoes, both feet grounded, 5% white margin. No held items.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/격투가/라엘/제작/model/8ea29c0ed77d-v1.png"
+  },
+  {
+    "key": "refit1_1",
+    "character": "격투가/라엘",
+    "slot": "T자세 우측면",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 라엘, 청회색 눈과 밤갈색 중단발, 청록색 봄버 재킷과 차콜 이너, 밝은 회색 카고 팬츠와 주황색 끈의 하이탑. Orthographic true side elevation facing right. Match front T stance in side profile, upright. Nose and toes point to the right edge. Camera on the exact axis of arms sees her near hand foreshortened end-on in front of her shoulder, opposite arm hidden behind body. Extended arms horizontally T-pose, perpendicular to image plane. Empty hands. Five digits, thumb highest, little finger lowest, palms point right. Full body head to shoes, both feet grounded, 5% white margin. No held items.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/격투가/라엘/제작/model/ac25b3b6d9dc-v1.png"
+  },
+  {
+    "key": "refit1_2",
+    "character": "격투가/라엘",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 라엘, 청회색 눈과 밤갈색 중단발, 청록색 봄버 재킷과 차콜 이너, 밝은 회색 카고 팬츠와 주황색 끈의 하이탑. High resolution head and neck study straight on. Eyes looking straight ahead. Include entire top of head, hair and shoulders. Neutral face.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/격투가/라엘/제작/model/3b82354ea5b8-v1.png"
+  },
+  {
+    "key": "refit1_3",
+    "character": "격투가/라엘",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 라엘, 청회색 눈과 밤갈색 중단발, 청록색 봄버 재킷과 차콜 이너, 밝은 회색 카고 팬츠와 주황색 끈의 하이탑. Head and neck study, perfect 90 degree side profile facing left, include top of hair to shoulders, neutral expression.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/격투가/라엘/제작/model/2f8841c4d7c5-v1.png"
+  },
+  {
+    "key": "refit1_4",
+    "character": "격투가/라엘",
+    "slot": "복장 상세",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 라엘, 청회색 눈과 밤갈색 중단발, 청록색 봄버 재킷과 차콜 이너, 밝은 회색 카고 팬츠와 주황색 끈의 하이탑. Only her deep teal and ivory bomber jacket with amber piping and orange zipper, as worn on an invisible mannequin. Show material details and shape in full. No person, hands, hair.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/격투가/라엘/제작/model/4ef820575bbc-v1.png"
+  },
+  {
+    "key": "refit1_5",
+    "character": "격투가/라엘",
+    "slot": "장신구 상세",
+    "group": "model",
+    "prompt": "Single studio character design study on pure white, original Korean semi-realistic fantasy anime style. The first reference is this adult woman's final character art, the second is the exact front model guide. Reproduce the same woman, her precise face, hair, proportions, eye shape, silhouette, materials, colors and garment details. No writing, no diagrams, no other views or props or effects. 라엘, 청회색 눈과 밤갈색 중단발, 청록색 봄버 재킷과 차콜 이너, 밝은 회색 카고 팬츠와 주황색 끈의 하이탑. One isolated pair of her iconic black high top shoes with orange laces, dark rubber soles and fine stitching, enlarged accessory concept art. No other objects or clothing or person.",
+    "note": "새 디자인 참고 자료 · 보이지 않는 면은 추정",
+    "path": "보관함/격투가/라엘/제작/model/57c1a11dcbe2-v1.png"
+  }
+]

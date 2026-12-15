@@ -1,0 +1,458 @@
+[
+  {
+    "key": "new0_0",
+    "character": "기사/아델린",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/기사/아델린/제작/model/6fee4d727627-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/아델린 · 백탑 근위기사, 백금발 높은 땋은 머리, 흰 판금과 군청 망토. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new0_1",
+    "character": "기사/아델린",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/기사/아델린/제작/model/25abe27a9b4c-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/아델린 · 백탑 근위기사, 백금발 높은 땋은 머리, 흰 판금과 군청 망토. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new1_0",
+    "character": "기사/델런",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/기사/델런/제작/model/46c0e77212b6-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/델런 · 등대기사, 구릿빛 피부와 짧은 적발, 청동 갑주와 흰 목도리. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new1_1",
+    "character": "기사/델런",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/기사/델런/제작/model/73d707a2d88b-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/델런 · 등대기사, 구릿빛 피부와 짧은 적발, 청동 갑주와 흰 목도리. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new2_0",
+    "character": "기사/하일",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/기사/하일/제작/model/0ce1dee99eca-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/하일 · 유리기사, 남색 단발, 반투명 청색 견갑과 흑색 예복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new2_1",
+    "character": "기사/하일",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/기사/하일/제작/model/01bec1124116-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/하일 · 유리기사, 남색 단발, 반투명 청색 견갑과 흑색 예복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new3_0",
+    "character": "기사/벨리사",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/기사/벨리사/제작/model/c2d0cde9d2dc-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/벨리사 · 장미 근위대장, 붉은 곱슬머리, 검은 경갑과 장미색 반망토. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new3_1",
+    "character": "기사/벨리사",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/기사/벨리사/제작/model/693a5ed8e8de-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/벨리사 · 장미 근위대장, 붉은 곱슬머리, 검은 경갑과 장미색 반망토. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new4_0",
+    "character": "기사/가온",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/기사/가온/제작/model/13a04805b228-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/가온 · 설산 수문장, 검은 상투, 백색 털깃과 짙은 남색 찰갑. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new4_1",
+    "character": "기사/가온",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/기사/가온/제작/model/943e7929ebc8-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/가온 · 설산 수문장, 검은 상투, 백색 털깃과 짙은 남색 찰갑. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new5_0",
+    "character": "기사/시엘라",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/기사/시엘라/제작/model/efad50045d0d-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/시엘라 · 새벽 성기사, 연분홍 단발, 진주색 갑주와 금색 허리띠. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new5_1",
+    "character": "기사/시엘라",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/기사/시엘라/제작/model/28fffb9d1733-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/시엘라 · 새벽 성기사, 연분홍 단발, 진주색 갑주와 금색 허리띠. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new6_0",
+    "character": "기사/오스윈",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/기사/오스윈/제작/model/be00b2e0e5f6-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/오스윈 · 황동 기사, 짧은 회갈색 머리와 수염, 체격 큰 중년, 황동 전신 갑주. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new6_1",
+    "character": "기사/오스윈",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/기사/오스윈/제작/model/d4f799ec810b-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/오스윈 · 황동 기사, 짧은 회갈색 머리와 수염, 체격 큰 중년, 황동 전신 갑주. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new7_0",
+    "character": "기사/유란",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/기사/유란/제작/model/56bccc0168ef-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/유란 · 월하 호위관, 짙은 청록 장발, 옥빛 비늘 갑옷과 검정 치마바지. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new7_1",
+    "character": "기사/유란",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/기사/유란/제작/model/1b84bbb11124-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/유란 · 월하 호위관, 짙은 청록 장발, 옥빛 비늘 갑옷과 검정 치마바지. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new8_0",
+    "character": "기사/테오",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/기사/테오/제작/model/329376d45e01-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/테오 · 유랑기사, 금발 곱슬머리, 낡은 은갑옷과 녹색 후드. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "match8",
+    "character": "기사/테오",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/기사/테오/제작/model/ae6acac13b5a-v1.png",
+    "prompt": "Modify only one specific costume detail of the FIRST image, maintaining its exact pose, front/back view, proportions, facial identity and art. Images two and three are only costume guides. Correct the missing green hood. He is wearing his original forest green cowl with the HOOD UP over his blond hair as in the original. Draw the back of the hood over his whole head with a gentle fold resting on the shoulders. Maintain the same leather back and crossed straps below and the original position of the belt bag. Strict rear view, backs of hands visible. Keep all other details unchanged. Exact horizontal T pose, thumbs highest, both hands open and five fingers spread separately. Entire single person from head through feet with white margins beyond every fingertip. No objects, no writing, white background.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용. 대표 의상의 빠진 부분 보완.",
+    "orig": "app/catalog/이전시안/3fe5d5f18c25dd851974.png",
+    "other": "보관함/기사/테오/제작/model/329376d45e01-v1.png"
+  },
+  {
+    "key": "match9",
+    "character": "기사/나린",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/기사/나린/제작/model/c2c346ded780-v1.png",
+    "prompt": "Modify only one specific costume detail of the FIRST image, maintaining its exact pose, front/back view, proportions, facial identity and art. Images two and three are only costume guides. Both hands must wear fitted white satin gloves from the blue bracers to the tip of all fingers. Show subtle pale lilac glove shadows. Keep her long braid. Front view looking directly forward, palms towards us. Keep all other details unchanged. Exact horizontal T pose, thumbs highest, both hands open and five fingers spread separately. Entire single person from head through feet with white margins beyond every fingertip. No objects, no writing, white background.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용. 대표 의상의 빠진 부분 보완.",
+    "orig": "app/catalog/이전시안/93e7adac4c5ee9bc47f9.png",
+    "other": "보관함/기사/나린/제작/model/d33140896efb-v1.png"
+  },
+  {
+    "key": "new9_1",
+    "character": "기사/나린",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/기사/나린/제작/model/d33140896efb-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기사/나린 · 파도 기사, 갈색 땋은 머리, 푸른 에나멜 갑주와 흰 부츠. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new10_0",
+    "character": "성직자/엘로아",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/성직자/엘로아/제작/model/0a73c66643b6-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/엘로아 · 성가대 지휘자, 은회색 보브컷과 둥근 안경, 흰 성가복에 금빛 자수. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new10_1",
+    "character": "성직자/엘로아",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/성직자/엘로아/제작/model/c0ca67d1e26c-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/엘로아 · 성가대 지휘자, 은회색 보브컷과 둥근 안경, 흰 성가복에 금빛 자수. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new11_0",
+    "character": "성직자/윤슬",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/성직자/윤슬/제작/model/2f69c3bd56e9-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/윤슬 · 우물 사제, 검은 긴 생머리, 연청색 한복풍 겹옷. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new11_1",
+    "character": "성직자/윤슬",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/성직자/윤슬/제작/model/ecb99524ef2f-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/윤슬 · 우물 사제, 검은 긴 생머리, 연청색 한복풍 겹옷. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "match12",
+    "character": "성직자/도미닉",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/성직자/도미닉/제작/model/6247bc86abde-v1.png",
+    "prompt": "Modify only one specific costume detail of the FIRST image, maintaining its exact pose, front/back view, proportions, facial identity and art. Images two and three are only costume guides. Restore his navy blue mantle with ornate gold edging and clasp, draped from the shoulders BEHIND the arms to knee height, as seen in both the original and the back study. Keep the front of the robe visible. Front view looking directly at us, palms towards viewer. Keep all other details unchanged. Exact horizontal T pose, thumbs highest, both hands open and five fingers spread separately. Entire single person from head through feet with white margins beyond every fingertip. No objects, no writing, white background.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용. 대표 의상의 빠진 부분 보완.",
+    "orig": "app/catalog/이전시안/da63beb1d22e4fb3073f.png",
+    "other": "보관함/성직자/도미닉/제작/model/6516b944cf4a-v1.png"
+  },
+  {
+    "key": "new12_1",
+    "character": "성직자/도미닉",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/성직자/도미닉/제작/model/6516b944cf4a-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/도미닉 · 순례 사제, 짧은 흑발에 금색 외눈안경, 남색 사제복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new13_0",
+    "character": "성직자/소담",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/성직자/소담/제작/model/2e84da5fd277-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/소담 · 매듭 기도사, 자주색 쌍갈래 땋은 머리, 흰 두루마기. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new13_1",
+    "character": "성직자/소담",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/성직자/소담/제작/model/714c16d51bde-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/소담 · 매듭 기도사, 자주색 쌍갈래 땋은 머리, 흰 두루마기. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new14_0",
+    "character": "성직자/라파엘",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/성직자/라파엘/제작/model/53efe003f9d5-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/라파엘 · 수도원 의관, 갈색 웨이브와 녹색 눈, 아이보리 외투와 녹색 숄. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new14_1",
+    "character": "성직자/라파엘",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/성직자/라파엘/제작/model/ed422e530ac9-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/라파엘 · 수도원 의관, 갈색 웨이브와 녹색 눈, 아이보리 외투와 녹색 숄. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new15_0",
+    "character": "성직자/이솔",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/성직자/이솔/제작/model/a0403b5ed129-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/이솔 · 달빛 수녀, 보라색 단발, 길고 진한 남보라 베일과 은빛 수녀복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new15_1",
+    "character": "성직자/이솔",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/성직자/이솔/제작/model/4952ebb5a168-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/이솔 · 달빛 수녀, 보라색 단발, 길고 진한 남보라 베일과 은빛 수녀복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new16_0",
+    "character": "성직자/마티아",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/성직자/마티아/제작/model/7909289499e2-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/마티아 · 종지기, 거친 주황색 짧은 머리, 마른 장신, 갈색 장삼. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new16_1",
+    "character": "성직자/마티아",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/성직자/마티아/제작/model/42af509d4196-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/마티아 · 종지기, 거친 주황색 짧은 머리, 마른 장신, 갈색 장삼. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new17_0",
+    "character": "성직자/은비",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/성직자/은비/제작/model/2d5a5a73f0eb-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/은비 · 학의 무녀, 은백색 쪽머리와 붉은 비녀, 백적색 무복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new17_1",
+    "character": "성직자/은비",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/성직자/은비/제작/model/ee79921a118f-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/은비 · 학의 무녀, 은백색 쪽머리와 붉은 비녀, 백적색 무복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new18_0",
+    "character": "성직자/카르멘",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/성직자/카르멘/제작/model/2b42d9a48869-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/카르멘 · 잿불 사제, 짙은 피부, 백발 곱슬 단발, 먹색 로브와 주홍 스톨. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new18_1",
+    "character": "성직자/카르멘",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/성직자/카르멘/제작/model/12aaf1279548-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/카르멘 · 잿불 사제, 짙은 피부, 백발 곱슬 단발, 먹색 로브와 주홍 스톨. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new19_0",
+    "character": "성직자/베넬",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/성직자/베넬/제작/model/153d93fe9126-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/베넬 · 서약 기록관, 흑청색 포니테일, 흰 장갑과 검은 긴 예복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new19_1",
+    "character": "성직자/베넬",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/성직자/베넬/제작/model/d664016b59aa-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 성직자/베넬 · 서약 기록관, 흑청색 포니테일, 흰 장갑과 검은 긴 예복. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new20_0",
+    "character": "소환사/이오",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/소환사/이오/제작/model/4902c059703c-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/이오 · 구름 목동, 하늘색 곱슬머리, 크림색 양털 재킷과 남색 바지. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new20_1",
+    "character": "소환사/이오",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/소환사/이오/제작/model/ea07a88ace82-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/이오 · 구름 목동, 하늘색 곱슬머리, 크림색 양털 재킷과 남색 바지. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new21_0",
+    "character": "소환사/현우",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/소환사/현우/제작/model/de40a226230c-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/현우 · 먹그림 술사, 흐트러진 검은 머리, 수묵화 자락의 회색 도포. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new21_1",
+    "character": "소환사/현우",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/소환사/현우/제작/model/e6d33f5e116e-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/현우 · 먹그림 술사, 흐트러진 검은 머리, 수묵화 자락의 회색 도포. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new22_0",
+    "character": "소환사/메이린",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/소환사/메이린/제작/model/87475cc7c0e9-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/메이린 · 비단 나비술사, 살구색 긴 땋은 머리, 연녹색 자수 재킷과 검정 장화. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new22_1",
+    "character": "소환사/메이린",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/소환사/메이린/제작/model/80f6489f4397-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/메이린 · 비단 나비술사, 살구색 긴 땋은 머리, 연녹색 자수 재킷과 검정 장화. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new23_0",
+    "character": "소환사/리오넬",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/소환사/리오넬/제작/model/10105324e1d7-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/리오넬 · 성좌 사육사, 짙은 갈색 피부, 금빛 짧은 곱슬머리와 별무늬 남색 코트. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new23_1",
+    "character": "소환사/리오넬",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/소환사/리오넬/제작/model/1d9707da6141-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/리오넬 · 성좌 사육사, 짙은 갈색 피부, 금빛 짧은 곱슬머리와 별무늬 남색 코트. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new24_0",
+    "character": "소환사/아라",
+    "slot": "T자세 정면",
+    "group": "model",
+    "path": "보관함/소환사/아라/제작/model/ef43dfa02da7-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/아라 · 산호 조련사, 짧은 산호색 머리와 푸른 눈, 흰 잠수복풍 재킷. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용."
+  },
+  {
+    "key": "new24_1",
+    "character": "소환사/아라",
+    "slot": "T자세 후면",
+    "group": "model",
+    "path": "보관함/소환사/아라/제작/model/75bc0043d395-v1.png",
+    "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/아라 · 산호 조련사, 짧은 산호색 머리와 푸른 눈, 흰 잠수복풍 재킷. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+    "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용."
+  }
+]

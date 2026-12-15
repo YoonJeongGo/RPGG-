@@ -1,0 +1,4670 @@
+{
+  "summary": {
+    "신규 · 귀환선": 113,
+    "신규 인물 대표 그림": 223,
+    "추가 원화": 940,
+    "추가 제작 자료": 944,
+    "T자세 정면": 261,
+    "T자세 후면": 261,
+    "전투 준비 보유 인물": 261,
+    "3연격 보유 인물": 261,
+    "정면·후면 보유 인물": 261,
+    "대기 일러스트": 8939,
+    "전체 공정 완료": 0,
+    "기존": 38,
+    "T자세 좌측면": 41,
+    "T자세 우측면": 41,
+    "도검·검집 별도 보유 인물": 26,
+    "네 방향 보유 인물": 41,
+    "얼굴 두 방향 보유 인물": 41,
+    "신규 제작": 110,
+    "참조 원본": 2,
+    "보존한 이전 시안": 6,
+    "모델링 원화 8종 보유 인물": 5,
+    "키포즈 영상": 4,
+    "등록한 생성 원화 합계": 1169
+  },
+  "classes": {
+    "전사": 38,
+    "기사": 10,
+    "원거리딜러": 33,
+    "마법사": 30,
+    "암살자": 14,
+    "성직자": 10,
+    "소환사": 22,
+    "격투가": 27,
+    "기술자": 21,
+    "기공사": 20,
+    "봉술가": 10,
+    "쌍검사": 8,
+    "음유시인": 10,
+    "자연계": 8
+  },
+  "registeredByGroup": {
+    "model": 584,
+    "base": 276,
+    "gear": 65,
+    "attack": 8,
+    "skill": 7
+  },
+  "pendingByGroup": {
+    "model": 1391,
+    "gear": 260,
+    "base": 3900,
+    "attack": 3388
+  },
+  "characters": [
+    {
+      "id": "2e081244dd92",
+      "name": "경하",
+      "category": "전사",
+      "job": "강어귀창사",
+      "heightCm": 164,
+      "weightKg": 62,
+      "nameIdea": "루하",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\경하\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "c4fbbdcf2293",
+      "name": "나율",
+      "category": "전사",
+      "job": "퇴마검사",
+      "heightCm": 167,
+      "weightKg": 56,
+      "nameIdea": "민소현",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\나율\\01.png",
+      "generated": 12,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "90beb30b3726",
+      "name": "디온",
+      "category": "전사",
+      "job": "겨울나무꾼",
+      "heightCm": 186,
+      "weightKg": 81,
+      "nameIdea": "별온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\디온\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "37be2e508578",
+      "name": "레아",
+      "category": "전사",
+      "job": "추격 전사",
+      "heightCm": 169,
+      "weightKg": 60,
+      "nameIdea": "카리나",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\레아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "e29587012193",
+      "name": "렌카이",
+      "category": "전사",
+      "job": "발도술사",
+      "heightCm": 184,
+      "weightKg": 79,
+      "nameIdea": "시라쿠",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\렌카이\\01.png",
+      "generated": 12,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "b4745a630059",
+      "name": "로빈",
+      "category": "전사",
+      "job": "숲의 파수꾼",
+      "heightCm": 168,
+      "weightKg": 59,
+      "nameIdea": "엘로디",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\로빈\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "5fced652493e",
+      "name": "로웬",
+      "category": "전사",
+      "job": "결투기사",
+      "heightCm": 188,
+      "weightKg": 89,
+      "nameIdea": "에드릭",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\로웬\\01.png",
+      "generated": 12,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "c5446c0d5127",
+      "name": "로크",
+      "category": "전사",
+      "job": "대지 수호전사",
+      "heightCm": 196,
+      "weightKg": 115,
+      "nameIdea": "가렌트",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\로크\\01.png",
+      "generated": 7,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "96043499ff58",
+      "name": "르네",
+      "category": "전사",
+      "job": "녹야창기병",
+      "heightCm": 170,
+      "weightKg": 67,
+      "nameIdea": "서네",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\르네\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "b86b55075a61",
+      "name": "마론",
+      "category": "전사",
+      "job": "시계탑지기",
+      "heightCm": 178,
+      "weightKg": 78,
+      "nameIdea": "서론",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\마론\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "8d8f311866f2",
+      "name": "무진",
+      "category": "전사",
+      "job": "사신",
+      "heightCm": 187,
+      "weightKg": 80,
+      "nameIdea": "한도겸",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\무진\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "d8f4572bef80",
+      "name": "묵연",
+      "category": "전사",
+      "job": "흑장미 검객",
+      "heightCm": 170,
+      "weightKg": 57,
+      "nameIdea": "연화린",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\묵연\\02_새디자인.png",
+      "generated": 15,
+      "pending": 28,
+      "nextSlot": "기본 대기",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면",
+        "복장 상세",
+        "장신구 상세"
+      ]
+    },
+    {
+      "id": "8ecaf18a3146",
+      "name": "미유",
+      "category": "전사",
+      "job": "백야 검사",
+      "heightCm": 164,
+      "weightKg": 52,
+      "nameIdea": "유키나",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\미유\\01.png",
+      "generated": 12,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "fba004481900",
+      "name": "바실",
+      "category": "전사",
+      "job": "소금성근위병",
+      "heightCm": 189,
+      "weightKg": 88,
+      "nameIdea": "서실",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\바실\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "35624fa9c7c3",
+      "name": "브람",
+      "category": "전사",
+      "job": "벌목대장",
+      "heightCm": 198,
+      "weightKg": 117,
+      "nameIdea": "토르벤",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\브람\\01.png",
+      "generated": 7,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "42f023348c79",
+      "name": "사린",
+      "category": "전사",
+      "job": "야간순찰원",
+      "heightCm": 164,
+      "weightKg": 56,
+      "nameIdea": "은린",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\사린\\02_새디자인.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "b51c92d7bf4f",
+      "name": "설리",
+      "category": "전사",
+      "job": "막간연기자",
+      "heightCm": 167,
+      "weightKg": 61,
+      "nameIdea": "로리",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\설리\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "e4796decad77",
+      "name": "세찬",
+      "category": "전사",
+      "job": "산호초수비대원",
+      "heightCm": 175,
+      "weightKg": 72,
+      "nameIdea": "서찬",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\세찬\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "59770c8aea67",
+      "name": "시안",
+      "category": "전사",
+      "job": "바다 검사",
+      "heightCm": 182,
+      "weightKg": 78,
+      "nameIdea": "이청현",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\시안\\01.png",
+      "generated": 8,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "731c03e16e2c",
+      "name": "시온",
+      "category": "전사",
+      "job": "기동형 검사",
+      "heightCm": 179,
+      "weightKg": 71,
+      "nameIdea": "아스텔",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\시온\\01.png",
+      "generated": 14,
+      "pending": 29,
+      "nextSlot": "장검",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면",
+        "복장 상세",
+        "장신구 상세"
+      ]
+    },
+    {
+      "id": "43f098096e51",
+      "name": "시화",
+      "category": "전사",
+      "job": "월륜 무희",
+      "heightCm": 171,
+      "weightKg": 58,
+      "nameIdea": "백월영",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\시화\\01.png",
+      "generated": 7,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "d90547199bf7",
+      "name": "예림",
+      "category": "전사",
+      "job": "사찰 수호자",
+      "heightCm": 170,
+      "weightKg": 62,
+      "nameIdea": "강윤재",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\예림\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "ea61a156b135",
+      "name": "오르반",
+      "category": "전사",
+      "job": "흑철 용병",
+      "heightCm": 190,
+      "weightKg": 98,
+      "nameIdea": "베르너",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\오르반\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "c9235e70471f",
+      "name": "유백",
+      "category": "전사",
+      "job": "왕실 대검 의전관",
+      "heightCm": 177,
+      "weightKg": 70,
+      "nameIdea": "서백",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\유백\\02_새디자인.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "33e49f1626cc",
+      "name": "유설",
+      "category": "전사",
+      "job": "서리 검사",
+      "heightCm": 171,
+      "weightKg": 61,
+      "nameIdea": "진설희",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\유설\\01.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "85bc85bbf7d4",
+      "name": "유신",
+      "category": "전사",
+      "job": "백로 창기사",
+      "heightCm": 186,
+      "weightKg": 80,
+      "nameIdea": "류시헌",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\유신\\01.png",
+      "generated": 7,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "7a250b83f7fa",
+      "name": "이겸",
+      "category": "전사",
+      "job": "흑검사",
+      "heightCm": 185,
+      "weightKg": 82,
+      "nameIdea": "차태겸",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\이겸\\01.png",
+      "generated": 12,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "105f1a4d124e",
+      "name": "이담",
+      "category": "전사",
+      "job": "승강장지기",
+      "heightCm": 161,
+      "weightKg": 57,
+      "nameIdea": "은담",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\이담\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "43309e42d4bd",
+      "name": "이든",
+      "category": "전사",
+      "job": "설벽순찰대장",
+      "heightCm": 173,
+      "weightKg": 66,
+      "nameIdea": "서든",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\이든\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "f2d7f57f6dcf",
+      "name": "채령",
+      "category": "전사",
+      "job": "홍련 창술사",
+      "heightCm": 173,
+      "weightKg": 64,
+      "nameIdea": "홍서란",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\채령\\01.png",
+      "generated": 7,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "2be008b9f402",
+      "name": "초아",
+      "category": "전사",
+      "job": "불꽃 검무가",
+      "heightCm": 167,
+      "weightKg": 55,
+      "nameIdea": "강채화",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\초아\\01.png",
+      "generated": 8,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "43120fa16226",
+      "name": "카야",
+      "category": "전사",
+      "job": "돌격검사",
+      "heightCm": 176,
+      "weightKg": 70,
+      "nameIdea": "브리나",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\카야\\01.png",
+      "generated": 12,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "5b000f07f9a5",
+      "name": "카일",
+      "category": "전사",
+      "job": "성문 검객",
+      "heightCm": 185,
+      "weightKg": 83,
+      "nameIdea": "알릭",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\카일\\01.png",
+      "generated": 8,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "f76252ed474a",
+      "name": "프레이",
+      "category": "전사",
+      "job": "서리 도끼전사",
+      "heightCm": 179,
+      "weightKg": 76,
+      "nameIdea": "아스트리드",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\프레이\\01.png",
+      "generated": 7,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "9e16a2c09f35",
+      "name": "하칸",
+      "category": "전사",
+      "job": "황야 방랑자",
+      "heightCm": 192,
+      "weightKg": 95,
+      "nameIdea": "라칸",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\하칸\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "74525acad8c2",
+      "name": "해강",
+      "category": "전사",
+      "job": "석교기사",
+      "heightCm": 183,
+      "weightKg": 83,
+      "nameIdea": "서강",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\해강\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "2f24bbd2d7f8",
+      "name": "해온",
+      "category": "전사",
+      "job": "청동 투사",
+      "heightCm": 187,
+      "weightKg": 89,
+      "nameIdea": "한태오",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\해온\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "4fdf3f15d376",
+      "name": "현도",
+      "category": "전사",
+      "job": "흑철 기수",
+      "heightCm": 188,
+      "weightKg": 91,
+      "nameIdea": "서문혁",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\전사\\현도\\01.png",
+      "generated": 7,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "72e19128c393",
+      "name": "가온",
+      "category": "기사",
+      "job": "설산 수문장",
+      "heightCm": 189,
+      "weightKg": 92,
+      "nameIdea": "강무현",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기사\\가온\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "30de61170d34",
+      "name": "나린",
+      "category": "기사",
+      "job": "파도 기사",
+      "heightCm": 171,
+      "weightKg": 61,
+      "nameIdea": "마리엘",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기사\\나린\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "44209b768100",
+      "name": "델런",
+      "category": "기사",
+      "job": "등대기사",
+      "heightCm": 187,
+      "weightKg": 86,
+      "nameIdea": "알드릭",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기사\\델런\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "8deba2d90d34",
+      "name": "벨리사",
+      "category": "기사",
+      "job": "장미 근위대장",
+      "heightCm": 174,
+      "weightKg": 64,
+      "nameIdea": "로잘리아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기사\\벨리사\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "7c181ee9c064",
+      "name": "시엘라",
+      "category": "기사",
+      "job": "새벽 성기사",
+      "heightCm": 165,
+      "weightKg": 55,
+      "nameIdea": "프리엘",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기사\\시엘라\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "ef231e1193d9",
+      "name": "아델린",
+      "category": "기사",
+      "job": "백탑 근위기사",
+      "heightCm": 175,
+      "weightKg": 66,
+      "nameIdea": "일레나",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기사\\아델린\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "eb2c8575cf97",
+      "name": "오스윈",
+      "category": "기사",
+      "job": "황동 기사",
+      "heightCm": 195,
+      "weightKg": 111,
+      "nameIdea": "발테르",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기사\\오스윈\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "321cb8d28e05",
+      "name": "유란",
+      "category": "기사",
+      "job": "월하 호위관",
+      "heightCm": 170,
+      "weightKg": 59,
+      "nameIdea": "진여경",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기사\\유란\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "303792d7de56",
+      "name": "테오",
+      "category": "기사",
+      "job": "유랑기사",
+      "heightCm": 177,
+      "weightKg": 72,
+      "nameIdea": "펠릭스",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기사\\테오\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "af0cda3be94a",
+      "name": "하일",
+      "category": "기사",
+      "job": "유리기사",
+      "heightCm": 180,
+      "weightKg": 71,
+      "nameIdea": "세디온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기사\\하일\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "64ae9cd71373",
+      "name": "나나",
+      "category": "원거리딜러",
+      "job": "비눗방울술사",
+      "heightCm": 155,
+      "weightKg": 46,
+      "nameIdea": "포피",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\나나\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "bcec50f8fa8f",
+      "name": "노엘",
+      "category": "원거리딜러",
+      "job": "비환술사",
+      "heightCm": 180,
+      "weightKg": 71,
+      "nameIdea": "페리온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\노엘\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "9c2c214fbca8",
+      "name": "다린",
+      "category": "원거리딜러",
+      "job": "서커스환술사",
+      "heightCm": 173,
+      "weightKg": 66,
+      "nameIdea": "별린",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\다린\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "7972e49efdf0",
+      "name": "도하",
+      "category": "원거리딜러",
+      "job": "활자사수",
+      "heightCm": 162,
+      "weightKg": 58,
+      "nameIdea": "별하",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\도하\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "f34335516a57",
+      "name": "라니",
+      "category": "원거리딜러",
+      "job": "빛고리 사수",
+      "heightCm": 167,
+      "weightKg": 54,
+      "nameIdea": "아이리스",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\라니\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "ad102e5011d5",
+      "name": "레나",
+      "category": "원거리딜러",
+      "job": "마도총사",
+      "heightCm": 169,
+      "weightKg": 57,
+      "nameIdea": "벨카",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\레나\\01.png",
+      "generated": 10,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "feac6ce763e6",
+      "name": "레이븐",
+      "category": "원거리딜러",
+      "job": "쌍권총 사수",
+      "heightCm": 166,
+      "weightKg": 55,
+      "nameIdea": "레비아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\레이븐\\01.png",
+      "generated": 10,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "fe25813eb510",
+      "name": "로제나",
+      "category": "원거리딜러",
+      "job": "마탄 사수",
+      "heightCm": 170,
+      "weightKg": 56,
+      "nameIdea": "아젤라",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\로제나\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "f01078c2f39d",
+      "name": "루엘",
+      "category": "원거리딜러",
+      "job": "빛바랜궁수",
+      "heightCm": 167,
+      "weightKg": 62,
+      "nameIdea": "은엘",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\루엘\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "bb32fff381f5",
+      "name": "루크",
+      "category": "원거리딜러",
+      "job": "성광 마도사",
+      "heightCm": 186,
+      "weightKg": 81,
+      "nameIdea": "루시우스",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\루크\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "52d439593c0c",
+      "name": "베르니카",
+      "category": "원거리딜러",
+      "job": "명사수",
+      "heightCm": 172,
+      "weightKg": 58,
+      "nameIdea": "카밀라",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\베르니카\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "1ba3521437cc",
+      "name": "보겐",
+      "category": "원거리딜러",
+      "job": "문장수집가",
+      "heightCm": 189,
+      "weightKg": 80,
+      "nameIdea": "서겐",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\보겐\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "88808f25df55",
+      "name": "보나",
+      "category": "원거리딜러",
+      "job": "매화궁정원",
+      "heightCm": 159,
+      "weightKg": 53,
+      "nameIdea": "서나",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\보나\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "59fc5abb23bc",
+      "name": "선우",
+      "category": "원거리딜러",
+      "job": "바람 전령",
+      "heightCm": 179,
+      "weightKg": 73,
+      "nameIdea": "임지운",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\선우\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "4630487f8d0b",
+      "name": "선재",
+      "category": "원거리딜러",
+      "job": "빙경투사",
+      "heightCm": 184,
+      "weightKg": 76,
+      "nameIdea": "서재",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\선재\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "6efe5996e0b8",
+      "name": "성현",
+      "category": "원거리딜러",
+      "job": "별돌 투척사",
+      "heightCm": 182,
+      "weightKg": 76,
+      "nameIdea": "정한별",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\성현\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a0978a2b875a",
+      "name": "세린",
+      "category": "원거리딜러",
+      "job": "은밀한 사수",
+      "heightCm": 166,
+      "weightKg": 53,
+      "nameIdea": "강이솔",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\세린\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "c7f873f0d676",
+      "name": "수린",
+      "category": "원거리딜러",
+      "job": "수정 조율사",
+      "heightCm": 164,
+      "weightKg": 51,
+      "nameIdea": "백아린",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\수린\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0250",
+      "name": "에런",
+      "category": "원거리딜러",
+      "job": "백탑 왕실 수사관",
+      "heightCm": 184,
+      "weightKg": 81,
+      "nameIdea": "서런",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\에런\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0251",
+      "name": "연서",
+      "category": "원거리딜러",
+      "job": "설령 철도 수비대 하사",
+      "heightCm": 169,
+      "weightKg": 62,
+      "nameIdea": "은서",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\연서\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "6b968f057740",
+      "name": "연우",
+      "category": "원거리딜러",
+      "job": "전광배달인",
+      "heightCm": 175,
+      "weightKg": 73,
+      "nameIdea": "은우",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\연우\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a4207b4afd52",
+      "name": "오웬",
+      "category": "원거리딜러",
+      "job": "룬 투사",
+      "heightCm": 184,
+      "weightKg": 83,
+      "nameIdea": "다리온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\오웬\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "67265d10cdaf",
+      "name": "이네스",
+      "category": "원거리딜러",
+      "job": "은환 사수",
+      "heightCm": 171,
+      "weightKg": 58,
+      "nameIdea": "비비안",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\이네스\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "eea5ff101fb0",
+      "name": "이레",
+      "category": "원거리딜러",
+      "job": "월광 거울사",
+      "heightCm": 168,
+      "weightKg": 55,
+      "nameIdea": "한서율",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\이레\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "2e8865bddcf3",
+      "name": "이안",
+      "category": "원거리딜러",
+      "job": "해도유격수",
+      "heightCm": 181,
+      "weightKg": 78,
+      "nameIdea": "은안",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\이안\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0249",
+      "name": "차이현",
+      "category": "원거리딜러",
+      "job": "도착청 특별수사관",
+      "heightCm": 172,
+      "weightKg": 61,
+      "nameIdea": "은현",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\차이현\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "6f36eea291d1",
+      "name": "체리",
+      "category": "원거리딜러",
+      "job": "유리구슬 사수",
+      "heightCm": 160,
+      "weightKg": 50,
+      "nameIdea": "로지",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\체리\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0252",
+      "name": "카렐",
+      "category": "원거리딜러",
+      "job": "다솔 연안 수비대 대위",
+      "heightCm": 190,
+      "weightKg": 92,
+      "nameIdea": "서렐",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\카렐\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "5f8a997f8d95",
+      "name": "카리마",
+      "category": "원거리딜러",
+      "job": "모래별관측사",
+      "heightCm": 170,
+      "weightKg": 60,
+      "nameIdea": "서마",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\카리마\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "73820176787d",
+      "name": "키안",
+      "category": "원거리딜러",
+      "job": "카드술사",
+      "heightCm": 180,
+      "weightKg": 69,
+      "nameIdea": "루시안",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\키안\\01.png",
+      "generated": 10,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "46de719a8c77",
+      "name": "프란",
+      "category": "원거리딜러",
+      "job": "표식 우편사",
+      "heightCm": 175,
+      "weightKg": 69,
+      "nameIdea": "테리온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\프란\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "6393b0b45f51",
+      "name": "하민",
+      "category": "원거리딜러",
+      "job": "지붕연락원",
+      "heightCm": 178,
+      "weightKg": 71,
+      "nameIdea": "서민",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\하민\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "67c67fcb2bf4",
+      "name": "하젤",
+      "category": "원거리딜러",
+      "job": "유격궁수",
+      "heightCm": 168,
+      "weightKg": 56,
+      "nameIdea": "모니카",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\원거리딜러\\하젤\\01.png",
+      "generated": 10,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "1a08d04d0452",
+      "name": "단테",
+      "category": "마법사",
+      "job": "잿빛 마도사",
+      "heightCm": 186,
+      "weightKg": 78,
+      "nameIdea": "알레온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\단테\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "cc6e4e0af43b",
+      "name": "도윤",
+      "category": "마법사",
+      "job": "먹구름 법사",
+      "heightCm": 182,
+      "weightKg": 74,
+      "nameIdea": "윤재하",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\도윤\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "663356ef5642",
+      "name": "라우",
+      "category": "마법사",
+      "job": "온기마도사",
+      "heightCm": 188,
+      "weightKg": 80,
+      "nameIdea": "별우",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\라우\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "4996a38114e0",
+      "name": "라희",
+      "category": "마법사",
+      "job": "화염무희",
+      "heightCm": 169,
+      "weightKg": 55,
+      "nameIdea": "윤단비",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\라희\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "c5d7ab96d665",
+      "name": "래미",
+      "category": "마법사",
+      "job": "무대향조사",
+      "heightCm": 171,
+      "weightKg": 65,
+      "nameIdea": "서미",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\래미\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "323c917bf65d",
+      "name": "렌",
+      "category": "마법사",
+      "job": "음영무대감독",
+      "heightCm": 185,
+      "weightKg": 81,
+      "nameIdea": "서렌",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\렌\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "45cb08218b41",
+      "name": "로엔",
+      "category": "마법사",
+      "job": "그림자술사",
+      "heightCm": 183,
+      "weightKg": 70,
+      "nameIdea": "에르반",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\로엔\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "ce25ddb2b6d1",
+      "name": "로일",
+      "category": "마법사",
+      "job": "푸른잉크술사",
+      "heightCm": 179,
+      "weightKg": 76,
+      "nameIdea": "서일",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\로일\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "621ed1bf4891",
+      "name": "루네",
+      "category": "마법사",
+      "job": "인형술사",
+      "heightCm": 156,
+      "weightKg": 46,
+      "nameIdea": "로젤린",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\루네\\01.png",
+      "generated": 10,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "a433af65457e",
+      "name": "루미에르",
+      "category": "마법사",
+      "job": "점성술사",
+      "heightCm": 172,
+      "weightKg": 56,
+      "nameIdea": "에스텔",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\루미에르\\01.png",
+      "generated": 10,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "b7a91990ebc6",
+      "name": "리스",
+      "category": "마법사",
+      "job": "공간 접합사",
+      "heightCm": 178,
+      "weightKg": 66,
+      "nameIdea": "엘빈",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\리스\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "ba54d922d61f",
+      "name": "리엔",
+      "category": "마법사",
+      "job": "공명의 마도사",
+      "heightCm": 164,
+      "weightKg": 52,
+      "nameIdea": "한여울",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\리엔\\01.png",
+      "generated": 10,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "fcdec2c08548",
+      "name": "릴리안",
+      "category": "마법사",
+      "job": "수면술사",
+      "heightCm": 168,
+      "weightKg": 54,
+      "nameIdea": "라일라",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\릴리안\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "974d7e43f473",
+      "name": "모렌",
+      "category": "마법사",
+      "job": "모래시계술사",
+      "heightCm": 175,
+      "weightKg": 65,
+      "nameIdea": "가브리엘",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\모렌\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "ed57047b8c1d",
+      "name": "모아",
+      "category": "마법사",
+      "job": "종이 마법사",
+      "heightCm": 158,
+      "weightKg": 48,
+      "nameIdea": "미모사",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\모아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "89e276490c8e",
+      "name": "미레아",
+      "category": "마법사",
+      "job": "거울술사",
+      "heightCm": 170,
+      "weightKg": 55,
+      "nameIdea": "세레나",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\미레아\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "90de22373a2e",
+      "name": "베라",
+      "category": "마법사",
+      "job": "저주술사",
+      "heightCm": 174,
+      "weightKg": 58,
+      "nameIdea": "베르디아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\베라\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "ff858fa77a69",
+      "name": "베아",
+      "category": "마법사",
+      "job": "은종봉인관",
+      "heightCm": 174,
+      "weightKg": 63,
+      "nameIdea": "진아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\베아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "e229664947ed",
+      "name": "서하",
+      "category": "마법사",
+      "job": "봉인술사",
+      "heightCm": 163,
+      "weightKg": 51,
+      "nameIdea": "윤예서",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\서하\\01.png",
+      "generated": 10,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "f5249adf9453",
+      "name": "수인",
+      "category": "마법사",
+      "job": "거리접기술사",
+      "heightCm": 160,
+      "weightKg": 57,
+      "nameIdea": "별인",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\수인\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a0250e59d24a",
+      "name": "아셀라",
+      "category": "마법사",
+      "job": "서리 결계사",
+      "heightCm": 168,
+      "weightKg": 53,
+      "nameIdea": "루시엘",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\아셀라\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "afb75903fa16",
+      "name": "에다",
+      "category": "마법사",
+      "job": "중력술사",
+      "heightCm": 171,
+      "weightKg": 56,
+      "nameIdea": "에델린",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\에다\\01.png",
+      "generated": 47,
+      "pending": 9,
+      "nextSlot": "1타 시작",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면",
+        "복장 상세",
+        "장신구 상세"
+      ]
+    },
+    {
+      "id": "93ee2e9cb5a7",
+      "name": "은설",
+      "category": "마법사",
+      "job": "서리 자수사",
+      "heightCm": 166,
+      "weightKg": 52,
+      "nameIdea": "백유화",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\은설\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "d248ab1c6193",
+      "name": "은탁",
+      "category": "마법사",
+      "job": "결정감정사",
+      "heightCm": 182,
+      "weightKg": 75,
+      "nameIdea": "서탁",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\은탁\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "b176927a21e5",
+      "name": "제니아",
+      "category": "마법사",
+      "job": "향기 마녀",
+      "heightCm": 170,
+      "weightKg": 57,
+      "nameIdea": "루비아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\제니아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "7d56de7d8d42",
+      "name": "초희",
+      "category": "마법사",
+      "job": "물거울화가",
+      "heightCm": 163,
+      "weightKg": 56,
+      "nameIdea": "별희",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\초희\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "8cf9dfb1a43c",
+      "name": "칼릭",
+      "category": "마법사",
+      "job": "유성 연구자",
+      "heightCm": 185,
+      "weightKg": 77,
+      "nameIdea": "제라드",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\칼릭\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "c50e55641164",
+      "name": "하나린",
+      "category": "마법사",
+      "job": "빗방울서기관",
+      "heightCm": 166,
+      "weightKg": 61,
+      "nameIdea": "로린",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\하나린\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "535259d847e0",
+      "name": "하림",
+      "category": "마법사",
+      "job": "우산술사",
+      "heightCm": 165,
+      "weightKg": 53,
+      "nameIdea": "서우림",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\하림\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "8cd93728540f",
+      "name": "한결",
+      "category": "마법사",
+      "job": "조석천문관",
+      "heightCm": 176,
+      "weightKg": 70,
+      "nameIdea": "서결",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\마법사\\한결\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "9b8256663cc6",
+      "name": "그레이",
+      "category": "암살자",
+      "job": "안개 정찰자",
+      "heightCm": 181,
+      "weightKg": 77,
+      "nameIdea": "코르빈",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\그레이\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "d7224cbb7756",
+      "name": "레나",
+      "category": "암살자",
+      "job": "와이어도적",
+      "heightCm": 162,
+      "weightKg": 51,
+      "nameIdea": "니시아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\레나\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "4f4c28cc8496",
+      "name": "레온",
+      "category": "암살자",
+      "job": "그림자 배우",
+      "heightCm": 182,
+      "weightKg": 72,
+      "nameIdea": "세드릭",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\레온\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "7a36b1a061b0",
+      "name": "리온",
+      "category": "암살자",
+      "job": "도시 잠행자",
+      "heightCm": 177,
+      "weightKg": 69,
+      "nameIdea": "자일",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\리온\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a20af49af9eb",
+      "name": "비연",
+      "category": "암살자",
+      "job": "꽃잎 무희",
+      "heightCm": 168,
+      "weightKg": 54,
+      "nameIdea": "문채린",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\비연\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "d825a8ab4135",
+      "name": "설아",
+      "category": "암살자",
+      "job": "백면 잠입자",
+      "heightCm": 165,
+      "weightKg": 53,
+      "nameIdea": "연수빈",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\설아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "ff4a4e5a0b64",
+      "name": "세아",
+      "category": "암살자",
+      "job": "야행 무희",
+      "heightCm": 171,
+      "weightKg": 59,
+      "nameIdea": "나일라",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\세아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "61ebb1e903a6",
+      "name": "에른",
+      "category": "암살자",
+      "job": "쌍검 암살자",
+      "heightCm": 179,
+      "weightKg": 72,
+      "nameIdea": "라센",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\에른\\01.png",
+      "generated": 12,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "95cb7768e1bc",
+      "name": "율",
+      "category": "암살자",
+      "job": "잔향 수집가",
+      "heightCm": 180,
+      "weightKg": 70,
+      "nameIdea": "류건",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\율\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "587a34bb55e5",
+      "name": "이나",
+      "category": "암살자",
+      "job": "붉은 장막",
+      "heightCm": 173,
+      "weightKg": 58,
+      "nameIdea": "홍이령",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\이나\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "7cefe2472b97",
+      "name": "이브",
+      "category": "암살자",
+      "job": "암살자",
+      "heightCm": 167,
+      "weightKg": 54,
+      "nameIdea": "에블린",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\이브\\01.png",
+      "generated": 12,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "95fb051de297",
+      "name": "이슬레인",
+      "category": "암살자",
+      "job": "세검 암살자",
+      "heightCm": 173,
+      "weightKg": 57,
+      "nameIdea": "루실",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\이슬레인\\01.png",
+      "generated": 12,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "dc2108fa5189",
+      "name": "카인",
+      "category": "암살자",
+      "job": "암야 추적자",
+      "heightCm": 184,
+      "weightKg": 79,
+      "nameIdea": "라울",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\카인\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "0066448e637c",
+      "name": "하나",
+      "category": "암살자",
+      "job": "기억 도둑",
+      "heightCm": 166,
+      "weightKg": 52,
+      "nameIdea": "서현아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\암살자\\하나\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "c25b64038233",
+      "name": "도미닉",
+      "category": "성직자",
+      "job": "순례 사제",
+      "heightCm": 184,
+      "weightKg": 76,
+      "nameIdea": "마르셀",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\성직자\\도미닉\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "d444ef086126",
+      "name": "라파엘",
+      "category": "성직자",
+      "job": "수도원 의관",
+      "heightCm": 181,
+      "weightKg": 74,
+      "nameIdea": "엘리오",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\성직자\\라파엘\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "c35d45ef5909",
+      "name": "마티아",
+      "category": "성직자",
+      "job": "종지기",
+      "heightCm": 175,
+      "weightKg": 65,
+      "nameIdea": "루벤",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\성직자\\마티아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a9d40d24c67e",
+      "name": "베넬",
+      "category": "성직자",
+      "job": "서약 기록관",
+      "heightCm": 183,
+      "weightKg": 73,
+      "nameIdea": "에드윈",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\성직자\\베넬\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "43ebdb92f7ef",
+      "name": "소담",
+      "category": "성직자",
+      "job": "매듭 기도사",
+      "heightCm": 158,
+      "weightKg": 48,
+      "nameIdea": "백소은",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\성직자\\소담\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "1d08c4ed9f5e",
+      "name": "엘로아",
+      "category": "성직자",
+      "job": "성가대 지휘자",
+      "heightCm": 162,
+      "weightKg": 51,
+      "nameIdea": "리비아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\성직자\\엘로아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "805445426adc",
+      "name": "윤슬",
+      "category": "성직자",
+      "job": "우물 사제",
+      "heightCm": 166,
+      "weightKg": 53,
+      "nameIdea": "정하온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\성직자\\윤슬\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "7175b70cbf94",
+      "name": "은비",
+      "category": "성직자",
+      "job": "학의 무녀",
+      "heightCm": 169,
+      "weightKg": 55,
+      "nameIdea": "서은채",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\성직자\\은비\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "ef9904c548f8",
+      "name": "이솔",
+      "category": "성직자",
+      "job": "달빛 수녀",
+      "heightCm": 167,
+      "weightKg": 54,
+      "nameIdea": "한가을",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\성직자\\이솔\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "2a77a1285251",
+      "name": "카르멘",
+      "category": "성직자",
+      "job": "잿불 사제",
+      "heightCm": 173,
+      "weightKg": 64,
+      "nameIdea": "솔레나",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\성직자\\카르멘\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "d55f7dbfec93",
+      "name": "가희",
+      "category": "소환사",
+      "job": "왕실사육사",
+      "heightCm": 168,
+      "weightKg": 62,
+      "nameIdea": "서희",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\가희\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "333af68ff5db",
+      "name": "니콜",
+      "category": "소환사",
+      "job": "태엽 소환사",
+      "heightCm": 174,
+      "weightKg": 67,
+      "nameIdea": "비센트",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\니콜\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "ae5735a1d0f4",
+      "name": "단아",
+      "category": "소환사",
+      "job": "우물번역가",
+      "heightCm": 165,
+      "weightKg": 57,
+      "nameIdea": "은아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\단아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0261",
+      "name": "도겸",
+      "category": "소환사",
+      "job": "수호령술사",
+      "heightCm": 186,
+      "weightKg": 82,
+      "nameIdea": "서겸",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\도겸\\01.png",
+      "generated": 9,
+      "pending": 32,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "복장 상세"
+      ]
+    },
+    {
+      "id": "d5e00f4af980",
+      "name": "라심",
+      "category": "소환사",
+      "job": "모래수호자",
+      "heightCm": 182,
+      "weightKg": 79,
+      "nameIdea": "서심",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\라심\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "97e6c9db057b",
+      "name": "로랑",
+      "category": "소환사",
+      "job": "종이극작가",
+      "heightCm": 176,
+      "weightKg": 73,
+      "nameIdea": "서랑",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\로랑\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "513bc7944b8c",
+      "name": "로아",
+      "category": "소환사",
+      "job": "눈토끼 소환사",
+      "heightCm": 157,
+      "weightKg": 47,
+      "nameIdea": "리네트",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\로아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "5b3463d5b552",
+      "name": "리오넬",
+      "category": "소환사",
+      "job": "성좌 사육사",
+      "heightCm": 189,
+      "weightKg": 91,
+      "nameIdea": "아스란",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\리오넬\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a6effdc9fdd8",
+      "name": "메이린",
+      "category": "소환사",
+      "job": "비단 나비술사",
+      "heightCm": 166,
+      "weightKg": 52,
+      "nameIdea": "화린",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\메이린\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "494c03b2a781",
+      "name": "모은",
+      "category": "소환사",
+      "job": "길쌈소환사",
+      "heightCm": 160,
+      "weightKg": 54,
+      "nameIdea": "서은",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\모은\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "685e9383d494",
+      "name": "설원",
+      "category": "소환사",
+      "job": "여명목동",
+      "heightCm": 174,
+      "weightKg": 67,
+      "nameIdea": "서원",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\설원\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "db323352627a",
+      "name": "세르안",
+      "category": "소환사",
+      "job": "쌍수 소환사",
+      "heightCm": 181,
+      "weightKg": 73,
+      "nameIdea": "칼리온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\세르안\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "43ea6f92cde1",
+      "name": "아라",
+      "category": "소환사",
+      "job": "산호 조련사",
+      "heightCm": 162,
+      "weightKg": 54,
+      "nameIdea": "연보라",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\아라\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a9022d7d3b86",
+      "name": "에밀",
+      "category": "소환사",
+      "job": "눈길선도자",
+      "heightCm": 190,
+      "weightKg": 81,
+      "nameIdea": "은밀",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\에밀\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "13592c4e465a",
+      "name": "이오",
+      "category": "소환사",
+      "job": "구름 목동",
+      "heightCm": 159,
+      "weightKg": 50,
+      "nameIdea": "미엘",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\이오\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "d3046875ffaa",
+      "name": "이한",
+      "category": "소환사",
+      "job": "녹음의 계약자",
+      "heightCm": 184,
+      "weightKg": 75,
+      "nameIdea": "류현진",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\이한\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "021cd4798668",
+      "name": "제드",
+      "category": "소환사",
+      "job": "용암 조련사",
+      "heightCm": 183,
+      "weightKg": 85,
+      "nameIdea": "카르도",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\제드\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "b7e7c19de0ce",
+      "name": "조엘",
+      "category": "소환사",
+      "job": "우체국조련사",
+      "heightCm": 179,
+      "weightKg": 72,
+      "nameIdea": "서엘",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\조엘\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "4282ce9dd56e",
+      "name": "초연",
+      "category": "소환사",
+      "job": "화원지기",
+      "heightCm": 165,
+      "weightKg": 53,
+      "nameIdea": "남예진",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\초연\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "61da5283365b",
+      "name": "현우",
+      "category": "소환사",
+      "job": "먹그림 술사",
+      "heightCm": 181,
+      "weightKg": 73,
+      "nameIdea": "서지후",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\현우\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "89008e90f7fc",
+      "name": "혜온",
+      "category": "소환사",
+      "job": "갯벌연구자",
+      "heightCm": 171,
+      "weightKg": 61,
+      "nameIdea": "서온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\혜온\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "13009ccd84a1",
+      "name": "환희",
+      "category": "소환사",
+      "job": "골목수호자",
+      "heightCm": 187,
+      "weightKg": 83,
+      "nameIdea": "은희",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\소환사\\환희\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "1e8313a0c4e4",
+      "name": "나래",
+      "category": "격투가",
+      "job": "풍권사",
+      "heightCm": 167,
+      "weightKg": 57,
+      "nameIdea": "은하람",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\나래\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "4a297fb5a7e9",
+      "name": "단우",
+      "category": "격투가",
+      "job": "파동권사",
+      "heightCm": 182,
+      "weightKg": 80,
+      "nameIdea": "서도윤",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\단우\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "f370ff0a6fc7",
+      "name": "라엘",
+      "category": "격투가",
+      "job": "도시 봉술가",
+      "heightCm": 172,
+      "weightKg": 63,
+      "nameIdea": "라비엔",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\라엘\\02_새디자인.png",
+      "generated": 13,
+      "pending": 28,
+      "nextSlot": "기본 대기",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면",
+        "복장 상세",
+        "장신구 상세"
+      ]
+    },
+    {
+      "id": "050163323c7b",
+      "name": "레빈",
+      "category": "격투가",
+      "job": "항만권투가",
+      "heightCm": 181,
+      "weightKg": 77,
+      "nameIdea": "서빈",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\레빈\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "213fbf03f8e6",
+      "name": "루에드",
+      "category": "격투가",
+      "job": "흑도 검사",
+      "heightCm": 182,
+      "weightKg": 76,
+      "nameIdea": "라우렌",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\루에드\\01.png",
+      "generated": 12,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "7d4e59969031",
+      "name": "류하",
+      "category": "격투가",
+      "job": "스트리트 격투가",
+      "heightCm": 166,
+      "weightKg": 56,
+      "nameIdea": "강유빈",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\류하\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "03462113f1ab",
+      "name": "리사",
+      "category": "격투가",
+      "job": "링 복서",
+      "heightCm": 170,
+      "weightKg": 65,
+      "nameIdea": "마리사",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\리사\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "0e22b5f3867e",
+      "name": "반",
+      "category": "격투가",
+      "job": "철벽 투사",
+      "heightCm": 199,
+      "weightKg": 119,
+      "nameIdea": "바론",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\반\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "3dd37624e3bf",
+      "name": "샤린",
+      "category": "격투가",
+      "job": "회전무사",
+      "heightCm": 162,
+      "weightKg": 53,
+      "nameIdea": "타니아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\샤린\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "6213ad71929f",
+      "name": "서린",
+      "category": "격투가",
+      "job": "중량 투사",
+      "heightCm": 171,
+      "weightKg": 62,
+      "nameIdea": "정채은",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\서린\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "1d239d64f399",
+      "name": "수아",
+      "category": "격투가",
+      "job": "유수권사",
+      "heightCm": 169,
+      "weightKg": 60,
+      "nameIdea": "유다인",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\수아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "69d1d87ea0f4",
+      "name": "안톤",
+      "category": "격투가",
+      "job": "지하역권사",
+      "heightCm": 184,
+      "weightKg": 84,
+      "nameIdea": "서톤",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\안톤\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "4e3ad3c9177f",
+      "name": "연지",
+      "category": "격투가",
+      "job": "비연각사",
+      "heightCm": 164,
+      "weightKg": 55,
+      "nameIdea": "표지아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\연지\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "dd403208ffa5",
+      "name": "오칸",
+      "category": "격투가",
+      "job": "모래투사",
+      "heightCm": 176,
+      "weightKg": 73,
+      "nameIdea": "서칸",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\오칸\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "6bf4bcabf82b",
+      "name": "유건",
+      "category": "격투가",
+      "job": "뇌권사",
+      "heightCm": 184,
+      "weightKg": 79,
+      "nameIdea": "서이안",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\유건\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "90024996237a",
+      "name": "유리",
+      "category": "격투가",
+      "job": "시합중재인",
+      "heightCm": 171,
+      "weightKg": 68,
+      "nameIdea": "은리",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\유리\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "1babe52c18cf",
+      "name": "윤아",
+      "category": "격투가",
+      "job": "암벽권사",
+      "heightCm": 162,
+      "weightKg": 57,
+      "nameIdea": "서아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\윤아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "77042d526c28",
+      "name": "적운",
+      "category": "격투가",
+      "job": "홍련 무승",
+      "heightCm": 186,
+      "weightKg": 90,
+      "nameIdea": "무겸",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\적운\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "10cc44e3b9df",
+      "name": "제하",
+      "category": "격투가",
+      "job": "격투가",
+      "heightCm": 178,
+      "weightKg": 70,
+      "nameIdea": "백하준",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\제하\\01.png",
+      "generated": 10,
+      "pending": 31,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "12ad3801e0c3",
+      "name": "지완",
+      "category": "격투가",
+      "job": "지하기예인",
+      "heightCm": 190,
+      "weightKg": 89,
+      "nameIdea": "서완",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\지완\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "79d609ea9eeb",
+      "name": "찬결",
+      "category": "격투가",
+      "job": "빙각사",
+      "heightCm": 183,
+      "weightKg": 76,
+      "nameIdea": "차은결",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\찬결\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "59beed9eab92",
+      "name": "채운",
+      "category": "격투가",
+      "job": "월광기예인",
+      "heightCm": 165,
+      "weightKg": 63,
+      "nameIdea": "은운",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\채운\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "6745cd53fcf4",
+      "name": "청우",
+      "category": "격투가",
+      "job": "의장기예관",
+      "heightCm": 187,
+      "weightKg": 82,
+      "nameIdea": "서우",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\청우\\02_새디자인.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a5da101975a5",
+      "name": "태건",
+      "category": "격투가",
+      "job": "산악 권사",
+      "heightCm": 188,
+      "weightKg": 98,
+      "nameIdea": "진강우",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\태건\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "9bfe2e8f08e6",
+      "name": "태리",
+      "category": "격투가",
+      "job": "조선소권사",
+      "heightCm": 168,
+      "weightKg": 62,
+      "nameIdea": "별리",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\태리\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "56fffd054a6d",
+      "name": "태산",
+      "category": "격투가",
+      "job": "산문 봉술가",
+      "heightCm": 191,
+      "weightKg": 99,
+      "nameIdea": "도강",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\태산\\01.png",
+      "generated": 7,
+      "pending": 34,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "8b21d04fceef",
+      "name": "하진",
+      "category": "격투가",
+      "job": "모래마당 발차기 선수",
+      "heightCm": 159,
+      "weightKg": 58,
+      "nameIdea": "은진",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\격투가\\하진\\02_새디자인.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a2a073421a7b",
+      "name": "가넷",
+      "category": "기술자",
+      "job": "보석 세공사",
+      "heightCm": 163,
+      "weightKg": 54,
+      "nameIdea": "아델라",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\가넷\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "dd7a8dccd9d0",
+      "name": "도원",
+      "category": "기술자",
+      "job": "그늘직조사",
+      "heightCm": 187,
+      "weightKg": 85,
+      "nameIdea": "은원",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\도원\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a1fc9f832209",
+      "name": "라헬",
+      "category": "기술자",
+      "job": "인형시계공",
+      "heightCm": 159,
+      "weightKg": 54,
+      "nameIdea": "서헬",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\라헬\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "69e43a9f27ab",
+      "name": "루온",
+      "category": "기술자",
+      "job": "유리온실기사",
+      "heightCm": 179,
+      "weightKg": 74,
+      "nameIdea": "은온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\루온\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "ae80f966e503",
+      "name": "루카",
+      "category": "기술자",
+      "job": "전파 탐색사",
+      "heightCm": 161,
+      "weightKg": 52,
+      "nameIdea": "페니",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\루카\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "5eae6988ca45",
+      "name": "리프",
+      "category": "기술자",
+      "job": "수중정원사",
+      "heightCm": 184,
+      "weightKg": 78,
+      "nameIdea": "서프",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\리프\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "347a724fe4f7",
+      "name": "미란",
+      "category": "기술자",
+      "job": "연착조사관",
+      "heightCm": 171,
+      "weightKg": 63,
+      "nameIdea": "서란",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\미란\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "e02f950a0aca",
+      "name": "비올라",
+      "category": "기술자",
+      "job": "광학 기사",
+      "heightCm": 168,
+      "weightKg": 55,
+      "nameIdea": "셀리나",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\비올라\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "b8af39e9e16e",
+      "name": "세나",
+      "category": "기술자",
+      "job": "현장 기술자",
+      "heightCm": 165,
+      "weightKg": 54,
+      "nameIdea": "이다온",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\세나\\01.png",
+      "generated": 10,
+      "pending": 32,
+      "nextSlot": "복장 상세",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면"
+      ]
+    },
+    {
+      "id": "cfb6bcf45942",
+      "name": "시아",
+      "category": "기술자",
+      "job": "전차기록사",
+      "heightCm": 165,
+      "weightKg": 59,
+      "nameIdea": "별아",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\시아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "fa22d3d3ab55",
+      "name": "신우",
+      "category": "기술자",
+      "job": "구조 기술자",
+      "heightCm": 183,
+      "weightKg": 83,
+      "nameIdea": "권지호",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\신우\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "0dd2b34a02c0",
+      "name": "아르노",
+      "category": "기술자",
+      "job": "부표기술자",
+      "heightCm": 176,
+      "weightKg": 75,
+      "nameIdea": "서노",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\아르노\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "c072669e30c0",
+      "name": "에녹",
+      "category": "기술자",
+      "job": "자력 공학자",
+      "heightCm": 185,
+      "weightKg": 76,
+      "nameIdea": "레오니드",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\에녹\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "4922a1a53c44",
+      "name": "여운",
+      "category": "기술자",
+      "job": "인형 수선사",
+      "heightCm": 179,
+      "weightKg": 67,
+      "nameIdea": "문시우",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\여운\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "737c723d4ba4",
+      "name": "온유",
+      "category": "기술자",
+      "job": "열매관측사",
+      "heightCm": 168,
+      "weightKg": 57,
+      "nameIdea": "서유",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\온유\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "297c8f961b96",
+      "name": "유라",
+      "category": "기술자",
+      "job": "야간 운전사",
+      "heightCm": 169,
+      "weightKg": 56,
+      "nameIdea": "강하진",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\유라\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "b199c896be7f",
+      "name": "재인",
+      "category": "기술자",
+      "job": "전력관리사",
+      "heightCm": 162,
+      "weightKg": 53,
+      "nameIdea": "은인",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\재인\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a278721bf83b",
+      "name": "진하",
+      "category": "기술자",
+      "job": "무대설계사",
+      "heightCm": 190,
+      "weightKg": 83,
+      "nameIdea": "로하",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\진하\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "32d2fb6a33be",
+      "name": "태오",
+      "category": "기술자",
+      "job": "증기관",
+      "heightCm": 193,
+      "weightKg": 112,
+      "nameIdea": "마도진",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\태오\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "2287b9c9ef24",
+      "name": "하늬",
+      "category": "기술자",
+      "job": "기상 관측사",
+      "heightCm": 166,
+      "weightKg": 58,
+      "nameIdea": "나해원",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\하늬\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "1abd4b4db775",
+      "name": "해준",
+      "category": "기술자",
+      "job": "풍력 정비사",
+      "heightCm": 178,
+      "weightKg": 75,
+      "nameIdea": "이준혁",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기술자\\해준\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "4e42401262e7",
+      "name": "단비",
+      "category": "기공사",
+      "job": "축음기공사",
+      "heightCm": 165,
+      "weightKg": 57,
+      "nameIdea": "서비",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\단비\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "69b4b1050084",
+      "name": "담희",
+      "category": "기공사",
+      "job": "기류조각가",
+      "heightCm": 162,
+      "weightKg": 56,
+      "nameIdea": "로희",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\담희\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "93d772da85dd",
+      "name": "대현",
+      "category": "기공사",
+      "job": "공명승",
+      "heightCm": 184,
+      "weightKg": 76,
+      "nameIdea": "서현",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\대현\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a7eb550f51ad",
+      "name": "류안",
+      "category": "기공사",
+      "job": "조류기공사",
+      "heightCm": 162,
+      "weightKg": 58,
+      "nameIdea": "서안",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\류안\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "48ed453ce7ae",
+      "name": "리한",
+      "category": "기공사",
+      "job": "박동가",
+      "heightCm": 175,
+      "weightKg": 73,
+      "nameIdea": "서한",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\리한\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "94e98bfe2ba3",
+      "name": "모란",
+      "category": "기공사",
+      "job": "환등기공사",
+      "heightCm": 159,
+      "weightKg": 51,
+      "nameIdea": "은란",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\모란\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "15c43373de5d",
+      "name": "무하",
+      "category": "기공사",
+      "job": "백설권사",
+      "heightCm": 187,
+      "weightKg": 83,
+      "nameIdea": "은하",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\무하\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "cbb29e4deb28",
+      "name": "미리",
+      "category": "기공사",
+      "job": "비단결사",
+      "heightCm": 159,
+      "weightKg": 53,
+      "nameIdea": "서리",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\미리\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "0a7a2fc226ff",
+      "name": "민서",
+      "category": "기공사",
+      "job": "자력기공사",
+      "heightCm": 173,
+      "weightKg": 66,
+      "nameIdea": "서서",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\민서\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "fd814a55abf6",
+      "name": "사하르",
+      "category": "기공사",
+      "job": "잿빛권승",
+      "heightCm": 178,
+      "weightKg": 77,
+      "nameIdea": "서르",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\사하르\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "018a3cbee217",
+      "name": "설휘",
+      "category": "기공사",
+      "job": "서리숨결사",
+      "heightCm": 170,
+      "weightKg": 60,
+      "nameIdea": "서휘",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\설휘\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "b8b0313c8387",
+      "name": "시후",
+      "category": "기공사",
+      "job": "빛굴절사",
+      "heightCm": 190,
+      "weightKg": 88,
+      "nameIdea": "서후",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\시후\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "2aaef63e57f6",
+      "name": "아진",
+      "category": "기공사",
+      "job": "공명유도사",
+      "heightCm": 165,
+      "weightKg": 55,
+      "nameIdea": "별진",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\아진\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "b81a6809d8c1",
+      "name": "오름",
+      "category": "기공사",
+      "job": "뇌광권사",
+      "heightCm": 184,
+      "weightKg": 82,
+      "nameIdea": "서름",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\오름\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "f300df690399",
+      "name": "유담",
+      "category": "기공사",
+      "job": "잔광투사",
+      "heightCm": 178,
+      "weightKg": 71,
+      "nameIdea": "서담",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\유담\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "f1e6e8d36ab0",
+      "name": "윤재",
+      "category": "기공사",
+      "job": "호흡조율사",
+      "heightCm": 173,
+      "weightKg": 64,
+      "nameIdea": "은재",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\윤재\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "0f086184c418",
+      "name": "윤호",
+      "category": "기공사",
+      "job": "산울림사",
+      "heightCm": 181,
+      "weightKg": 76,
+      "nameIdea": "서호",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\윤호\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "3e08b9c3795d",
+      "name": "이나경",
+      "category": "기공사",
+      "job": "진주기공사",
+      "heightCm": 170,
+      "weightKg": 59,
+      "nameIdea": "은경",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\이나경\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "08f12c476d42",
+      "name": "자운",
+      "category": "기공사",
+      "job": "열기행자",
+      "heightCm": 181,
+      "weightKg": 78,
+      "nameIdea": "서운",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\자운\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "55c8ad73a2c6",
+      "name": "현결",
+      "category": "기공사",
+      "job": "청음투사",
+      "heightCm": 187,
+      "weightKg": 81,
+      "nameIdea": "은결",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\기공사\\현결\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "5481a2beb947",
+      "name": "거산",
+      "category": "봉술가",
+      "job": "산길순례자",
+      "heightCm": 184,
+      "weightKg": 78,
+      "nameIdea": "서산",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\봉술가\\거산\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "2f723615b5f5",
+      "name": "다혜",
+      "category": "봉술가",
+      "job": "철도기예사",
+      "heightCm": 170,
+      "weightKg": 62,
+      "nameIdea": "서혜",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\봉술가\\다혜\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "93b50696881e",
+      "name": "로건",
+      "category": "봉술가",
+      "job": "왕궁정원사",
+      "heightCm": 189,
+      "weightKg": 83,
+      "nameIdea": "서건",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\봉술가\\로건\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "0aa69cbec113",
+      "name": "서율",
+      "category": "봉술가",
+      "job": "경계석지기",
+      "heightCm": 178,
+      "weightKg": 73,
+      "nameIdea": "별율",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\봉술가\\서율\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "b9eeac65aed5",
+      "name": "소진",
+      "category": "봉술가",
+      "job": "설원발굴가",
+      "heightCm": 164,
+      "weightKg": 58,
+      "nameIdea": "서진",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\봉술가\\소진\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "315ecb02d73b",
+      "name": "유영",
+      "category": "봉술가",
+      "job": "염전봉술가",
+      "heightCm": 159,
+      "weightKg": 54,
+      "nameIdea": "서영",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\봉술가\\유영\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "d23113e0cbc1",
+      "name": "진솔",
+      "category": "봉술가",
+      "job": "종각순찰관",
+      "heightCm": 173,
+      "weightKg": 61,
+      "nameIdea": "서솔",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\봉술가\\진솔\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "7588abc34a51",
+      "name": "케인",
+      "category": "봉술가",
+      "job": "유랑곤봉수",
+      "heightCm": 181,
+      "weightKg": 80,
+      "nameIdea": "서인",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\봉술가\\케인\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "f989f36799f2",
+      "name": "타밀",
+      "category": "봉술가",
+      "job": "우물계량인",
+      "heightCm": 175,
+      "weightKg": 74,
+      "nameIdea": "서밀",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\봉술가\\타밀\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "3d29ecfaa409",
+      "name": "하영",
+      "category": "봉술가",
+      "job": "천막지기",
+      "heightCm": 167,
+      "weightKg": 57,
+      "nameIdea": "은영",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\봉술가\\하영\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "f7d3ce0ea487",
+      "name": "노을",
+      "category": "쌍검사",
+      "job": "사막검무희",
+      "heightCm": 161,
+      "weightKg": 57,
+      "nameIdea": "서을",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\쌍검사\\노을\\01.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "58c356f17746",
+      "name": "란주",
+      "category": "쌍검사",
+      "job": "문지방검사",
+      "heightCm": 175,
+      "weightKg": 64,
+      "nameIdea": "서주",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\쌍검사\\란주\\01.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "e8ab1e94cb32",
+      "name": "수경",
+      "category": "쌍검사",
+      "job": "유리검객",
+      "heightCm": 172,
+      "weightKg": 65,
+      "nameIdea": "서경",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\쌍검사\\수경\\01.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "c8509383b5b2",
+      "name": "이화",
+      "category": "쌍검사",
+      "job": "백로쌍검사",
+      "heightCm": 167,
+      "weightKg": 62,
+      "nameIdea": "서화",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\쌍검사\\이화\\01.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "5b50e2f04fdd",
+      "name": "잰",
+      "category": "쌍검사",
+      "job": "파도극단원",
+      "heightCm": 189,
+      "weightKg": 80,
+      "nameIdea": "서잰",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\쌍검사\\잰\\01.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "0d668443abff",
+      "name": "지율",
+      "category": "쌍검사",
+      "job": "가면극검사",
+      "heightCm": 183,
+      "weightKg": 75,
+      "nameIdea": "은율",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\쌍검사\\지율\\01.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "0bdcccf8d7be",
+      "name": "카몬",
+      "category": "쌍검사",
+      "job": "전표배달검사",
+      "heightCm": 180,
+      "weightKg": 77,
+      "nameIdea": "서몬",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\쌍검사\\카몬\\01.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "35ab98f23f4a",
+      "name": "헬드",
+      "category": "쌍검사",
+      "job": "쌍봉지기",
+      "heightCm": 186,
+      "weightKg": 82,
+      "nameIdea": "서드",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\쌍검사\\헬드\\01.png",
+      "generated": 8,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "5e3edae33c5f",
+      "name": "루나",
+      "category": "음유시인",
+      "job": "달빛 하프 연주자",
+      "heightCm": 171,
+      "weightKg": 56,
+      "nameIdea": "이셀라",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\음유시인\\루나\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "48d5e0ea8080",
+      "name": "리델",
+      "category": "음유시인",
+      "job": "지휘자",
+      "heightCm": 183,
+      "weightKg": 76,
+      "nameIdea": "오스카",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\음유시인\\리델\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a6cb817027d9",
+      "name": "미르",
+      "category": "음유시인",
+      "job": "유랑 악사",
+      "heightCm": 177,
+      "weightKg": 69,
+      "nameIdea": "엘리안",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\음유시인\\미르\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "aa8c68179e77",
+      "name": "소율",
+      "category": "음유시인",
+      "job": "풍경 연주자",
+      "heightCm": 161,
+      "weightKg": 50,
+      "nameIdea": "유은별",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\음유시인\\소율\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "303052e6b30a",
+      "name": "아리아",
+      "category": "음유시인",
+      "job": "오페라 가수",
+      "heightCm": 174,
+      "weightKg": 62,
+      "nameIdea": "로잔느",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\음유시인\\아리아\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "9ac33d8123df",
+      "name": "연화",
+      "category": "음유시인",
+      "job": "비파 연주자",
+      "heightCm": 169,
+      "weightKg": 56,
+      "nameIdea": "심채연",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\음유시인\\연화\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "f2f930ef5dfb",
+      "name": "제온",
+      "category": "음유시인",
+      "job": "재즈 악사",
+      "heightCm": 185,
+      "weightKg": 81,
+      "nameIdea": "빈센트",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\음유시인\\제온\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "5ab2c62640d6",
+      "name": "키르",
+      "category": "음유시인",
+      "job": "북 연주자",
+      "heightCm": 186,
+      "weightKg": 87,
+      "nameIdea": "진바",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\음유시인\\키르\\01.png",
+      "generated": 12,
+      "pending": 29,
+      "nextSlot": "허리에 맨 작은 북",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면",
+        "T자세 좌측면",
+        "T자세 우측면",
+        "얼굴 정면",
+        "얼굴 측면",
+        "복장 상세",
+        "장신구 상세"
+      ]
+    },
+    {
+      "id": "9433f946fa27",
+      "name": "하모니",
+      "category": "음유시인",
+      "job": "거리 가수",
+      "heightCm": 162,
+      "weightKg": 53,
+      "nameIdea": "리리안",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\음유시인\\하모니\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "69621db78666",
+      "name": "휘",
+      "category": "음유시인",
+      "job": "대금 연주자",
+      "heightCm": 180,
+      "weightKg": 70,
+      "nameIdea": "한해진",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\음유시인\\휘\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0259",
+      "name": "뇌하",
+      "category": "자연계",
+      "job": "뇌광 능력자",
+      "heightCm": 166,
+      "weightKg": 59,
+      "nameIdea": "솔하",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\자연계\\뇌하\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0257",
+      "name": "마렉",
+      "category": "자연계",
+      "job": "암석 능력자",
+      "heightCm": 196,
+      "weightKg": 114,
+      "nameIdea": "서렉",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\자연계\\마렉\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0254",
+      "name": "무열",
+      "category": "자연계",
+      "job": "잔열 감응자",
+      "heightCm": 185,
+      "weightKg": 87,
+      "nameIdea": "서열",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\자연계\\무열\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0258",
+      "name": "비오라",
+      "category": "자연계",
+      "job": "수목 능력자",
+      "heightCm": 176,
+      "weightKg": 67,
+      "nameIdea": "서라",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\자연계\\비오라\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0260",
+      "name": "설오",
+      "category": "자연계",
+      "job": "빙결 능력자",
+      "heightCm": 188,
+      "weightKg": 84,
+      "nameIdea": "서오",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\자연계\\설오\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0256",
+      "name": "이람",
+      "category": "자연계",
+      "job": "돌개바람 능력자",
+      "heightCm": 180,
+      "weightKg": 72,
+      "nameIdea": "서람",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\자연계\\이람\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0253",
+      "name": "해나",
+      "category": "자연계",
+      "job": "화염 능력자",
+      "heightCm": 174,
+      "weightKg": 65,
+      "nameIdea": "은나",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\자연계\\해나\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    },
+    {
+      "id": "a412acbd0255",
+      "name": "해리",
+      "category": "자연계",
+      "job": "조류 능력자",
+      "heightCm": 168,
+      "weightKg": 61,
+      "nameIdea": "진리",
+      "reference": "E:\\RPG게임 일러스트 모음집\\보관함\\자연계\\해리\\01.png",
+      "generated": 6,
+      "pending": 35,
+      "nextSlot": "T자세 좌측면",
+      "modelViews": [
+        "T자세 정면",
+        "T자세 후면"
+      ]
+    }
+  ]
+}

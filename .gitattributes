@@ -1,0 +1,8 @@
+# Preserve UTF-8 text, binary assets and the source checksums exactly as stored.
+* -text
+*.png binary
+*.webp binary
+*.jpg binary
+*.gif binary
+*.mp4 binary
+*.zip binary

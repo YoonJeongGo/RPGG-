@@ -1,0 +1,668 @@
+[
+  {
+    "character": "격투가/루에드",
+    "key": "head0_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 격투가/루에드 (흑도 검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/격투가/루에드/제작/model/d102d267fb6c-v1.png"
+  },
+  {
+    "character": "격투가/루에드",
+    "key": "head0_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 격투가/루에드 (흑도 검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/격투가/루에드/제작/model/fc0ca09e404a-v1.png"
+  },
+  {
+    "character": "격투가/류하",
+    "key": "head1_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 격투가/류하 (스트리트 격투가). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/격투가/류하/제작/model/3b0a6b6ad206-v1.png"
+  },
+  {
+    "character": "격투가/류하",
+    "key": "head1_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 격투가/류하 (스트리트 격투가). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/격투가/류하/제작/model/7267155a06a8-v1.png"
+  },
+  {
+    "character": "격투가/서린",
+    "key": "head2_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 격투가/서린 (중량 투사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/격투가/서린/제작/model/bdef7ab83964-v1.png"
+  },
+  {
+    "character": "격투가/서린",
+    "key": "head2_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 격투가/서린 (중량 투사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/격투가/서린/제작/model/89f60d69c9c6-v1.png"
+  },
+  {
+    "character": "격투가/유건",
+    "key": "head3_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 격투가/유건 (뇌권사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/격투가/유건/제작/model/0afdbda96209-v1.png"
+  },
+  {
+    "character": "격투가/유건",
+    "key": "head3_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 격투가/유건 (뇌권사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/격투가/유건/제작/model/516747fe4630-v1.png"
+  },
+  {
+    "character": "격투가/제하",
+    "key": "head4_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 격투가/제하 (격투가). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/격투가/제하/제작/model/75946c67b34d-v1.png"
+  },
+  {
+    "character": "격투가/제하",
+    "key": "head4_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 격투가/제하 (격투가). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/격투가/제하/제작/model/6013dd19a834-v1.png"
+  },
+  {
+    "character": "기술자/세나",
+    "key": "head5_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 기술자/세나 (현장 기술자). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/기술자/세나/제작/model/101140242136-v1.png"
+  },
+  {
+    "character": "기술자/세나",
+    "key": "head5_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 기술자/세나 (현장 기술자). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/기술자/세나/제작/model/4510f275d5a3-v1.png"
+  },
+  {
+    "character": "마법사/라희",
+    "key": "head6_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/라희 (화염무희). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/마법사/라희/제작/model/ca1ba6848cb7-v1.png"
+  },
+  {
+    "character": "마법사/라희",
+    "key": "head6_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/라희 (화염무희). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/마법사/라희/제작/model/eb95d64b12e5-v1.png"
+  },
+  {
+    "character": "마법사/로엔",
+    "key": "head7_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/로엔 (그림자술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/마법사/로엔/제작/model/049679726850-v1.png"
+  },
+  {
+    "character": "마법사/로엔",
+    "key": "head7_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/로엔 (그림자술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/마법사/로엔/제작/model/feebfde7c85a-v1.png"
+  },
+  {
+    "character": "마법사/루네",
+    "key": "head8_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/루네 (인형술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/마법사/루네/제작/model/abd6fed06ba7-v1.png"
+  },
+  {
+    "character": "마법사/루네",
+    "key": "head8_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/루네 (인형술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/마법사/루네/제작/model/9c813af3f0dd-v1.png"
+  },
+  {
+    "character": "마법사/루미에르",
+    "key": "head9_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/루미에르 (점성술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/마법사/루미에르/제작/model/192ebdc3c81f-v1.png"
+  },
+  {
+    "character": "마법사/루미에르",
+    "key": "head9_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/루미에르 (점성술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/마법사/루미에르/제작/model/ad82ed6ef318-v1.png"
+  },
+  {
+    "character": "마법사/리엔",
+    "key": "head10_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/리엔 (공명의 마도사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/마법사/리엔/제작/model/f3f9d5f05c6b-v1.png"
+  },
+  {
+    "character": "마법사/리엔",
+    "key": "head10_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/리엔 (공명의 마도사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/마법사/리엔/제작/model/2bbec823213c-v1.png"
+  },
+  {
+    "character": "마법사/미레아",
+    "key": "head11_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/미레아 (거울술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/마법사/미레아/제작/model/35094b4a64f1-v1.png"
+  },
+  {
+    "character": "마법사/미레아",
+    "key": "head11_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/미레아 (거울술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/마법사/미레아/제작/model/542ba3a22d90-v1.png"
+  },
+  {
+    "character": "마법사/베라",
+    "key": "head12_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/베라 (저주술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/마법사/베라/제작/model/8f483fd78983-v1.png"
+  },
+  {
+    "character": "마법사/베라",
+    "key": "head12_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/베라 (저주술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/마법사/베라/제작/model/022f33f5d304-v1.png"
+  },
+  {
+    "character": "마법사/서하",
+    "key": "head13_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/서하 (봉인술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/마법사/서하/제작/model/3883a9aa2adb-v1.png"
+  },
+  {
+    "character": "마법사/서하",
+    "key": "head13_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/서하 (봉인술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/마법사/서하/제작/model/bf8e6adbdbd2-v1.png"
+  },
+  {
+    "character": "마법사/아셀라",
+    "key": "head14_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/아셀라 (서리 결계사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/마법사/아셀라/제작/model/f58f63398797-v1.png"
+  },
+  {
+    "character": "마법사/아셀라",
+    "key": "head14_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 마법사/아셀라 (서리 결계사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/마법사/아셀라/제작/model/e095f07870fc-v1.png"
+  },
+  {
+    "character": "소환사/세르안",
+    "key": "head16_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 소환사/세르안 (쌍수 소환사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/소환사/세르안/제작/model/4de8252f4228-v1.png"
+  },
+  {
+    "character": "소환사/세르안",
+    "key": "head16_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 소환사/세르안 (쌍수 소환사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/소환사/세르안/제작/model/bafb6ab460f7-v1.png"
+  },
+  {
+    "character": "암살자/레나",
+    "key": "head17_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 암살자/레나 (와이어도적). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/암살자/레나/제작/model/fb987a196374-v1.png"
+  },
+  {
+    "character": "암살자/레나",
+    "key": "head17_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 암살자/레나 (와이어도적). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/암살자/레나/제작/model/4e7854ba0f25-v1.png"
+  },
+  {
+    "character": "암살자/에른",
+    "key": "head18_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 암살자/에른 (쌍검 암살자). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/암살자/에른/제작/model/4fef24f8a3b9-v1.png"
+  },
+  {
+    "character": "암살자/에른",
+    "key": "head18_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 암살자/에른 (쌍검 암살자). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/암살자/에른/제작/model/2c45190e49c1-v1.png"
+  },
+  {
+    "character": "암살자/이브",
+    "key": "head19_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 암살자/이브 (암살자). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/암살자/이브/제작/model/b3cc2e5f61d9-v1.png"
+  },
+  {
+    "character": "암살자/이브",
+    "key": "head19_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 암살자/이브 (암살자). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/암살자/이브/제작/model/5ce9f8a437c0-v1.png"
+  },
+  {
+    "character": "암살자/이슬레인",
+    "key": "head20_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 암살자/이슬레인 (세검 암살자). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/암살자/이슬레인/제작/model/dd57be52a257-v1.png"
+  },
+  {
+    "character": "암살자/이슬레인",
+    "key": "head20_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 암살자/이슬레인 (세검 암살자). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/암살자/이슬레인/제작/model/4f9cb4ca40d4-v1.png"
+  },
+  {
+    "character": "원거리딜러/노엘",
+    "key": "head21_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/노엘 (비환술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/원거리딜러/노엘/제작/model/20fde034bfe4-v1.png"
+  },
+  {
+    "character": "원거리딜러/노엘",
+    "key": "head21_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/노엘 (비환술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/원거리딜러/노엘/제작/model/12041d2b0f31-v1.png"
+  },
+  {
+    "character": "원거리딜러/레나",
+    "key": "head22_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/레나 (마도총사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/원거리딜러/레나/제작/model/a72789bc8525-v1.png"
+  },
+  {
+    "character": "원거리딜러/레나",
+    "key": "head22_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/레나 (마도총사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/원거리딜러/레나/제작/model/d68370063061-v1.png"
+  },
+  {
+    "character": "원거리딜러/레이븐",
+    "key": "head23_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/레이븐 (쌍권총 사수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/원거리딜러/레이븐/제작/model/acf9b6c9230f-v1.png"
+  },
+  {
+    "character": "원거리딜러/레이븐",
+    "key": "head23_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/레이븐 (쌍권총 사수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/원거리딜러/레이븐/제작/model/a0d7b5128d50-v1.png"
+  },
+  {
+    "character": "원거리딜러/로제나",
+    "key": "head24_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/로제나 (마탄 사수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/원거리딜러/로제나/제작/model/228f30afd174-v1.png"
+  },
+  {
+    "character": "원거리딜러/로제나",
+    "key": "head24_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/로제나 (마탄 사수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/원거리딜러/로제나/제작/model/96b21dd51b85-v1.png"
+  },
+  {
+    "character": "원거리딜러/베르니카",
+    "key": "head25_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/베르니카 (명사수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/원거리딜러/베르니카/제작/model/44c1a354a7ac-v1.png"
+  },
+  {
+    "character": "원거리딜러/베르니카",
+    "key": "head25_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/베르니카 (명사수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/원거리딜러/베르니카/제작/model/d57b77adae94-v1.png"
+  },
+  {
+    "character": "원거리딜러/세린",
+    "key": "head26_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/세린 (은밀한 사수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/원거리딜러/세린/제작/model/e599de55604e-v1.png"
+  },
+  {
+    "character": "원거리딜러/세린",
+    "key": "head26_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/세린 (은밀한 사수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/원거리딜러/세린/제작/model/4860b3c024d1-v1.png"
+  },
+  {
+    "character": "원거리딜러/이네스",
+    "key": "head27_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/이네스 (은환 사수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/원거리딜러/이네스/제작/model/2b7b775175db-v1.png"
+  },
+  {
+    "character": "원거리딜러/이네스",
+    "key": "head27_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/이네스 (은환 사수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/원거리딜러/이네스/제작/model/22d00b81502f-v1.png"
+  },
+  {
+    "character": "원거리딜러/키안",
+    "key": "head28_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/키안 (카드술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/원거리딜러/키안/제작/model/57b9e0754e33-v1.png"
+  },
+  {
+    "character": "원거리딜러/키안",
+    "key": "head28_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/키안 (카드술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/원거리딜러/키안/제작/model/b06ae1cd6254-v1.png"
+  },
+  {
+    "character": "원거리딜러/하젤",
+    "key": "head29_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 원거리딜러/하젤 (유격궁수). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/원거리딜러/하젤/제작/model/c10ed29dcbe5-v1.png"
+  },
+  {
+    "character": "전사/나율",
+    "key": "head30_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/나율 (퇴마검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/전사/나율/제작/model/6d916bccd0a4-v1.png"
+  },
+  {
+    "character": "전사/나율",
+    "key": "head30_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/나율 (퇴마검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/전사/나율/제작/model/b23743de1d5c-v1.png"
+  },
+  {
+    "character": "전사/렌카이",
+    "key": "head31_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/렌카이 (발도술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/전사/렌카이/제작/model/5caeeea3c483-v1.png"
+  },
+  {
+    "character": "전사/렌카이",
+    "key": "head31_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/렌카이 (발도술사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/전사/렌카이/제작/model/f12645526a63-v1.png"
+  },
+  {
+    "character": "전사/로웬",
+    "key": "head32_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/로웬 (결투기사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/전사/로웬/제작/model/701e4ab823ff-v1.png"
+  },
+  {
+    "character": "전사/로웬",
+    "key": "head32_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/로웬 (결투기사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/전사/로웬/제작/model/a15474016f0a-v1.png"
+  },
+  {
+    "character": "전사/무진",
+    "key": "head33_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/무진 (사신). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/전사/무진/제작/model/0939ec2c85f3-v1.png"
+  },
+  {
+    "character": "전사/무진",
+    "key": "head33_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/무진 (사신). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/전사/무진/제작/model/baeb6d61a8e5-v1.png"
+  },
+  {
+    "character": "전사/미유",
+    "key": "head34_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/미유 (백야 검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/전사/미유/제작/model/ef99114cabc6-v1.png"
+  },
+  {
+    "character": "전사/미유",
+    "key": "head34_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/미유 (백야 검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/전사/미유/제작/model/ca811d9f5a4a-v1.png"
+  },
+  {
+    "character": "전사/시온",
+    "key": "head35_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/시온 (기동형 검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/전사/시온/제작/model/2448d1eedc5a-v1.png"
+  },
+  {
+    "character": "전사/시온",
+    "key": "head35_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/시온 (기동형 검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/전사/시온/제작/model/609a1fb393d1-v1.png"
+  },
+  {
+    "character": "전사/이겸",
+    "key": "head36_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/이겸 (흑검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/전사/이겸/제작/model/9629f870abcb-v1.png"
+  },
+  {
+    "character": "전사/이겸",
+    "key": "head36_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/이겸 (흑검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/전사/이겸/제작/model/b80fe0f76beb-v1.png"
+  },
+  {
+    "character": "전사/카야",
+    "key": "head37_0",
+    "slot": "얼굴 정면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/카야 (돌격검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One perfectly straight-on, eye level, balanced front view. Look directly forward. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료",
+    "path": "보관함/전사/카야/제작/model/ec260ccdd080-v1.png"
+  },
+  {
+    "character": "전사/카야",
+    "key": "head37_1",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "Make a premium game art head model reference for 전사/카야 (돌격검사). Use only this single attached character as the identity and style source. Match their exact facial identity, age, proportions, skin, eye color and shape, brows, nose and lips, hair color, hair length, hairline, styling and all original head accessories, collar and shoulder details. Maintain the precise Korean RPG hand-painted anime rendering and delicate edges. One clean true side profile looking directly toward the left edge of image. Nose in silhouette, only one eye visible. Preserve unique asymmetries. Neutral face. Large head and neck detail to collarbone and shoulders only, centered. Top of head and hair ornaments fully within frame, with a margin above. One person, no objects, no effects, one single view, no lettering or border, pure white background.",
+    "note": "대표 일러스트를 바탕으로 제작한 두상 참고 자료 · 가려진 옆모습은 추정",
+    "path": "보관함/전사/카야/제작/model/852e7f51a536-v1.png"
+  },
+  {
+    "character": "원거리딜러/하젤",
+    "key": "hazelPortrait",
+    "slot": "얼굴 측면",
+    "group": "model",
+    "prompt": "A matching studio portrait to accompany the attached front-facing portrait. Show this same adult woman looking left in a calm true side profile. Portrait only, from top of head to shoulders. Keep the same soft brown layered hair with a little silver leaf clip, delicate eyes, small drop pendant, dark leather jacket collar and the fine Korean painted anime portrait style. Neutral expression and plain white background. No words.",
+    "note": "정면 두상을 바탕으로 제작한 옆얼굴 시안",
+    "path": "보관함/원거리딜러/하젤/제작/model/bd8cbe0b6de4-v1.png"
+  }
+]

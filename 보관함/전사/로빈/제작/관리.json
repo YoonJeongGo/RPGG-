@@ -1,0 +1,134 @@
+{
+  "heightCm": 168,
+  "weightKg": 59,
+  "nameIdea": "엘로디",
+  "job": "숲의 파수꾼",
+  "stage": "",
+  "description": "나무에 새겨진 낡은 약속을 지키고 있다. 나무가 자라 문장이 갈라질 때마다 오래된 글자에 손을 얹고 잊힌 뒷말을 외운다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "aaa5da099809",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/aaa5da099809-v1.png",
+      "version": 1,
+      "family": "2aa2830e1bfb",
+      "note": "대표 일러스트 기준 장갑 검수",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:03",
+      "artKey": "sleeve65_0",
+      "prompt": "Precise small local costume edit of the first attached image ONLY. It is final, except for gloves. Match just the gloves to the second image as follows: both hands wear dark brown leather fingerless gloves to match her bracers. Expose all five pink fingertips only, the palm and base of hand covered in dark brown leather. Keep both HANDS exact same pose, thumb on top and all five fingers separated. Front view showing the palms. Perfect horizontal T pose, square pure white frame, one full body with margin past toes and fingertips. Keep all other details including face, hair, body, boots and arm proportions unchanged. No extra items, no writing.",
+      "reference": "01.png"
+    },
+    {
+      "id": "6570eba2e741",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/6570eba2e741-v1.png",
+      "version": 1,
+      "family": "c7993e2e0f47",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:03",
+      "artKey": "new65_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 전사/로빈 · 숲의 파수꾼, 붉은 땋은 머리, 녹색 두건과 갈색 가죽 경갑. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "1da285fbc895",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/1da285fbc895-v1.png",
+      "version": 1,
+      "family": "bf4e87ea8e84",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:15:49",
+      "artKey": "b104",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "5b5b304b9e87",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/1da285fbc895-v1.png",
+      "version": 1,
+      "family": "ca0d7e3c1c44",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:15:49",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b104"
+    },
+    {
+      "id": "82503f498780",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/1da285fbc895-v1.png",
+      "version": 1,
+      "family": "9b15aeb47174",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:15:49",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b104"
+    },
+    {
+      "id": "ab7ce20fdb10",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/1da285fbc895-v1.png",
+      "version": 1,
+      "family": "e982bbdfb9d4",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:15:49",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b104"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "나뭇잎 방패"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "b81f5fd62ace",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "초록 장벽",
+      "스킬 설명": "잎사귀가 서로 포개져 동료를 가린다",
+      "스킬 콘셉트": "숲의 파수꾼 · 나뭇잎 방패"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n65",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: woman, 로빈 · 숲의 파수꾼. 붉은 땋은 머리, 녹색 두건과 갈색 가죽 경갑. Unique signature accessory or familiar: 나뭇잎 방패. Personality and mood: 나무에 새겨진 낡은 약속을 지키고 있다. Subtle local magic accent only. Pose: confident three-quarter stance. Keep silhouette readable.",
+  "reference": "보관함\\마법사\\에다\\01.png"
+}

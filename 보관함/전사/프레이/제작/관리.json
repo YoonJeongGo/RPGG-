@@ -1,0 +1,150 @@
+{
+  "heightCm": 179,
+  "weightKg": 76,
+  "nameIdea": "아스트리드",
+  "job": "서리 도끼전사",
+  "stage": "",
+  "description": "유빙에 새겨진 문양을 따라 옛 선단의 흔적을 찾는다. 문양을 종이에 옮겨 겹쳐 보니 오래된 식탁의 자리 배치가 나왔다. 가장자리에 아버지의 자리가 있다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "c2c50fe545b3",
+      "group": "gear",
+      "slot": "커다란 청색 양날 전투도끼",
+      "name": "커다란 청색 양날 전투도끼.png",
+      "file": "제작/gear/c2c50fe545b3-v1.png",
+      "version": 1,
+      "family": "fafdd02ac8e8",
+      "note": "대표 일러스트 기반 장비 단독 시안",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T19:28:47",
+      "artKey": "gear6",
+      "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 커다란 청색 양날 전투도끼 from 프레이. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering.",
+      "reference": "01.png"
+    },
+    {
+      "id": "c7bcc9017875",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/c7bcc9017875-v1.png",
+      "version": 1,
+      "family": "de6895f25dc3",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T19:30:14",
+      "artKey": "new106_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 전사/프레이 · 서리 도끼전사, 단단한 체격, 옆을 땋은 백금발과 푸른 눈, 청회색 모피 갑옷과 가죽 부츠. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "eab93add96e4",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/eab93add96e4-v1.png",
+      "version": 1,
+      "family": "0a360c3a82e3",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T19:30:14",
+      "artKey": "new106_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 전사/프레이 · 서리 도끼전사, 단단한 체격, 옆을 땋은 백금발과 푸른 눈, 청회색 모피 갑옷과 가죽 부츠. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "20de66d19529",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/20de66d19529-v1.png",
+      "version": 1,
+      "family": "09461d8de5a3",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:23:07",
+      "artKey": "b145",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "c2695d07a93c",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/20de66d19529-v1.png",
+      "version": 1,
+      "family": "afb1f0921ebf",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:23:07",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b145"
+    },
+    {
+      "id": "1e29105f9e12",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/20de66d19529-v1.png",
+      "version": 1,
+      "family": "bd922787e7a8",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:23:07",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b145"
+    },
+    {
+      "id": "9ede7bff8ce4",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/20de66d19529-v1.png",
+      "version": 1,
+      "family": "b2914c367686",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:23:07",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b145"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "커다란 청색 양날 전투도끼"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "6290186e0446",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "빙하의 노래",
+      "스킬 설명": "투명한 얼음 결정이 양쪽으로 갈라지며 울린다",
+      "스킬 콘셉트": "서리 도끼전사 · 커다란 청색 양날 전투도끼"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n106",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: woman, 프레이 · 서리 도끼전사. 단단한 체격, 옆을 땋은 백금발과 푸른 눈, 청회색 모피 갑옷과 가죽 부츠. Unique signature accessory or familiar: 커다란 청색 양날 전투도끼. Personality and mood: 유빙에 새겨진 문양을 따라 옛 선단의 흔적을 찾는다. Subtle local magic accent only. Pose: calm, taking a step towards us. Keep silhouette readable. This is full-figure fantasy game art. The character must visibly hold ONE single named prop with a credible relaxed hand. Long pole or handle is perfectly ruler straight VERTICAL at the side, parallel to canvas edge, aligned continuously through palm with bottom end touching ground. No other weapons. All tips visible, no bent or disjoint lines. No typography.",
+  "reference": "보관함\\마법사\\에다\\01.png"
+}

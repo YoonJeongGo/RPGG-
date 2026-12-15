@@ -1,0 +1,134 @@
+{
+  "heightCm": 175,
+  "weightKg": 65,
+  "nameIdea": "가브리엘",
+  "job": "모래시계술사",
+  "stage": "",
+  "description": "잠들지 않는 모래시계를 돌보느라 늘 졸고 있다. 니콜의 부엉이가 돌려준 한 시간을 모래알 하나와 바꿀지 고민하고 있다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "5c3967bb49a7",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/5c3967bb49a7-v1.png",
+      "version": 1,
+      "family": "a24b349b5872",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:02",
+      "artKey": "new51_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 마법사/모렌 · 모래시계술사, 짧은 모래색 머리와 황토색 사막 망토. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "747f86e7180e",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/747f86e7180e-v1.png",
+      "version": 1,
+      "family": "c2d744f35cdc",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:02",
+      "artKey": "new51_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 마법사/모렌 · 모래시계술사, 짧은 모래색 머리와 황토색 사막 망토. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "4c1c41682152",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/4c1c41682152-v1.png",
+      "version": 1,
+      "family": "bdf41dd39243",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "artKey": "b90",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "bf9b0ea64943",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/4c1c41682152-v1.png",
+      "version": 1,
+      "family": "f9c5d579300a",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b90"
+    },
+    {
+      "id": "dbc0b290cc65",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/4c1c41682152-v1.png",
+      "version": 1,
+      "family": "080da8f4861a",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b90"
+    },
+    {
+      "id": "9257c6901edf",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/4c1c41682152-v1.png",
+      "version": 1,
+      "family": "bbfb15dcda44",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b90"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "유리 모래시계"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "dce000ecb495",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "한 줌의 시간",
+      "스킬 설명": "모래가 고인 자리의 움직임을 천천히 늦춘다",
+      "스킬 콘셉트": "모래시계술사 · 유리 모래시계"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n51",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: man, 모렌 · 모래시계술사. 짧은 모래색 머리와 황토색 사막 망토. Unique signature accessory or familiar: 유리 모래시계. Personality and mood: 잠들지 않는 모래시계를 돌보느라 늘 졸고 있다. Subtle local magic accent only. Pose: calm, taking a step towards us. Keep silhouette readable.",
+  "reference": "보관함\\원거리딜러\\키안\\01.png"
+}

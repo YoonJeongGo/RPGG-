@@ -1,0 +1,150 @@
+{
+  "heightCm": 188,
+  "weightKg": 91,
+  "nameIdea": "서문혁",
+  "job": "흑철 기수",
+  "stage": "",
+  "description": "해체된 부대의 깃발을 매해 같은 언덕에 세운다. 올해는 아무도 오지 않던 그 언덕에 테오가 가져온 수십 가지 천 조각이 나부꼈다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "03299801eb65",
+      "group": "gear",
+      "slot": "금빛 장식의 긴 할버드",
+      "name": "금빛 장식의 긴 할버드.png",
+      "file": "제작/gear/03299801eb65-v1.png",
+      "version": 1,
+      "family": "d5c01d537d72",
+      "note": "대표 일러스트 기반 장비 단독 시안",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T19:28:48",
+      "artKey": "gear9",
+      "prompt": "Stylized game art, single fantasy equipment inventory illustration on pure white. Source image is the exact design reference. Isolate only the named item: 금빛 장식의 긴 할버드 from 현도. Reproduce the fictional ornamental appearance and original colors and materials exactly. Remove the entire person, hand, clothing, and scene. The prop appears whole from very top to very bottom. Centered, full height, portrait canvas with comfortable white margins at both ends, perfectly vertical. Smooth, continuous straight silhouette. No glow trails, no diagrams, no text, no technical details, no labels. Same elegant Korean anime rendering.",
+      "reference": "01.png"
+    },
+    {
+      "id": "1571f7f8bb2e",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/1571f7f8bb2e-v1.png",
+      "version": 1,
+      "family": "e650de33bdd7",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T19:30:14",
+      "artKey": "new109_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 전사/현도 · 흑철 기수, 짧은 회색 머리와 외눈안대, 검정 금속 갑옷에 자주색 휘장. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "3ae8d9e75f52",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/3ae8d9e75f52-v1.png",
+      "version": 1,
+      "family": "6dcc6500b32f",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T19:30:14",
+      "artKey": "new109_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 전사/현도 · 흑철 기수, 짧은 회색 머리와 외눈안대, 검정 금속 갑옷에 자주색 휘장. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "a42adcc2b214",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/a42adcc2b214-v1.png",
+      "version": 1,
+      "family": "343308a81756",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:26:21",
+      "artKey": "b148",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "581ffcc8a932",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/a42adcc2b214-v1.png",
+      "version": 1,
+      "family": "01676ce2c7bf",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:26:21",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b148"
+    },
+    {
+      "id": "f4bff8b75e0e",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/a42adcc2b214-v1.png",
+      "version": 1,
+      "family": "7d8f9de3a1c7",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:26:21",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b148"
+    },
+    {
+      "id": "aad8a365b09b",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/a42adcc2b214-v1.png",
+      "version": 1,
+      "family": "742c4adb4bf7",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:26:21",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b148"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "금빛 장식의 긴 할버드"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "a154ad212f55",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "바람 깃발",
+      "스킬 설명": "자주색 빛의 깃발이 바람 속에서 모습을 드러낸다",
+      "스킬 콘셉트": "흑철 기수 · 금빛 장식의 긴 할버드"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n109",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: man, 현도 · 흑철 기수. 짧은 회색 머리와 외눈안대, 검정 금속 갑옷에 자주색 휘장. Unique signature accessory or familiar: 금빛 장식의 긴 할버드. Personality and mood: 해체된 부대의 깃발을 매해 같은 언덕에 세운다. Subtle local magic accent only. Pose: leaning into a graceful ready stance. Keep silhouette readable. This is full-figure fantasy game art. The character must visibly hold ONE single named prop with a credible relaxed hand. Long pole or handle is perfectly ruler straight VERTICAL at the side, parallel to canvas edge, aligned continuously through palm with bottom end touching ground. No other weapons. All tips visible, no bent or disjoint lines. No typography.",
+  "reference": "보관함\\원거리딜러\\키안\\01.png"
+}

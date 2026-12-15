@@ -1,0 +1,134 @@
+{
+  "heightCm": 166,
+  "weightKg": 52,
+  "nameIdea": "백유화",
+  "job": "서리 자수사",
+  "stage": "",
+  "description": "매년 처음 내린 눈의 모양을 천에 기록한다. 하늬의 일지에 날짜가 두 번 적힌 날에는 자수틀 안에 눈꽃 두 송이가 겹쳐 피었다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "c028ea84090d",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/c028ea84090d-v1.png",
+      "version": 1,
+      "family": "a1f30f228522",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:03",
+      "artKey": "new54_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 마법사/은설 · 서리 자수사, 회색 쪽머리와 하늘색 한복풍 코트. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "b43b1d28b749",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/b43b1d28b749-v1.png",
+      "version": 1,
+      "family": "cd01e78060e7",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:03",
+      "artKey": "new54_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 마법사/은설 · 서리 자수사, 회색 쪽머리와 하늘색 한복풍 코트. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "5b1a3a048473",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/5b1a3a048473-v1.png",
+      "version": 1,
+      "family": "c3dd987f0b7d",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "artKey": "b93",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "e0e79c9cb906",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/5b1a3a048473-v1.png",
+      "version": 1,
+      "family": "90314b010815",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b93"
+    },
+    {
+      "id": "32318c3f182d",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/5b1a3a048473-v1.png",
+      "version": 1,
+      "family": "8cdc4452d24b",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b93"
+    },
+    {
+      "id": "924701c4db5c",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/5b1a3a048473-v1.png",
+      "version": 1,
+      "family": "ff8d1073dd4c",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b93"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "눈꽃 자수틀"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "749f4f6a958e",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "겨울 자수",
+      "스킬 설명": "서리 실로 바닥에 눈꽃 무늬를 놓아 움직임을 늦춘다",
+      "스킬 콘셉트": "서리 자수사 · 눈꽃 자수틀"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n54",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: woman, 은설 · 서리 자수사. 회색 쪽머리와 하늘색 한복풍 코트. Unique signature accessory or familiar: 눈꽃 자수틀. Personality and mood: 매년 처음 내린 눈의 모양을 천에 기록한다. Subtle local magic accent only. Pose: leaning into a graceful ready stance. Keep silhouette readable.",
+  "reference": "보관함\\마법사\\에다\\01.png"
+}

@@ -1,0 +1,134 @@
+{
+  "heightCm": 168,
+  "weightKg": 54,
+  "nameIdea": "라일라",
+  "job": "수면술사",
+  "stage": "",
+  "description": "악몽에 나타나는 문을 찾아 밤마다 꿈속을 여행한다. 문 너머의 빈 역에서 잠든 승객들이 현실로 돌아갈 수 있도록 플랫폼에 자기 이름을 남겼다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "4413dc01f270",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/4413dc01f270-v1.png",
+      "version": 1,
+      "family": "0893fad62846",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:02",
+      "artKey": "new52_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 마법사/릴리안 · 수면술사, 연보라색 긴 웨이브와 남색 별무늬 판초. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "b72b70f2e444",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/b72b70f2e444-v1.png",
+      "version": 1,
+      "family": "6bc6a166a300",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:03",
+      "artKey": "new52_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 마법사/릴리안 · 수면술사, 연보라색 긴 웨이브와 남색 별무늬 판초. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "d8c540da9338",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/d8c540da9338-v1.png",
+      "version": 1,
+      "family": "05f239e032a0",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "artKey": "b91",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "fdd5e804b61d",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/d8c540da9338-v1.png",
+      "version": 1,
+      "family": "51ad738775ca",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b91"
+    },
+    {
+      "id": "797b0a6af35c",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/d8c540da9338-v1.png",
+      "version": 1,
+      "family": "69b5df1435a6",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b91"
+    },
+    {
+      "id": "b1ce8f951c39",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/d8c540da9338-v1.png",
+      "version": 1,
+      "family": "25654dec3752",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:04:35",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b91"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "초승달 드림캐처"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "25392a5eb3b9",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "잠의 문",
+      "스킬 설명": "잔잔한 별빛이 모여 졸음을 부른다",
+      "스킬 콘셉트": "수면술사 · 초승달 드림캐처"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n52",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: woman, 릴리안 · 수면술사. 연보라색 긴 웨이브와 남색 별무늬 판초. Unique signature accessory or familiar: 초승달 드림캐처. Personality and mood: 악몽에 나타나는 문을 찾아 밤마다 꿈속을 여행한다. Subtle local magic accent only. Pose: looking to the side, one foot forward. Keep silhouette readable.",
+  "reference": "보관함\\마법사\\에다\\01.png"
+}

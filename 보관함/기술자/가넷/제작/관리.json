@@ -1,0 +1,134 @@
+{
+  "heightCm": 163,
+  "weightKg": 54,
+  "nameIdea": "아델라",
+  "job": "보석 세공사",
+  "stage": "",
+  "description": "금이 간 보석을 버리는 법이 없는 완고한 장인이다. 세공을 마친 자리엔 가느다란 금빛 선을 남긴다. 주인은 그 선을 만져 돌의 지난 시간을 짚는다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "b862a30f8a61",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/b862a30f8a61-v1.png",
+      "version": 1,
+      "family": "f9647b2c413e",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:00",
+      "artKey": "new35_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기술자/가넷 · 보석 세공사, 암적색 땋은 머리, 갈색 앞치마와 금속 확대경. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "f2bbfd0e2db1",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/f2bbfd0e2db1-v1.png",
+      "version": 1,
+      "family": "328793fbe4af",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:00",
+      "artKey": "new35_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기술자/가넷 · 보석 세공사, 암적색 땋은 머리, 갈색 앞치마와 금속 확대경. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "22e9490f36a2",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/22e9490f36a2-v1.png",
+      "version": 1,
+      "family": "e40594dd42a3",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:59:35",
+      "artKey": "b74",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "e9c73fa2a9ab",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/22e9490f36a2-v1.png",
+      "version": 1,
+      "family": "42e8445f951e",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:59:35",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b74"
+    },
+    {
+      "id": "d309fa428728",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/22e9490f36a2-v1.png",
+      "version": 1,
+      "family": "23da64c5f641",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:59:35",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b74"
+    },
+    {
+      "id": "247d3aa258b3",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/22e9490f36a2-v1.png",
+      "version": 1,
+      "family": "605a592a209b",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:59:35",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b74"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "루비 브로치"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "1b8b5b6b1ee1",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "결의 기억",
+      "스킬 설명": "조각에 남은 마력을 읽고 결계의 약한 곳을 알린다",
+      "스킬 콘셉트": "보석 세공사 · 루비 브로치"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n35",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: woman, 가넷 · 보석 세공사. 암적색 땋은 머리, 갈색 앞치마와 금속 확대경. Unique signature accessory or familiar: 루비 브로치. Personality and mood: 금이 간 보석을 버리는 법이 없는 완고한 장인이다. Subtle local magic accent only. Pose: confident three-quarter stance. Keep silhouette readable.",
+  "reference": "보관함\\마법사\\에다\\01.png"
+}

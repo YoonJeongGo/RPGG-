@@ -1,0 +1,134 @@
+{
+  "heightCm": 159,
+  "weightKg": 50,
+  "nameIdea": "미엘",
+  "job": "구름 목동",
+  "stage": "",
+  "description": "맑은 날이면 비를 기다리는 농가부터 찾는다. 양 한 마리만은 가뭄이 오래된 집 지붕에 눌러앉아 주인이 올 때까지 움직이지 않는다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "4902c059703c",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/4902c059703c-v1.png",
+      "version": 1,
+      "family": "7a204c30b8b5",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:03",
+      "artKey": "new20_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/이오 · 구름 목동, 하늘색 곱슬머리, 크림색 양털 재킷과 남색 바지. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "ea07a88ace82",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/ea07a88ace82-v1.png",
+      "version": 1,
+      "family": "c5952699d39c",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:03",
+      "artKey": "new20_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/이오 · 구름 목동, 하늘색 곱슬머리, 크림색 양털 재킷과 남색 바지. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "caeaadda7770",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/caeaadda7770-v1.png",
+      "version": 1,
+      "family": "bf3964e94529",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "artKey": "b59",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "f776d1cd2d9c",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/caeaadda7770-v1.png",
+      "version": 1,
+      "family": "c44d596b5e0c",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b59"
+    },
+    {
+      "id": "a7f9add67e68",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/caeaadda7770-v1.png",
+      "version": 1,
+      "family": "eac4b720525f",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b59"
+    },
+    {
+      "id": "8f44a38136c8",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/caeaadda7770-v1.png",
+      "version": 1,
+      "family": "a22ee0bfd480",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b59"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "작은 구름 양 정령"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "cc8668a5815f",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "소나기",
+      "스킬 설명": "양 정령이 먹구름으로 부풀어 작은 비를 뿌린다",
+      "스킬 콘셉트": "구름 목동 · 작은 구름 양 정령"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n20",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: woman, 이오 · 구름 목동. 하늘색 곱슬머리, 크림색 양털 재킷과 남색 바지. Unique signature accessory or familiar: 작은 구름 양 정령. Personality and mood: 맑은 날이면 비를 기다리는 농가부터 찾는다. Subtle local magic accent only. Pose: confident three-quarter stance. Keep silhouette readable.",
+  "reference": "보관함\\마법사\\에다\\01.png"
+}

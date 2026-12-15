@@ -1,0 +1,134 @@
+{
+  "heightCm": 185,
+  "weightKg": 76,
+  "nameIdea": "레오니드",
+  "job": "자력 공학자",
+  "stage": "",
+  "description": "날아가는 철새를 보고 하늘을 가리키는 나침반을 만들었다. 바늘이 하늘에서 땅 쪽으로 기운 날, 광산 아래에서 길을 잃은 철새 떼를 발견했다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "b9bd2562ae3d",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/b9bd2562ae3d-v1.png",
+      "version": 1,
+      "family": "700181b6955d",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:00",
+      "artKey": "new36_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기술자/에녹 · 자력 공학자, 은색 가르마, 남색 장갑과 백색 재킷. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "5be73fb96fe4",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/5be73fb96fe4-v1.png",
+      "version": 1,
+      "family": "a6f61c3a99d5",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:00",
+      "artKey": "new36_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 기술자/에녹 · 자력 공학자, 은색 가르마, 남색 장갑과 백색 재킷. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "148e4c9f989a",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/148e4c9f989a-v1.png",
+      "version": 1,
+      "family": "b92b420fd48a",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:59:35",
+      "artKey": "b75",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "09a37ce6e952",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/148e4c9f989a-v1.png",
+      "version": 1,
+      "family": "874d30d4f864",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:59:35",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b75"
+    },
+    {
+      "id": "65edd791742e",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/148e4c9f989a-v1.png",
+      "version": 1,
+      "family": "8240fc9e66eb",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:59:35",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b75"
+    },
+    {
+      "id": "31fc8109e148",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/148e4c9f989a-v1.png",
+      "version": 1,
+      "family": "5db63974b459",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:59:35",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b75"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "공중에 뜬 쇠구슬"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "3691ead47881",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "극성 반전",
+      "스킬 설명": "떠 있는 금속 구슬의 위치를 서로 바꾼다",
+      "스킬 콘셉트": "자력 공학자 · 공중에 뜬 쇠구슬"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n36",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: man, 에녹 · 자력 공학자. 은색 가르마, 남색 장갑과 백색 재킷. Unique signature accessory or familiar: 공중에 뜬 쇠구슬. Personality and mood: 날아가는 철새를 보고 하늘을 가리키는 나침반을 만들었다. Subtle local magic accent only. Pose: calm, taking a step towards us. Keep silhouette readable.",
+  "reference": "보관함\\원거리딜러\\키안\\01.png"
+}

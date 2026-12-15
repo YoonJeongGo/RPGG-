@@ -1,0 +1,134 @@
+{
+  "heightCm": 155,
+  "weightKg": 46,
+  "nameIdea": "포피",
+  "job": "비눗방울술사",
+  "stage": "",
+  "description": "축제에서 아이들에게 하늘의 색을 나누어 준다. 아이들이 터뜨리지 못하고 돌려준 비눗방울에는 잊은 얼굴이 희미하게 남는다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "21883c977788",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/21883c977788-v1.png",
+      "version": 1,
+      "family": "b42b9582611c",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:05",
+      "artKey": "new84_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 원거리딜러/나나 · 비눗방울술사, 연분홍색 곱슬 단발, 하늘색 점퍼와 흰 장화. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "72f736d68f18",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/72f736d68f18-v1.png",
+      "version": 1,
+      "family": "9006c3d0b0a3",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:05:05",
+      "artKey": "new84_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 원거리딜러/나나 · 비눗방울술사, 연분홍색 곱슬 단발, 하늘색 점퍼와 흰 장화. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "f1df0face51a",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/f1df0face51a-v1.png",
+      "version": 1,
+      "family": "b6a90c363eb1",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:21:56",
+      "artKey": "b123",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "643d5d974cf3",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/f1df0face51a-v1.png",
+      "version": 1,
+      "family": "d1d33e17addf",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:21:56",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b123"
+    },
+    {
+      "id": "2c601359c52c",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/f1df0face51a-v1.png",
+      "version": 1,
+      "family": "cf3d8eb16052",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:21:56",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b123"
+    },
+    {
+      "id": "fcadf8f2be2a",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/f1df0face51a-v1.png",
+      "version": 1,
+      "family": "0591bc536cec",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T03:21:56",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b123"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "무지개색 비눗방울"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "7b51f9b2d209",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "물빛 포말",
+      "스킬 설명": "방울이 터지며 물방울이 사방으로 흩어진다",
+      "스킬 콘셉트": "비눗방울술사 · 무지개색 비눗방울"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n84",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: woman, 나나 · 비눗방울술사. 연분홍색 곱슬 단발, 하늘색 점퍼와 흰 장화. Unique signature accessory or familiar: 무지개색 비눗방울. Personality and mood: 축제에서 아이들에게 하늘의 색을 나누어 준다. Subtle local magic accent only. Pose: leaning into a graceful ready stance. Keep silhouette readable.",
+  "reference": "보관함\\마법사\\에다\\01.png"
+}

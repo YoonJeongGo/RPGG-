@@ -1,0 +1,134 @@
+{
+  "heightCm": 189,
+  "weightKg": 91,
+  "nameIdea": "아스란",
+  "job": "성좌 사육사",
+  "stage": "",
+  "description": "하늘에서 사라진 별자리를 찾아 지상의 동물을 돌본다. 어린 사자가 밤마다 비어 있는 하늘 한구석을 향해 앞발을 드는 이유를 찾고 있다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "10105324e1d7",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/10105324e1d7-v1.png",
+      "version": 1,
+      "family": "0a57ecb124e5",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:03",
+      "artKey": "new23_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/리오넬 · 성좌 사육사, 짙은 갈색 피부, 금빛 짧은 곱슬머리와 별무늬 남색 코트. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "1d9707da6141",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/1d9707da6141-v1.png",
+      "version": 1,
+      "family": "a7a265f2a8d8",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:04",
+      "artKey": "new23_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/리오넬 · 성좌 사육사, 짙은 갈색 피부, 금빛 짧은 곱슬머리와 별무늬 남색 코트. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "78ec81c04590",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/78ec81c04590-v1.png",
+      "version": 1,
+      "family": "0576c839dd0e",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:49:24",
+      "artKey": "b62",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "4a50d27de1e4",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/78ec81c04590-v1.png",
+      "version": 1,
+      "family": "70adc6dd5dde",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:49:24",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b62"
+    },
+    {
+      "id": "769f6369b605",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/78ec81c04590-v1.png",
+      "version": 1,
+      "family": "110b3768996d",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:49:24",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b62"
+    },
+    {
+      "id": "4402f97b5874",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/78ec81c04590-v1.png",
+      "version": 1,
+      "family": "5028375fcead",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:49:24",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b62"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "작은 황금 사자 정령"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "14b26c46a35c",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "사자자리",
+      "스킬 설명": "새끼 사자의 발자국을 이어 아군의 경계를 세운다",
+      "스킬 콘셉트": "성좌 사육사 · 작은 황금 사자 정령"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n23",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: man, 리오넬 · 성좌 사육사. 짙은 갈색 피부, 금빛 짧은 곱슬머리와 별무늬 남색 코트. Unique signature accessory or familiar: 작은 황금 사자 정령. Personality and mood: 하늘에서 사라진 별자리를 찾아 지상의 동물을 돌본다. Subtle local magic accent only. Pose: composed, upright, slightly asymmetric. Keep silhouette readable.",
+  "reference": "보관함\\원거리딜러\\키안\\01.png"
+}

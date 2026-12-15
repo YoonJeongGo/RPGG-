@@ -1,0 +1,134 @@
+{
+  "heightCm": 181,
+  "weightKg": 73,
+  "nameIdea": "서지후",
+  "job": "먹그림 술사",
+  "stage": "",
+  "description": "그리다 만 새가 화폭 밖으로 날아간 뒤부터 그림에 서명을 하지 않는다. 비 오는 밤이면 창틀에 먹 발자국이 남는다. 새가 물어 온 종이엔 늘 자기 이름의 마지막 획이 비어 있다.",
+  "origin": "신규 제작",
+  "checks": {
+    "대표 일러스트": 2
+  },
+  "assets": [
+    {
+      "id": "de40a226230c",
+      "group": "model",
+      "slot": "T자세 정면",
+      "name": "T자세 정면.png",
+      "file": "제작/model/de40a226230c-v1.png",
+      "version": 1,
+      "family": "d1fba26e08f7",
+      "note": "정면 · 손바닥과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:03",
+      "artKey": "new21_0",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/현우 · 먹그림 술사, 흐트러진 검은 머리, 수묵화 자락의 회색 도포. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, straight-on front view, face forward, palms facing the viewer with palm creases. BOTH thumbs highest pointing up towards the top edge of the picture. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "e6d33f5e116e",
+      "group": "model",
+      "slot": "T자세 후면",
+      "name": "T자세 후면.png",
+      "file": "제작/model/e6d33f5e116e-v1.png",
+      "version": 1,
+      "family": "94b8b564408b",
+      "note": "후면 추정 · 원본 앞모습을 바탕으로 보완. 손등과 양쪽 엄지 방향 검수용.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-14T21:06:03",
+      "artKey": "new21_1",
+      "prompt": "Identity preserve. Reference 1 is the ONLY character design source: 소환사/현우 · 먹그림 술사, 흐트러진 검은 머리, 수묵화 자락의 회색 도포. Reproduce this one exact person: original face, hair shape and color, clothing cuts, boots, proportions, same fine Korean anime rendering. Reference 2 is ONLY a T pose and correct finger orientation guide. Do NOT use its character, clothes, accessories or hairstyle. Create an orthographic square 3D modeling reference, rear view from directly behind with back of head, heels and backs of hands visible. Draw fingernails. BOTH thumbs are HIGHEST, raised towards the top edge of the picture as in pose guide. No front face. Infer back seams and closures conservatively. Full body centered, upright in a clean exact horizontal T-pose with both arms straight out to the sides, feet hip width apart. BOTH hands open, five fingers each splayed separately. On EACH side ordered from highest downwards: short upturned thumb, index, middle, ring, little finger lowest. Keep all fingertips through toes inside image with 5% margin. Remove all held items, weapons, companions, capes obstructing arms, effects and shadows. Keep original clothing. Plain white. One figure. No text.",
+      "reference": "01.png"
+    },
+    {
+      "id": "65ee84a217cc",
+      "group": "base",
+      "slot": "combat",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/65ee84a217cc-v1.png",
+      "version": 1,
+      "family": "794fa489ba12",
+      "note": "왼쪽 위 · 무게중심, 관절과 발 위치를 확인하는 전신 기준. 원본 시트에 1~3타가 함께 있습니다.",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "artKey": "b60",
+      "reference": "01.png",
+      "panel": 0
+    },
+    {
+      "id": "27b2381ae081",
+      "group": "attack",
+      "slot": "1타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/65ee84a217cc-v1.png",
+      "version": 1,
+      "family": "bbfb8ff1d685",
+      "note": "오른쪽 위 · 선명한 첫 동작",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "reference": "01.png",
+      "panel": 1,
+      "boardKey": "b60"
+    },
+    {
+      "id": "6564559d025e",
+      "group": "attack",
+      "slot": "2타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/65ee84a217cc-v1.png",
+      "version": 1,
+      "family": "d1e4c1f46a15",
+      "note": "왼쪽 아래 · 짧고 가벼운 연결",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "reference": "01.png",
+      "panel": 2,
+      "boardKey": "b60"
+    },
+    {
+      "id": "06453f73916f",
+      "group": "attack",
+      "slot": "3타 일러스트",
+      "name": "리깅 기준과 3연격 원화.png",
+      "file": "제작/base/65ee84a217cc-v1.png",
+      "version": 1,
+      "family": "7dd5b93e6130",
+      "note": "오른쪽 아래 · 가장 큰 동작과 강한 여운",
+      "job": "",
+      "source": "AI 제작 · 검수용",
+      "created": "2026-12-15T02:44:37",
+      "reference": "01.png",
+      "panel": 3,
+      "boardKey": "b60"
+    }
+  ],
+  "links": [],
+  "equipment": [
+    "먹빛 까치"
+  ],
+  "attack": {
+    "상태": "제안",
+    "공격 횟수": "3"
+  },
+  "skills": [
+    {
+      "id": "3d9b1016520f",
+      "종류": "스킬",
+      "상태": "제안",
+      "스킬 이름": "검은 전령",
+      "스킬 설명": "까치가 미지의 길을 먼저 살펴 먹 자국을 남긴다",
+      "스킬 콘셉트": "먹그림 술사 · 먹빛 까치"
+    }
+  ],
+  "skeleton": "인간형",
+  "imageNotes": {},
+  "deleted": [],
+  "artKey": "n21",
+  "prompt": "Stylized concept. Reference for RENDERING STYLE ONLY, draw a genuinely different original adult RPG character, entirely new face, costume, colors, pose and props. Match fine Korean anime game illustration, delicately shaded fabric folds, expressive detailed eyes, believable joints, elegant realistic 7.6 head proportions. ONE full-length figure in vertical portrait on pure white, clear margins around hair, footwear soles, and all accessories. No letters or text, UI, background scenery, frame, cards or gravity spheres. Anatomically correct hands, natural relaxed wrist and five fingers. Equipment is fully visible, geometrically clean, no warped or misaligned parts. Character: man, 현우 · 먹그림 술사. 흐트러진 검은 머리, 수묵화 자락의 회색 도포. Unique signature accessory or familiar: 먹빛 까치. Personality and mood: 그리다 만 새가 화폭 밖으로 날아간 뒤부터 그림에 서명을 하지 않는다. Subtle local magic accent only. Pose: calm, taking a step towards us. Keep silhouette readable.",
+  "reference": "보관함\\원거리딜러\\키안\\01.png"
+}

@@ -66,6 +66,7 @@ Thumbs.db
 !/3D/미리보기/README.md
 !/3D/미리보기/묵연/
 !/3D/미리보기/루에드/
+!/3D/미리보기/라엘/
 /3D/미리보기/*/*
 !/3D/미리보기/묵연/face.png
 !/3D/미리보기/묵연/full.png
@@ -74,3 +75,8 @@ Thumbs.db
 !/3D/미리보기/루에드/face.png
 !/3D/미리보기/루에드/full.png
 !/3D/미리보기/루에드/motion.mp4
+!/3D/미리보기/라엘/face.png
+!/3D/미리보기/라엘/full.png
+!/3D/미리보기/라엘/left-hand.png
+!/3D/미리보기/라엘/ready.mp4
+!/3D/미리보기/라엘/left-hand.mp4

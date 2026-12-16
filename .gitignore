@@ -57,3 +57,20 @@ Thumbs.db
 /Webtoon/test/*-reviews.json
 /Webtoon/test/journey-browser-*/
 !/Webtoon/release/막차서재-카톡용.zip
+
+# 3D 작업본은 제외하고 검수한 미리보기 경로만 허용한다.
+!/3D/
+/3D/*
+!/3D/미리보기/
+/3D/미리보기/*
+!/3D/미리보기/README.md
+!/3D/미리보기/묵연/
+!/3D/미리보기/루에드/
+/3D/미리보기/*/*
+!/3D/미리보기/묵연/face.png
+!/3D/미리보기/묵연/full.png
+!/3D/미리보기/묵연/motion.mp4
+!/3D/미리보기/묵연/turn.mp4
+!/3D/미리보기/루에드/face.png
+!/3D/미리보기/루에드/full.png
+!/3D/미리보기/루에드/motion.mp4

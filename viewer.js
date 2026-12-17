@@ -59,8 +59,8 @@ function spin(v){
 function fit(){
  const w=Math.max(stage.clientWidth,1),h=Math.max(stage.clientHeight,1),r=w/h;
  const face=view==='face',s=id==='seorin';
- const spanX=clip==='T'?1.95:view==='side'?(s?2.38:1.83):view==='top'?2.04:face?.57:s?1.36:1.10;
- const span=Math.max(face?.49:view==='top'?1.65:1.887,spanX/r);
+ const spanX=face ? .57 : clip==='T' ? 1.95 : view==='side' ? (s ? 2.38 : 1.83) : view==='top' ? 2.04 : s ? 1.36 : 1.10;
+ const span=Math.max(face ? .49 : view==='top' ? 1.65 : 1.887,spanX/r);
  camera.left=-span*r/2;camera.right=span*r/2;camera.top=span/2;camera.bottom=-span/2;
  camera.updateProjectionMatrix();
 }

@@ -46,7 +46,7 @@
 <progress id="meter" max="100"></progress>
 <div id="recover" hidden><button id="retry">다시 시도</button><a id="fallback" href="./media/seorin.mp4">영상 보기</a></div>
 </div>
-<span id="hint" hidden>한 손으로 회전 · 두 손으로 확대와 이동</span>
+<span id="hint" hidden>한 손가락으로 회전 · 두 손가락으로 확대와 이동</span>
 </main>
 <footer>
 <div class="panel">
@@ -81,6 +81,6 @@ window.fallback=function(msg){document.getElementById('message').textContent=msg
 window.boot=setTimeout(function(){if(!window.started)window.fallback('3D를 열지 못했습니다. 다른 브라우저에서 열거나 영상으로 보세요.')},18000);
 })();
 </script>
-<script type="module" src="./viewer.js"></script>
+<script type="module" src="./viewer.js?v=2"></script>
 </body>
 </html>
